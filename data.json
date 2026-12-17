@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-16T20:37:23.579648+00:00",
+  "fetchedAt": "2026-12-17T01:40:20.229547+00:00",
   "rates": [
     {
       "label": "SOFR",
@@ -19,40 +19,100 @@
     },
     {
       "label": "REIT Index (VNQ)",
-      "value": "95.05",
-      "pct": 0.45
+      "value": "94.84",
+      "pct": -0.21
     }
   ],
   "stories": [
     {
-      "title": "No Signs of AI Culling Jobs, But Entry-Level and Unskilled Work Is at Higher Risk",
+      "title": "Nonprofit Federal Defenders Renew Three-Floor Office Lease in Foley Square",
+      "link": "https://www.connectcre.com/stories/nonprofit-federal-defenders-renew-three-floor-office-lease-in-foley-square/",
+      "excerpt": "Federal Defenders of New York, a nonprofit organization, has renewed its 36,447-square-foot office lease at 52 Duane St. in Downtown Manhattan. The CBRE team of Brad Gerla and Jonathan Cope represented the ownership, Michael Salzhauer of 52 Duane Associates. The tenant was represented by Ed Wartels of Cushman &amp; Wakefield. “This long-term renewal by Federal Defenders of New York for the entire eighth, ninth and tenth floors solidifies the property’s reputation for value and convenience among legal and related service companies seeking proximity to the courts in Downtown Manhattan,” said Gerla. “The building offers terrific natural light, a great location, and benefits from the care and attention of long-time family ownership.” Built in 1935, 52 Duane St. incorporates both modern office space and ground-floor retail. 52 Duane is reportedly the only privately held building in the City Hall market on Foley Square. The post Nonprofit Federal Defenders Renew Three-Floor Office Lease in Foley Square appeared first on Connect CRE.",
+      "source": "Connect CRE",
+      "cat": "Commercial",
+      "date": "2026-12-16T22:08:10+00:00",
+      "bullets": [
+        "Federal Defenders renewed 36,447 SF lease at 52 Duane St., Downtown Manhattan, floors 8-10.",
+        "Long-term renewal signals stable demand for legal/court-adjacent office in Foley Square submarket.",
+        "Privately held building; rare asset type in City Hall market with institutional tenant lock."
+      ],
+      "summary": "Federal Defenders of New York renewed its full 36,447-square-foot lease at 52 Duane St. in Downtown Manhattan for three full floors (8–10) in a long-term deal. The 1935-built property, privately held by the Salzhauer family, is positioned as the only independent office in the Foley Square/City Hall market. The renewal underscores sustained demand among legal and court-adjacent service tenants for proximity to lower Manhattan's courthouse cluster.",
+      "impact": "Minimal direct multifamily relevance. Signals stable institutional office demand in lower Manhattan, but does not meaningfully affect apartment supply, demand, or development economics in any residential submarket."
+    },
+    {
+      "title": "Chase Bank Snaps Up Former Rite Aid Location in Brooklyn",
+      "link": "https://www.connectcre.com/stories/chase-bank-snaps-up-former-rite-aid-location-in-brooklyn/",
+      "excerpt": "Chase Bank has purchased a 21,780-square-foot property formerly occupied by Rite Aid at 2064 Mill Ave. in Old Mill Basin, Brooklyn for $6,500,000. Katz &amp; Associates’ Michael Peguero and Sean Philipps represented the landlord, and Jack Chera of RIPCO Real Estate represented Chase Bank. “We’re excited to have completed this transaction on behalf of our landlord client,” said Peguero. “With Chase Bank already operating branches in the area, the conversation initially began as a potential lease. After further discussions, purchasing the property ultimately made the most sense.” The deal highlights strong demand among major financial institutions for well-positioned neighborhood retail assets, according to Katz &amp; Associates. It also points to continued activity in Brooklyn&#8217;s retail real estate market The post Chase Bank Snaps Up Former Rite Aid Location in Brooklyn appeared first on Connect CRE.",
+      "source": "Connect CRE",
+      "cat": "Commercial",
+      "date": "2026-12-16T21:52:24+00:00",
+      "bullets": [
+        "Chase Bank purchased 21,780 SF former Rite Aid at 2064 Mill Ave., Old Mill Basin, Brooklyn for $6.5M.",
+        "Major bank converted lease negotiation to purchase; signals confidence in neighborhood retail fundamentals.",
+        "Strong demand by financial institutions for well-positioned neighborhood retail; retail market stabilizing in Brooklyn."
+      ],
+      "summary": "Chase Bank purchased a 21,780-square-foot property formerly occupied by Rite Aid in Old Mill Basin, Brooklyn for $6.5 million. The transaction began as a potential lease but evolved into an acquisition after discussions with the landlord. The deal reflects strong ongoing demand from major financial institutions for neighborhood retail assets in Brooklyn and signals continued market activity in the borough's retail real estate sector.",
+      "impact": "Minimal direct multifamily relevance. Chase's purchase of neighborhood retail anchors reflects stabilization in Brooklyn's retail leasing and consumer confidence, which indirectly supports residential demand in adjacent submarkets like Old Mill Basin, but no direct supply or financing implications for apartment development."
+    },
+    {
+      "title": "Capital Markets Team of Maher and Pullen Rejoins Cushman & Wakefield in Boston",
+      "link": "https://www.connectcre.com/stories/capital-markets-team-of-maher-and-pullen-rejoins-cushman-wakefield-in-boston/",
+      "excerpt": "Cushman &amp; Wakefield has hired Edward “Woody” Maher Jr. and Matthew Pullen as executive vice chairs to lead the firm’s Institutional Capital Markets business across New England and serve as leaders of the firm’s Life Sciences Capital Markets business across the Americas. Partners for more than 15 years, Maher and Pullen are returning to Cushman &amp; Wakefield, having previously spent a combined 25+ years at the company. “We are thrilled to welcome Woody and Matt back to Cushman &amp; Wakefield,” said Victoria Malkin, president, Americas Markets for Cushman &amp; Wakefield. “The capital markets environment is increasingly complex; the unique insights and exceptional advice Woody and Matt bring will be an incredible resource to our clients and our Capital Markets teams.” Over the past decade alone, Maher and Pullen have advised their clients on more than 175 transactions totaling in excess of $26 billion across nearly every major asset class, with a particular focus on office and life science assets. The post Capital Markets Team of Maher and Pullen Rejoins Cushman &amp; Wakefield in Boston appeared first on Connect CRE.",
+      "source": "Connect CRE",
+      "cat": "Commercial",
+      "date": "2026-12-16T21:38:56+00:00",
+      "bullets": [
+        "Cushman & Wakefield hired Edward Maher Jr. and Matthew Pullen as EVCs for New England institutional capital markets.",
+        "Duo advised on 175+ transactions exceeding $26B; focus on office and life sciences assets.",
+        "Capital markets talent concentration signals active institutional deal flow in Northeast, particularly life sciences."
+      ],
+      "summary": "Cushman & Wakefield has hired Edward 'Woody' Maher Jr. and Matthew Pullen as executive vice chairs to lead institutional capital markets across New England and life sciences capital markets across the Americas. The partners, who previously spent 25+ years at the firm, bring over a decade of advisory experience on 175+ transactions worth $26 billion, with a focus on office and life sciences assets across nearly every major asset class.",
+      "impact": "Moderate Boston relevance: hiring of senior capital markets talent signals active institutional investor appetite for large deals in New England, particularly life sciences and office. This translates to competitive capital environment for multifamily, with institutional sponsors seeking scale deals; also suggests strong Boston/New England economy (life sciences, office absorption), which supports long-term apartment demand growth in the Boston metro."
+    },
+    {
+      "title": "Walker Webcast: Cityview’s Sean Burton on Multifamily Investment Opportunities and Working with Policymakers",
+      "link": "https://www.connectcre.com/stories/walker-webcast-cityviews-sean-burton-on-multifamily-investment-opportunities-and-working-with-policymakers/",
+      "excerpt": "Co-founder of real estate investment manager Cityview, Sean Burton has worn a number of other hats, from incoming chair of the Los Angeles Chamber of Commerce to co-founder of Genesis Builders, an initiative to help with rebuilding in Altadena following the devastating January 2025 wildfires in Southern California. All of them came into the discussion during Burton&#8217;s hour-long conversation with Walker &amp; Dunlop CEO Willy Walker on the latest Walker Webcast. Founded in 2003, Cityview has long been active in the multifamily market of its native Los Angeles. However, Walker pointed out that the company has been moving eastward in recent years, &#8220;covering all the western hotspots very well&#8221; and most recently investing in Boston. It&#8217;s a commitment the firm made as long ago as 2020, although implementing it was delayed by the pandemic. The national expansion isn&#8217;t occurring indiscriminately, though. &#8220;We definitely have concerns about the overbuilding in the Sunbelt,&#8217; Burton told Walker. &#8220;A lot of that supply is still absorbing, as you know, but there are some excellent markets east of the Mississippi.&#8221; Boston, in particular, said Burton, is a &#8220;terrific, stable&#8221; market that has &#8220;great jobs and great educational institutions and not a ton of new supply and some good barriers to entry. So we&#8217;re definitely expanding, but we&#8217;re doing it very thoughtfully and cautiously.&#8221; Asked to choose the most viable of three current investment scenarios for multifamily, Burton picked repositioning of troubled assets. &#8220;We&#8217;re a firm that&#8217;s done a lot of development,&#8221; he said. &#8220;About 40% of our projects have been development, but we haven&#8217;t put a shovel in the ground in four years. Not because we haven&#8217;t seen opportunities, but because when you can buy at a 20% or 30% or 40% discount to what it costs you to build, why would you put a shovel in the ground?&#8221;",
+      "source": "Connect CRE",
+      "cat": "Commercial",
+      "date": "2026-12-16T21:13:42+00:00",
+      "bullets": [
+        "Cityview co-founder Sean Burton confirms eastward expansion into Boston multifamily market since 2020.",
+        "Company explicitly avoiding overbuilt Sunbelt; targeting 'terrific, stable' Boston market with east-of-Mississippi focus.",
+        "Major LA-based operator de-risking Sunbelt supply glut, selecting tier-1 Northeast coastal markets for new capital."
+      ],
+      "summary": "Cityview co-founder Sean Burton discussed the firm's multifamily investment strategy during a Walker & Dunlop webcast, confirming expansion eastward into Boston after a 2020 commitment delayed by the pandemic. Burton stated the firm has concerns about Sunbelt overbuilding and absorption challenges, and is instead targeting 'terrific, stable' markets east of the Mississippi, with Boston as a particular focus. Cityview also recently took on leadership roles in Altadena, California rebuild efforts post-wildfires.",
+      "impact": "BOSTON MULTIFAMILY DEMAND SIGNAL: A major West Coast multifamily operator (Cityview, ~$10B+ AUM) explicitly de-risking Sunbelt supply and deploying capital to Boston signals institutional recognition of Sunbelt oversupply and shift of dry powder to constrained, supply-limited Northeast markets. This validates Boston as a preferred acquisition/development market for experienced sponsors and may intensify competition for land, existing assets, and financing in that metro; also confirms Sunbelt (Phoenix, Austin, Dallas, Nashville) supply saturation reducing investment returns and limiting near-term development economics in those markets."
+    },
+    {
+      "title": "Boston Children’s Pays $265M for Remaining Stake in Fenway Office and Lab Building",
+      "link": "https://www.connectcre.com/stories/boston-childrens-pays-265m-for-remaining-stake-in-fenway-office-and-lab-building/",
+      "excerpt": "Boston Children&#8217;s Hospital has completed its acquisition of 421 Park Dr., an office and lab building in Boston&#8217;s Fenway neighborhood, from Alexandria Real Estate Equities. The Boston Business Journal reported that the hospital paid $265 million for the remaining stake in the under-construction property. The hospital acquired 268,000 square feet of the property for $173 million in 2023. The latest purchase gives it the remainder of the 850,000-square-foot building, reported the Business Journal. Alexandria disclosed the pending sale in its third-quarter earnings release without identifying the buyer. “The acquisition of the remaining research space at 421 Park Drive,” Children’s said in a statement, “strengthens Boston Children’s investment in essential research facilities and reinforces its commitment to provide its researchers with state-of-the-art lab ready space for the benefit of patients well into the future.” 421 Park is part of Alexandria&#8217;s Fenway Megacampus, for which it paid $1.5 billion in 2021. The post Boston Children&#8217;s Pays $265M for Remaining Stake in Fenway Office and Lab Building appeared first on Connect CRE.",
+      "source": "Connect CRE",
+      "cat": "Commercial",
+      "date": "2026-12-16T20:58:30+00:00",
+      "bullets": [
+        "Boston Children's Hospital paid $265M for remaining stake in 421 Park Dr., Fenway; total building value $438M.",
+        "Alexandria Real Estate exiting stake; Children's acquiring 850,000 SF office/lab building for research use.",
+        "Life sciences anchor tenant consolidating control of research campus; signals institutional demand for lab/research real estate in Boston."
+      ],
+      "summary": "Boston Children's Hospital completed acquisition of the remaining stake in 421 Park Dr., a Fenway office and lab building, from Alexandria Real Estate Equities for $265 million. Combined with an earlier $173 million purchase in 2023, Children's now owns the entire 850,000-square-foot building. The property is part of Alexandria's $1.5 billion Fenway Megacampus, acquired in 2021, and represents Children's strategic investment in state-of-the-art research facilities.",
+      "impact": "BOSTON LIFE SCIENCES CONSOLIDATION: Major research institution using balance sheet to own lab/office campus outright signals strong life sciences anchor tenant economics and institutional commitment to Boston innovation corridor. This reduces multifamily competition for Fenway-adjacent land and confirms Boston life sciences ecosystem strength (which drives professional job creation and renter demand), but may limit future life sciences real estate market supply and financing dynamics if institutional holder-ships proliferate over developer/REIT ownership."
+    },
+    {
+      "title": "As Many as 7 in 10 New York Jobs Affected by AI: Report",
       "link": "https://commercialobserver.com/2026/12/kathy-hochul-futureworks-report-ai-jobs-new-york/",
-      "excerpt": "Even though artificial intelligence has not made a significant impact on job numbers in New York, Gov. Kathy Hochul is getting prepared. Hochul released a report Wednesday showing that while employment peaked at 10 million workers statewide this year, the need for new pathways for entry-level work and “wage insurance” for people who lose their jobs to AI may help soften the blow from automation. A wage insurance through the New York State Department of Labor could help workers who are displaced and forced to take lower-paying jobs with a little extra cushion to cover living expenses. However, the report was vague regarding how that insurance might work. The study, compiled by the state’s FutureWorks commission, found that between 60 and 70 percent of jobs in New York can be augmented by AI, but not replaced entirely. The emerging technology is causing workers to undergo additional training, rather than triggering staffing reductions or increases. But while the state’s workforce appears healthy, getting a job continues to be a struggle for new graduates who lack work experience. “I talk to so many young people doing everything they’re supposed to. … They can’t find entry-level jobs anymore,” Hochul said in a Wednesday announcement. “If you can’t get that first job, how are you ever going to be that person who is running things or a position of power or authority?” From 2022 to 2025, job postings for entry-level positions shrank by 20 percent, the commission found. Women in office and administrative support jobs who don’t hold a degree — about 700,000 positions — are the most likely to be replaced, according to the report. Hochul’s administration is hoping to address that dynamic through retraining and other programs to help that segment of the middle class avoid unemployment. A glimmer of hope exists in the report, however, with about 10 to 15 percent of occupations creating an opportunity for more new hires thanks to AI. In New York City specifically, tech firms are",
+      "excerpt": "Even though artificial intelligence has not made a significant impact on job numbers in New York, Gov. Kathy Hochul is getting prepared. Hochul released a report Wednesday showing that while employment peaked at 10 million workers statewide this year, there is a need for new pathways for entry-level work and “wage insurance” for people who lose their jobs to AI to help soften the blow from automation. A wage insurance through the New York State Department of Labor could help workers who are displaced and forced to take lower-paying jobs with a little extra cushion to cover living expenses. However, the report was vague regarding how that insurance might work. The study, compiled by the state’s FutureWorks commission, found that between 60 and 70 percent of jobs in New York can be augmented by AI, but not replaced entirely. The emerging technology is causing workers to undergo additional training, rather than triggering staffing reductions or increases. But while the state’s workforce appears healthy, getting a job continues to be a struggle for new graduates who lack work experience. “I talk to so many young people doing everything they’re supposed to. … They can’t find entry-level jobs anymore,” Hochul said in a Wednesday announcement. “If you can’t get that first job, how are you ever going to be that person who is running things or a position of power or authority?” From 2022 to 2025, job postings for entry-level positions shrank by 20 percent, the commission found. Women in office and administrative support jobs who don’t hold a degree — about 700,000 positions — are the most likely to be replaced, according to the report. Hochul’s administration is hoping to address that dynamic through retraining and other programs to help that segment of the middle class avoid unemployment. A glimmer of hope exists in the report, however, with about 10 to 15 percent of occupations creating an opportunity for more new hires thanks to AI. In New York City specifically, tech fir",
       "source": "Comm. Observer",
       "cat": "Commercial",
       "date": "2026-12-16T20:21:15+00:00",
       "bullets": [
-        "New York State report: 60-70% of jobs augmentable by AI, not replaced outright.",
-        "Gov. Hochul proposes wage insurance for displaced workers; entry-level roles face higher risk.",
-        "NY employment peaked at 10M statewide this year; workforce remains healthy overall."
+        "NY state report: 60-70% of jobs in New York can be augmented by AI but not entirely replaced.",
+        "Gov. Hochul proposes wage insurance for displaced workers; AI not yet significantly impacting job numbers statewide.",
+        "Employment peaked at 10M workers in 2025; policy focus on entry-level pathways and worker retraining."
       ],
-      "summary": "New York State released a report Wednesday showing AI has not yet displaced significant employment, though 60–70% of jobs can be augmented by the technology. Gov. Hochul is proposing wage insurance and new training pathways to soften potential future disruptions, particularly for entry-level and unskilled workers. Employment peaked at 10 million workers statewide in 2025, and the state's workforce remains robust despite automation pressures.",
-      "impact": "Limited near-term relevance to multifamily development. If wage insurance and reskilling initiatives succeed, entry-level worker retention in New York could stabilize renter bases and reduce churn; conversely, if displacement accelerates despite current data, renter income volatility could weaken demand in secondary and tertiary markets. Monitor labor policy shifts in NY metros, but current signal is neutral."
-    },
-    {
-      "title": "Westfield Takes Full Ownership of San Diego’s Westfield UTC in $700M Deal",
-      "link": "https://www.connectcre.com/stories/westfield-takes-full-ownership-of-san-diegos-westfield-utc-in-700m-deal/",
-      "excerpt": "Westfield Group has completed the $700 million acquisition of its joint venture partner’s remaining 50% interest in Westfield UTC, a 1.25 million-square-foot, open-air regional shopping center in San Diego. The seller was not disclosed, although historical SEC filings identified J.P. Morgan Investment Management as Westfield’s original joint venture partner. Westfield had announced plans to acquire its partner’s interest earlier this year, as reported by Connect at the time. Located at 4545 La Jolla Village Dr. in San Diego’s University City neighborhood, the center originally opened in 1977 as University Towne Centre. Westfield acquired an interest in the property in 1998 and has since undertaken several major expansions and renovations. Anchored by Nordstrom and Macy’s, Westfield UTC features more than 200 shops, restaurants and entertainment venues. Major tenants include Apple, Tiffany &amp; Co., Zara, UNIQLO, Lululemon, RH, Crate &amp; Barrel and AMC Theatres. The center boasts approximately 96% occupancy and an A++ quality rating from Green Street. In November, Westfield unveiled a roughly 70,000-square-foot luxury retail expansion, developed at a reported cost of $92 million. The addition features high-end brands including Hermès, Chanel and Loro Piana, further strengthening the property’s position as one of Southern California’s premier luxury shopping destinations. The all-cash acquisition is being funded through Westfield’s ongoing capital recycling program, including completed and planned property dispositions. Full ownership will enable the company to accelerate its growth initiatives at UTC, including further upgrades to the tenant mix. Following the transaction and recent dispositions, the U.S. has become Westfield’s largest retail market by country, accounting for approximately 25% of the group’s portfolio on a proportionate ownership basis. The post Westfield Takes Full Ownership of San Diego’s Westfield UTC in $700M Deal appeared first on Connect CRE",
-      "source": "Connect CRE",
-      "cat": "Commercial",
-      "date": "2026-12-16T19:55:37+00:00",
-      "bullets": [
-        "Westfield acquires 50% JV interest in Westfield UTC (San Diego) for $700M.",
-        "1.25M SF open-air regional mall at 96% occupancy with A++ Green Street rating.",
-        "Recent $92M luxury expansion (70K SF) with Hermès, Chanel; anchored Nordstrom, Macy's."
-      ],
-      "summary": "Westfield Group completed acquisition of J.P. Morgan Investment Management's remaining 50% stake in Westfield UTC, a 1.25 million-square-foot open-air regional shopping center in San Diego's University City, for $700 million. The property boasts 96% occupancy, A++ quality rating, and recently delivered a $92 million luxury retail expansion featuring brands like Hermès and Chanel. The center is anchored by Nordstrom and Macy's and features over 200 tenants including Apple, Tiffany, and AMC.",
-      "impact": "Westfield's full acquisition signals strong conviction in San Diego retail fundamentals and University City's affluent demographics—a proxy for sustained consumer spending and foot traffic in that submarket. The continued capital deployment and luxury expansion despite retail headwinds suggests resilient demand from high-income residents, which indirectly supports multifamily rents for white-collar workers in nearby submarkets. No direct impact on apartment supply, but confirms San Diego's economic stability."
+      "summary": "Gov. Kathy Hochul released a report Wednesday indicating that while employment in New York peaked at 10 million workers statewide in 2025, between 60 and 70 percent of jobs can be augmented by AI but not entirely replaced. The state's FutureWorks commission found that emerging technology is triggering additional worker training rather than layoffs or hiring surges. Hochul is proposing wage insurance and new entry-level job pathways to soften workforce disruption from automation.",
+      "impact": "MODERATE NEW YORK DEMAND UNCERTAINTY: If 60–70% of NY jobs face AI augmentation, long-term wage growth and hiring may face headwinds, potentially softening apartment demand growth and rent growth elasticity in NYC. However, timing is uncertain (policy is nascent, job losses not yet visible), and the state's focus on wage insurance and retraining suggests policy intent to buffer demand. Developers should monitor labor market data closely in NYC; near-term demand likely remains solid, but long-term underwriting for NYC multifamily should assume moderated wage/employment growth post-2026."
     },
     {
       "title": "Gap-Anchored Retail Condominium Sells to Aurora Capital for $27M",
@@ -62,27 +122,12 @@
       "cat": "Commercial",
       "date": "2026-12-16T19:25:03+00:00",
       "bullets": [
-        "Aurora Capital acquires foreclosed Gap-anchored retail condo at 170 Broadway (Lower Manhattan) for $26.5M.",
-        "Property lost ~$60M in appraisal value since 2014 acquisition at $70.1M; lender PNC Bank foreclosed May 2025.",
-        "16,135 SF corner retail; sits below 242-room Residence Inn extended-stay hotel (not included in sale)."
+        "Aurora Capital purchased Gap-anchored retail condo at 170 Broadway, Lower Manhattan, for $26.5M via foreclosure.",
+        "Previous owners (Crown Acquisitions/PPF Retail) paid $70.1M in 2014; property lost ~$60M in appraisal value by 2025.",
+        "Distressed sale signals retail real estate stress in Lower Manhattan; anchor-tenant retail facing valuation pressure."
       ],
-      "summary": "Aurora Capital purchased a foreclosed Gap-anchored retail condominium at 170 Broadway in Lower Manhattan for $26.5 million, acquired via court-ordered sale in March 2026. The property, originally acquired in 2014 for $70.1 million, depreciated roughly $60 million as the original owners defaulted on their $70 million loan. The 16,135-square-foot corner retail condo sits at the base of a 242-room Residence Inn, which remains under separate ownership.",
-      "impact": "Foreclosure and distressed retail sale signal lingering weakness in Manhattan street-level retail and hospitality (the Residence Inn's presence suggests extended-stay demand, but couldn't support underlying retail). Lower Manhattan multifamily developers should note that retail ground floors remain challenging to lease and finance; consider ground-floor multifamily or mixed-use with minimal retail risk. Extended-stay hotel tenant presence does not automatically lift adjacent residential demand."
-    },
-    {
-      "title": "Schnitzer Properties Buys Las Vegas Business Park for $64.2M",
-      "link": "https://www.connectcre.com/stories/schnitzer-properties-buys-las-vegas-business-park-for-64-2m/",
-      "excerpt": "Schnitzer Properties has acquired Valley View Business Park, a 237,670-square-foot industrial and retail complex in Las Vegas, for $64.2 million ($270 per square foot). The property was sold by a partnership between affiliates of Bendetti and The Roxborough Group. Located at 3855-3871 S. Valley View Blvd., the 13.12-acre property comprises five multi-tenant industrial buildings and one retail building constructed between 1979 and 1981. The complex was approximately 85% leased to 110 tenants at the time of sale. Recent improvements include upgraded landscaping, refreshed building facades, new monument and tenant signage, and exterior painting. The property offers convenient access to Interstates 15 and 215, the Las Vegas Strip and Harry Reid International Airport. CBRE’s Rebecca Perlmutter, Brett Hartzell, Jake Higgins and Sean Zaher represented the seller. Bendetti had owned the property since 2014, working with several investment partners. Schnitzer, a family-owned commercial real estate investment and development company, entered the Las Vegas market in 1995. The company now owns and operates more than 12 million square feet of industrial space serving over 2,000 tenants throughout the metro area. Mark Goode to Receive Lifetime Achievement Award at Connect Industrial Midwest on Tuesday, March 2, 2027 at Joe’s Live in Rosemont. Following the presentation, Mark Goode will sit down for a special keynote interview with his son, Matt Goode. The post Schnitzer Properties Buys Las Vegas Business Park for $64.2M appeared first on Connect CRE.",
-      "source": "Connect CRE",
-      "cat": "Commercial",
-      "date": "2026-12-16T19:24:14+00:00",
-      "bullets": [
-        "Schnitzer Properties acquires Valley View Business Park (Las Vegas) for $64.2M ($270/SF).",
-        "237,670 SF industrial/retail complex; 13.12 acres; 85% leased to 110 tenants at sale.",
-        "Five multi-tenant industrial buildings, one retail; built 1979–1981; near I-15, I-215, Harry Reid Airport."
-      ],
-      "summary": "Schnitzer Properties acquired Valley View Business Park, a 237,670-square-foot industrial and retail complex in Las Vegas, for $64.2 million ($270 per square foot). The 13.12-acre property comprises five multi-tenant industrial buildings and one retail building constructed between 1979 and 1981, and was 85% leased to 110 tenants at close. The asset offers convenient access to Interstates 15 and 215, the Las Vegas Strip, and Harry Reid International Airport. Schnitzer now owns over 12 million square feet of industrial space in the Las Vegas metro.",
-      "impact": "Schnitzer's continued industrial acquisitions in Las Vegas signal confidence in the metro's logistics and distribution demand, likely driven by e-commerce and regional distribution hub positioning. Industrial growth supports warehouse job creation and worker migration into Las Vegas, which indirectly lifts multifamily demand. Developer should monitor logistics employment trends in Las Vegas; sustained industrial investment correlates with entry-level and mid-income renter inflows, favorable for garden-style and workforce apartment development."
+      "summary": "Aurora Capital Associates purchased a foreclosed Gap-anchored retail condominium at 170 Broadway in Lower Manhattan for $26.5 million. The 16,135-square-foot property at Broadway and Maiden Lane was previously owned by Crown Acquisitions and PPF Retail, which paid $70.1 million in 2014 and took out a $70 million loan in 2015. The firms faced foreclosure in May 2025 after defaulting, resulting in a roughly $60 million appraisal loss between 2014 and 2025.",
+      "impact": "LOWER MANHATTAN REAL ESTATE DISTRESS SIGNAL: Severe retail valuation decline ($60M loss on $70M purchase) underscores retail real estate stress in lower Manhattan and legacy anchor-tenant weakness (Gap store still occupied but asset underwater). This signals limited multifamily development upside in immediate Downtown retail submarkets; however, distressed sales may free up capital and create mixed-use conversion opportunities for developers. Monitor for Ground Floor retail conversion to residential in lower Manhattan as economic diversification play."
     },
     {
       "title": "FedEx Buys Its Distribution Center at 660 12th Avenue for $317M",
@@ -92,57 +137,12 @@
       "cat": "Commercial",
       "date": "2026-12-16T19:19:39+00:00",
       "bullets": [
-        "FedEx purchases its own Manhattan distribution center (660 12th Ave, Hell's Kitchen) for $317.1M from TF Cornerstone.",
-        "210,653 SF, seven-story facility; also houses Glasshouse events (75K SF lease from April 2018) and pickleball/golf clubs.",
-        "FedEx converts leasehold to ownership; operations unchanged; located between West 48th–49th Street on Hudson River."
+        "FedEx purchased its distribution center at 660 12th Ave., Hell's Kitchen, Manhattan, for $317.1M from TF Cornerstone.",
+        "210,653 SF, seven-story facility; operations continue unchanged under corporate ownership.",
+        "Major logistics operator buying out of lease; signals long-term commitment to Manhattan industrial/logistics real estate."
       ],
-      "summary": "FedEx acquired its distribution center at 660 12th Avenue in Manhattan's Hell's Kitchen for $317.1 million from TF Cornerstone, converting a leasehold to full ownership. The 210,653-square-foot, seven-story facility also houses the Glasshouse events venue (75,000-square-foot tenant) and recreational tenants (Hell's Kitchen Pickleball and Golf Club). FedEx stated operations will continue unchanged under its ownership.",
-      "impact": "FedEx's acquisition reflects long-term commitment to Manhattan's West Side logistics and last-mile distribution, suggesting durable demand for Hell's Kitchen's proximity to Hudson waterfront and regional corridors. This anchors industrial/logistics employment in a supply-constrained Manhattan market, stabilizing renter bases for nearby multifamily assets. For developers, FedEx's ownership lock-in signals reduced ground-floor retail/industrial flexibility in Hell's Kitchen; build multifamily with limited mixed-use exposure or ground-floor service space aligned to logistics tenants."
-    },
-    {
-      "title": "Redmond Active Adult Community Fetches $112.5M",
-      "link": "https://www.connectcre.com/stories/redmond-active-adult-community-fetches-112-5m/",
-      "excerpt": "An affordable housing investor has acquired Reunion at Redmond Ridge, a 321-unit active adult multifamily community in Redmond, WA, for $112.5 million ($350,467 per unit). The property was previously acquired in October 2017 by San Diego-based MG Properties, which appears to be the seller in this latest transaction. Built in 2007, the property is located at 11315 Trilogy Parkway NE within the master-planned Redmond Ridge community. The age-restricted development serves residents 55 and older and features a mix of studio, one-, two- and three-bedroom apartments and townhomes spread across 10 buildings. The community is adjacent to The Village at Redmond Ridge shopping center and the Golf Club at Redmond Ridge. It is also near the Redmond Watershed Preserve and within a 20-minute drive of downtown Redmond, Bellevue and Woodinville. CBRE’s Eli Hanacek, Kyle Yamamoto and Natalie Kasper represented the seller. According to Yamamoto, the property&#8217;s strong operating history, value-add potential and location in a market with high barriers to entry generated considerable interest from both multifamily and senior housing investors. The post Redmond Active Adult Community Fetches $112.5M appeared first on Connect CRE.",
-      "source": "Connect CRE",
-      "cat": "Commercial",
-      "date": "2026-12-16T19:14:06+00:00",
-      "bullets": [
-        "Affordable housing investor acquires Reunion at Redmond Ridge (321-unit active adult) for $112.5M ($350.5K/unit).",
-        "Built 2007; located Redmond, WA; 55+ age-restricted; mix of studios, 1-, 2-, 3-BR apartments and townhomes.",
-        "MG Properties (San Diego-based) seller acquired property October 2017; near Redmond Ridge shopping, golf club, watershed preserve."
-      ],
-      "summary": "An affordable housing investor acquired Reunion at Redmond Ridge, a 321-unit active adult multifamily community in Redmond, Washington, for $112.5 million ($350,467 per unit). The age-restricted property, built in 2007 and originally acquired by MG Properties in October 2017, features studios through three-bedroom units and townhomes spread across 10 buildings. The community is located within the master-planned Redmond Ridge development, adjacent to shopping and recreational amenities, and near downtown Redmond and Bellevue.",
-      "impact": "Active adult asset sale at stable pricing signals sustained institutional investor interest in 55+ housing in the Pacific Northwest, driven by regional population aging and Seattle-area economic growth. For multifamily developers, this validates demand for age-restricted product in Redmond/Puget Sound markets; consider senior-focused development or adaptive conversion of existing assets. Affordable housing investor acquisition suggests cap rates and returns remain attractive enough to incentivize institutional capital into this segment."
-    },
-    {
-      "title": "Burnham-Ward, Intracorp Break Ground on 16-Acre Mixed-Use Project in Tustin",
-      "link": "https://www.connectcre.com/stories/burnham-ward-intracorp-break-ground-on-16-acre-mixed-use-project-in-tustin/",
-      "excerpt": "Burnham-Ward Properties and Intracorp have broken ground on Campo On 17th, a 16.1-acre mixed-use redevelopment in the Orange County city of Tustin. The project will transform the nearly 50-year-old Enderle Center into a destination featuring approximately 60,000 square feet of commercial space and 100 for-sale townhomes. Located at East 17th St. and Enderle Center Dr., the development calls for the demolition of eight existing commercial buildings, renovation of six buildings and construction of five new commercial structures. Plans include restaurants, specialty retailers, wellness businesses, landscaped pedestrian pathways and a central town green. Longtime restaurant tenant Zov’s, which has operated at the center since 1987, will occupy an expanded, 8,600-square-foot location. Intracorp’s residential component, dubbed The Retreat at Campo, will feature three-story townhomes averaging approximately 1,800 square feet. Residential amenities will include a private swimming pool and dog park. The commercial portion, designed by Bickel Group Architecture with landscaping by Lifescapes International, is slated for completion in late 2027. Delivery of the first townhomes is anticipated in spring 2028. Retail Insite is overseeing commercial leasing. The post Burnham-Ward, Intracorp Break Ground on 16-Acre Mixed-Use Project in Tustin appeared first on Connect CRE.",
-      "source": "Connect CRE",
-      "cat": "Commercial",
-      "date": "2026-12-16T19:04:40+00:00",
-      "bullets": [
-        "Burnham-Ward Properties and Intracorp break ground on Campo On 17th (Tustin, Orange County): 16.1-acre mixed-use.",
-        "60K SF commercial (new and renovated); 100 for-sale townhomes (3-story, ~1,800 SF avg); demolition of eight buildings.",
-        "Commercial completion late 2027; first townhomes delivery spring 2028. Zov's restaurant anchor expanding to 8,600 SF."
-      ],
-      "summary": "Burnham-Ward Properties and Intracorp broke ground on Campo On 17th, a 16.1-acre mixed-use redevelopment in Tustin, Orange County, transforming the 50-year-old Enderle Center. The project includes approximately 60,000 square feet of commercial space and 100 for-sale townhomes (The Retreat at Campo), with commercial completion targeted for late 2027 and first residential deliveries in spring 2028. The development features restaurants, specialty retail, wellness businesses, and landscaped pedestrian spaces, with longtime tenant Zov's restaurant expanding to 8,600 square feet.",
-      "impact": "Mixed-use residential development in Tustin signals Orange County developer confidence in infill redevelopment and for-sale housing demand. While this project is for-sale townhomes (not rental apartments), the commercial anchoring and pedestrian-oriented design validate transit-oriented, walkable mixed-use formats. For multifamily developers in Orange County, this demonstrates feasibility of adaptive reuse/redevelopment in secondary submarkets; consider rental apartment components in similar OC projects or competitive acquisitions near completed phases."
-    },
-    {
-      "title": "Amonte Living Acquires 99-Unit Seattle Apartment Community for $22.4M",
-      "link": "https://www.connectcre.com/stories/amonte-living-acquires-99-unit-seattle-apartment-community-for-22-4m/",
-      "excerpt": "Amonte Living, a multifamily investment platform formed by Arselle Investments and Amoroso Companies, has acquired 999 Hiawatha, a 99-unit, Class A apartment community in Seattle, for $22.4 million ($226,263 per unit). The property was 95% occupied at the time of sale. Located at 999 Hiawatha Place S., the property is adjacent to the Judkins Park light rail station, which opened earlier this year, providing direct access to downtown Seattle, Bellevue and the broader Eastside. Built in 2014, the community features studio, one- and two-bedroom apartments. Amenities include complimentary electric vehicle charging, bike storage and two rooftop gardens offering views of Mount Rainier and the Seattle skyline. The transaction marks Amonte Living’s first Seattle acquisition. Established in early 2026, the platform is targeting up to $500 million in multifamily acquisitions across major Western U.S. markets, focusing on newer properties available at attractive valuations relative to replacement costs. Institutional Property Advisors’ Pacific Northwest team of Giovanni Napoli, Philip Assouad, Ryan Harmon, Nick Ruggiero and Anthony Palladino represented the undisclosed seller in the transaction. The post Amonte Living Acquires 99-Unit Seattle Apartment Community for $22.4M appeared first on Connect CRE.",
-      "source": "Connect CRE",
-      "cat": "Commercial",
-      "date": "2026-12-16T18:52:32+00:00",
-      "bullets": [
-        "Amonte Living acquires 999 Hiawatha (99-unit Class A apartment) in Seattle for $22.4M ($226.3K/unit).",
-        "95% occupied at sale; adjacent to Judkins Park light rail station (opened 2025); built 2014; 1-2 BR/studios.",
-        "Amonte Living platform (Arselle + Amoroso) targeting $500M multifamily acquisitions across Western US; first Seattle deal."
-      ],
-      "summary": "Amonte Living, a multifamily platform formed by Arselle Investments and Amoroso Companies, acquired 999 Hiawatha, a 99-unit Class A apartment community in Seattle, for $22.4 million ($226,263 per unit). The 2014-built property was 95% occupied at sale and sits adjacent to the Judkins Park light rail station, which opened earlier in 2025, providing direct access to downtown Seattle and the Eastside. The acquisition marks Amonte Living's first Seattle purchase as the platform pursues up to $500 million in acquisitions across major Western markets, focusing on newer properties trading below replacement cost.",
-      "impact": "Light rail station opening at Judkins Park is a significant demand catalyst for Seattle multifamily; last-mile transit access to downtown and Bellevue strengthens renter demand, particularly for young professionals and transit-oriented demographic. Amonte Living's entry into Seattle at sub-replacement-cost basis signals acquisition window closing; developers should prioritize new supply near transit hubs in Seattle before cap rates compress further. South Seattle and light-rail-adjacent submarkets will see accelerating rents as the transit line matures."
+      "summary": "FedEx acquired its own distribution center at 660 12th Avenue in Hell's Kitchen, Manhattan, for $317.1 million from TF Cornerstone. The seven-story, 210,653-square-foot facility between West 48th and 49th streets along the Hudson River also houses the Glasshouse events space and pickleball/golf clubs. The facility spans Unit 1 at the property; operations will continue unchanged under FedEx corporate ownership.",
+      "impact": "HELL'S KITCHEN INDUSTRIAL LAND CONSTRAINT: FedEx's $317M purchase to convert lease to ownership signals corporate confidence in Manhattan logistics/industrial fundamentals and long-term operational need. This removes a 210K+ SF industrial asset from development market permanently and suggests tight Manhattan industrial supply. Limits ground-floor multifamily conversion upside in Hell's Kitchen submarket near Hudson; near-term multifamily development limited in this corridor due to competing logistics/industrial demand and existing anchor tenant."
     },
     {
       "title": "Wisconsin Investor Buys Broward County Rental for $107M",
@@ -152,12 +152,12 @@
       "cat": "Commercial",
       "date": "2026-12-16T18:10:46+00:00",
       "bullets": [
-        "MLG Capital (Brookfield, WI-based) purchases Pembroke Pines Landings Apartments (Broward County) for $107M.",
-        "300 units; 400,766 SF; 1996-built garden-style; $356.6K per unit; 16-acre gated community near Pembroke Road.",
-        "Seller Priderock Capital acquired 2015 for $52.7M; value doubled in 11 years. Assumed $54.5M CMBS loan (Freddie Mac)."
+        "MLG Capital (Brookfield, WI) purchased Pembroke Pines Landings Apartments, Broward County, FL, for $107M (300 units, 1996-built).",
+        "Sale price doubled 2015 purchase ($52.7M); per-unit price $356,600; assumed $54.5M CMBS loan.",
+        "Buyer assumed Freddie Mac-backed CMBS; South Florida effective rents $2,643/month, 95.4% occupancy, +2.2% YoY rent growth."
       ],
-      "summary": "MLG Capital purchased Pembroke Pines Landings Apartments, a 300-unit multifamily community in suburban Broward County, Florida, for $107 million, more than doubling its price from the 2015 acquisition at $52.7 million. The 1996-built, 16-acre garden-style gated community (400,766 SF) sits near Pembroke Road and Palm Avenue, approximately 20 miles north of downtown Miami. The buyer assumed a $54.5 million CMBS loan backed by Freddie Mac, with pricing at $356,600 per unit.",
-      "impact": "South Florida rents and values continue appreciating; monthly effective rents hit $2,643 (up 2.2% YoY) with 95.4% occupancy. Priderock's near-doubling of asset value reflects post-pandemic South Florida population and economic diversification influx. For developers: South Florida multifamily remains supply-constrained and demand-rich; acquisition windows closing as pricing normalizes. Priority should shift to new development sites in Broward, Miami-Dade, and Palm Beach counties before land and financing costs price out starts. Suburban garden-style assets like Pembroke Pines command strong exit multiples."
+      "summary": "MLG Capital, a Wisconsin-based investor, purchased Pembroke Pines Landings Apartments, a 300-unit garden-style community in suburban Broward County, Florida, for $107 million. The 400,766-square-foot asset, built in 1996, was purchased by the previous owner (Priderock Capital Partners) for $52.7 million in 2015. MLG assumed a Freddie Mac-backed CMBS loan with $54.5 million outstanding. South Florida multifamily rents averaged $2,643/month with 95.4% occupancy and 2.2% year-over-year growth.",
+      "impact": "SOUTH FLORIDA DEMAND RESILIENCE & OUT-OF-STATE CAPITAL INFLUX: Wisconsin operator buying Broward County asset at 2x 2015 price signals strong out-of-state institutional appetite for South Florida demographics/job growth. High occupancy (95.4%), positive rent growth (+2.2% YoY), and CMBS assumability indicate stable market fundamentals and capital availability. Developer signal: South Florida multifamily remains attractive to institutional buyers; refinance window open for stabilized assets; near-term development opportunity exists if land/entitlements can be secured at reasonable cost in Broward submarkets."
     },
     {
       "title": "Lightstone Capital Refis North Carolina Apartments With $24M Loan",
@@ -167,12 +167,12 @@
       "cat": "Commercial",
       "date": "2026-12-16T17:09:53+00:00",
       "bullets": [
-        "Lightstone Capital originates $24M refinance loan for Cary Pines Apartments and Townhomes (Raleigh-Durham, NC).",
-        "Beacon Real Estate Group borrower; 1977-built property; Beacon acquired March 2021 and invested $3.2M renovations.",
-        "Raleigh-Durham strong employment market; selective financing environment; Lightstone seeking experienced sponsors with execution track records."
+        "Lightstone Capital originated $24M refi for Beacon Real Estate's Cary Pines Apartments & Townhomes, Cary, NC.",
+        "Asset acquired March 2021; $3.2M+ renovations invested; Raleigh-Durham strong employment market supports performance.",
+        "Lender actively deploying capital to experienced sponsors in selective financing environment; Cary market validates debt availability."
       ],
-      "summary": "Lightstone Capital originated a $24 million refinance loan for Beacon Real Estate Group's Cary Pines Apartments and Townhomes in Cary, North Carolina (Raleigh-Durham market). Beacon acquired the 1977-built complex in March 2021 and invested over $3.2 million in renovations to strengthen operating performance. Lightstone noted the selective financing environment and cited Beacon's proven execution and the property's position in a strong employment market as rationale for the loan origination.",
-      "impact": "Raleigh-Durham remains a bright spot for multifamily financing despite broader selectivity; lender appetite for well-executed value-add deals and strong employment markets is intact. Developers in RDT should prioritize stabilized, Class B renovation-and-hold strategies; Lightstone's loan size and terms signal capital availability for experienced sponsors with demonstrated asset management. NC multifamily demand remains robust due to tech employment, banking, and life sciences; new development feasibility strong if acquisition basis remains disciplined."
+      "summary": "Lightstone Capital originated a $24 million first mortgage loan to refinance Beacon Real Estate Group's Cary Pines Apartments and Townhomes in Cary, North Carolina. Beacon acquired the 1977-built complex in March 2021 and invested over $3.2 million in renovations. Lightstone noted strong sponsor execution and asset performance in a strong Raleigh-Durham employment market, citing the opportunity to support experienced sponsors in a selective financing environment.",
+      "impact": "RALEIGH-DURHAM REFINANCE AVAILABILITY: Lightstone's active capital deployment signals lender willingness to finance stabilized, well-managed multifamily in strong Sunbelt employment markets (Raleigh-Durham). This confirms access to debt for value-add/stabilized assets in Raleigh-Durham, supporting refinance-and-hold strategies; however, $24M loan size (likely ~65–70% LTV) reflects disciplined underwriting. Developers should view Raleigh-Durham as a stable, fundable market with active lender competition; near-term development feasibility depends on construction costs and rent-up absorption, both strong in this high-growth corridor."
     }
   ]
 }
