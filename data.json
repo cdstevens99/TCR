@@ -1,29 +1,164 @@
 {
-  "fetchedAt": "2026-12-17T01:40:20.229547+00:00",
+  "fetchedAt": "2026-12-17T17:28:10.984992+00:00",
   "rates": [
     {
       "label": "SOFR",
-      "value": "4.20%",
-      "pct": 0.06,
+      "value": "4.18%",
+      "pct": -0.02,
       "isBps": true
     },
     {
       "label": "10Y Treasury",
-      "value": "4.89%",
-      "pct": 1.16
+      "value": "4.97%",
+      "pct": 1.63
     },
     {
       "label": "30Y Treasury",
-      "value": "5.30%",
-      "pct": 1.05
+      "value": "5.36%",
+      "pct": 1.23
     },
     {
       "label": "REIT Index (VNQ)",
-      "value": "94.84",
-      "pct": -0.21
+      "value": "95.52",
+      "pct": 0.71
     }
   ],
   "stories": [
+    {
+      "title": "Aritzia Taking 28K SF on Miami Beach’s Lincoln Road",
+      "link": "https://commercialobserver.com/2026/12/aritzia-701-lincoln-road-miami-beach-michael-comras/",
+      "excerpt": "Aritzia is taking 28,000 square feet on Miami Beach’s Lincoln Road, marking one of the shopping promenade’s biggest retail leases in over a decade. The Vancouver-based fast-fashion retailer, popular among teenage girls, will open at 701 Lincoln Road, near Meridian Avenue, according to landlord Michael Comras. The tenant will occupy the entire three-story building, which previously housed Saks Fifth Avenue and Forever 21. It’s unclear when the Aritzia store will open since Akira, another fast-fashion brand, still occupies the 41,370-square-foot structure. A representative for the Canadian brand declined to comment. The Aritzia lease represents a central piece of Comras’s 150,000-square-foot assemblage in and around the pedestrian street, which the developer and investor has rebranded as the NoLi District, short for north of Lincoln Road. Last year, his company bought 11 storefronts on Lincoln Road and the adjoining North Lincoln Lane for about $140 million — about half what the sellers, Morgan Stanley and Stephen Bittel’s Terranova, had paid a decade earlier. The Comras Company is now renovating those properties as part of an adaptive reuse project that’s expected to be completed next year. The portfolio’s depreciation reflects the woes Lincoln Road has endured over the past two decades as other shopping districts in Miami emerged and rents in Miami Beach skyrocketed, which forced retailers and restaurants to shutter, including J. Crew, Books &amp; Books and Ladurée. Still, a few retailers have picked up the mantle including Uniqlo, which opened a 14,284-square-foot location at 530 Lincoln Road in November. Since 2022, Aritzia has expanded its footprint across South Florida, opening stores at the Aventura Mall, Brickell City Center, Town Center at Boca Raton and the Gardens Mall. Julia Echikson can be reached at jechikson@commercialobserver.com.",
+      "source": "Comm. Observer",
+      "cat": "Commercial",
+      "date": "2026-12-17T17:25:06+00:00",
+      "bullets": [
+        "Aritzia leasing 28K SF on Miami Beach Lincoln Road, largest retail lease in 10+ years",
+        "Michael Comras assembled 150K SF 'NoLi District' after buying 11 storefronts for ~$140M (50% discount to 2014 cost)",
+        "Previous anchor tenants (Saks, Forever 21) exited; fast-fashion repositioning signals retail demand shift"
+      ],
+      "summary": "Vancouver-based Aritzia is taking the full 28,000-square-foot, three-story building at 701 Lincoln Road near Miami Beach's pedestrian promenade, marking one of the biggest retail leases in over a decade. The space previously housed Saks Fifth Avenue and Forever 21. Developer Michael Comras assembled a 150,000-square-foot portfolio he's rebranding as the NoLi District (north of Lincoln Road) after acquiring 11 storefronts in 2024 for approximately $140 million—about half what the previous owners paid a decade earlier.",
+      "impact": "Retail leasing activity on Lincoln Road signals stabilization and tenant demand recovery in Miami Beach, but the shift from luxury (Saks) and fast-fashion (Forever 21) to younger-skewing fast-fashion (Aritzia) suggests demographic and spending pattern changes among destination visitors and nearby residents. This matters to multifamily developers in South Beach/Miami Beach: if retail anchors are repositioning toward younger, more transient demographics, nearby apartment demand may favor student housing, short-term rental conversion, or units targeting Gen-Z renters rather than upscale long-term residents."
+    },
+    {
+      "title": "Data Center Development Finds New Battlegrounds for 2027",
+      "link": "https://commercialobserver.com/2026/12/data-center-development-2027-new-strategies/",
+      "excerpt": "During the recent midterm elections, Americans spoke in a bipartisan voice with one demand: Get data centers away from my house. Years of backlash from a growing segment of the public led to an election that, while focused on the policies of President Trump, was also a referendum on data center development. Forty of the 41 ballot measures designed to put restrictions on the industry passed in November, and Democrats seeking to slow down data centers won big in development hot spots such as Texas, Ohio and Georgia. But the juggernaut that is data center development — Cushman &amp; Wakefield put the estimated amount under construction and consideration at $2.3 trillion — isn’t pausing. There’s simply a massive pipeline across the country. “There is a significant approved project set that&#8217;s in flight,” said Jay Dietrich, research director for sustainability and energy at the digital infrastructure-focused Uptime Institute. “Essentially, the next two years are baked in.” However, the way data centers get built, and where developers build, is likely to evolve, as those developers begin to bend to public sentiment and changes in permitting start to widen the map of potential sites. Local control isn’t going away, but more localities may have to reckon with their own data center policy. “I would imagine that it means that they will probably be a bit more expensive and take longer, and probably move to different locations,” said Aimee Witteman, chief impact officer for the Urban Land Institute, which just released a guide for communities looking to steer data center development. “Developers will be facing more scrutiny for what they’re delivering to communities. We’re quickly moving from an era where the initial preliminary constraints were securing land and power, and now it&#8217;s also securing community trust.” Few believe the data center backlash is going away. Adam Waitkunas, co-founder of Milldam Public Relations, a firm that specializes in working with the dat",
+      "source": "Comm. Observer",
+      "cat": "Commercial",
+      "date": "2026-12-17T16:13:06+00:00",
+      "bullets": [
+        "40 of 41 ballot measures restricting data centers passed in Nov 2024; bipartisan opposition in TX, OH, GA",
+        "$2.3 trillion data center pipeline remains 'in flight' despite public backlash and zoning constraints",
+        "Democrats won data center restrictions in key development hot spots; regulatory risk rising for 2025+"
+      ],
+      "summary": "Despite a major public backlash reflected in 40 of 41 passed ballot measures restricting data center development in November 2024, the data center pipeline remains massive at an estimated $2.3 trillion under construction or consideration. Democrats achieved electoral wins opposing data centers in Texas, Ohio, and Georgia—formerly leading development markets. Advocates argue a 'significant approved project set' will continue despite new local resistance.",
+      "impact": "Data center development bottlenecks and regulatory hostility in Texas, Ohio, and Georgia will redirect capital and construction labor to alternative markets and may suppress land values in those states, freeing capital for multifamily in secondary markets. However, the $2.3T pipeline and ongoing approvals mean construction cost inflation and labor competition will persist in Sun Belt metros where data centers remain viable (parts of TX, GA, FL, NC). Multifamily developers should monitor where data center projects are approved vs. blocked; approved markets face tighter labor and material costs through 2027–2028."
+    },
+    {
+      "title": "Orlando Suburb Selling Land for Mixed-Use Project",
+      "link": "https://www.connectcre.com/stories/orlando-suburb-selling-land-for-mixed-use-project/",
+      "excerpt": "The Eustis City Council will vote on selling 2.39 acres at 601 Northshore Dr., home to the Eustis Community Center, to CynerGreen Development for $1.34 million, Orlando Business Journal reported. CynerGreen Development is planning a $70 million mixed-use project called Aquilo on the Lake Eustis waterfront. The plan calls for an 86-room boutique hotel, 18 townhomes, 13,000 square feet of commercial space, event space and a 298-space parking garage. A national hotel brand must sign on before vertical construction begins. The developer would submit a site plan within a year and finish within five years of closing. The city could buy the land back at the sale price if site work doesn&#8217;t start within three years of closing. Community center programs would move to Eustis Memorial Library, which the city would renovate for $2 million to $3 million. The post Orlando Suburb Selling Land for Mixed-Use Project appeared first on Connect CRE.",
+      "source": "Connect CRE",
+      "cat": "Commercial",
+      "date": "2026-12-17T15:40:04+00:00",
+      "bullets": [
+        "Eustis, FL (Orlando suburb) selling 2.39 acres for $1.34M to CynerGreen for $70M mixed-use 'Aquilo' project",
+        "Plan: 86-room boutique hotel, 18 townhomes, 13K SF retail, 298-space parking on Lake Eustis waterfront",
+        "Vertical construction contingent on national hotel brand commitment; city retains buyback option if work doesn't start within 3 years"
+      ],
+      "summary": "The Eustis City Council is voting to sell 2.39 acres at 601 Northshore Drive to CynerGreen Development for $1.34 million to enable a $70 million mixed-use waterfront project called Aquilo on Lake Eustis. The project calls for an 86-room boutique hotel, 18 townhomes, 13,000 square feet of commercial space, event venues, and a 298-space parking garage. Vertical construction is contingent on a national hotel brand signing a commitment, with a one-year site plan submission deadline and five-year build timeline.",
+      "impact": "Limited relevance to multifamily development strategy. The 18-unit townhome component is negligible within a $70M mixed-use project; market is small and suburban. However, the hotel-led, branded mixed-use structure and contingency on hospitality anchor demand is a cautionary note: smaller submarkets (Eustis) may struggle to attract multifamily-only capital or development; mixed-use and hospitality bundling may be necessary to justify project economics in secondary markets. Developers should track whether boutique hotels displace multifamily in underperforming smaller metros."
+    },
+    {
+      "title": "United American Land Plans 812 Residential Units at 54 Willoughby Street",
+      "link": "https://commercialobserver.com/2026/12/united-american-land-residential-54-willoughby-street/",
+      "excerpt": "Development firm United American Land (UAL) is planning to build a 54-story, 812-unit mixed-use building at 54 Willoughby Street in Downtown Brooklyn, according to plans filed Dec. 11 with the New York City Department of City Planning. If the zoning application is approved, the property would span 542,111 square feet of floor area, with 530,065 square feet of residential space and 12,046 square feet of ground-floor retail space, according to the application. Of the 812 units planned for the property, 203 would be permanently affordable. The property next to the Jay Street-MetroTech subway station is currently a 12-parcel site spanning 136-146 Lawrence Street, 44-60 Willoughby Street and 383-395 Jay Street. The buildings on the sites would be demolished to make way for the new apartment complex. In addition, the proposed project would require a subway stair relocation within the development site, but UAL has filed a request to waive that requirement. A spokesperson for UAL did not immediately respond to Commercial Observer’s request for comment. Only a block away, UAL is also working on the makeover of 422 Fulton Street, formerly home to department store Macy’s. The firm is planning to open BKX, a five-floor retail and amusement establishment that will house shopping, dining, immersive attractions, and other community initiatives. “Rather than pursuing a traditional retail redevelopment, we’re creating a destination that reflects how people want to spend time today — bringing together entertainment, dining, retail and community under one roof,” Albert Laboz, a principal at UAL, previously told CO. “BKX represents our belief in Downtown Brooklyn and its future as one of New York City’s most dynamic mixed-use neighborhoods, where people come to live, work, learn and explore.” UAL’s proposed project at 54 Willoughby Street is also directly across the street from Lonicera Partners and Rabina’s 55 Willoughby, a 43-story multifamily complex that just received $226 million ",
+      "source": "Comm. Observer",
+      "cat": "Commercial",
+      "date": "2026-12-17T15:30:10+00:00",
+      "bullets": [
+        "United American Land planning 54-story, 812-unit tower at 54 Willoughby St, Downtown Brooklyn; 203 units permanently affordable",
+        "Site spans 12 parcels (136-146 Lawrence, 44-60 Willoughby, 383-395 Jay); next to Jay Street-MetroTech subway",
+        "542K SF total (530K residential, 12K retail); zoning application filed Dec 11; subway stair relocation waiver requested"
+      ],
+      "summary": "United American Land filed a zoning application on December 11 for a 54-story, 812-unit mixed-use residential development at 54 Willoughby Street in Downtown Brooklyn. The 542,111-square-foot project comprises 530,065 square feet of residential space and 12,046 square feet of ground-floor retail. Of the 812 units, 203 would be permanently affordable. The site, adjacent to the Jay Street-MetroTech subway station, requires demolition of 12 existing buildings and a request to waive subway stair relocation requirements.",
+      "impact": "Major competitive supply pipeline signal for Brooklyn and Downtown Brooklyn submarket: 812 units (203 affordable) hitting market ca. 2027–2029 will add significant new rental stock in a transit-rich submarkt. For competing developers already operating or in underwriting in Downtown Brooklyn/DUMBO/Williamsburg: this high-density, transit-proximate project raises competitive rents pressure and may cannibalize Class B/C properties. Affordable unit requirement (25%) signals sustained regulatory/political appetite for inclusionary zoning in NYC; underwriting must assume 25%+ affordable mandates citywide. Project approval timeline and construction start will also benchmark cost and financing conditions for similar scale developments."
+    },
+    {
+      "title": "ABC Carpet & Home Signs 5K-SF Office Lease Near Union Square",
+      "link": "https://commercialobserver.com/2026/12/abc-carpet-home-lease-37-union-square-west/",
+      "excerpt": "A carpet and luxury home furnishings company with a storefront near Manhattan’s Union Square has leased office space not too far from it. ABC Carpet &amp; Home signed a five-year, 4,625-square-foot office lease on the entire fifth floor of Brause Realty’s 37 Union Square West, which will support its storefront operations two blocks away at 888 Broadway, according to the brokers at Lee &amp; Associates NYC. Asking rent for the office space was $48 per square foot, the brokers said. “Given ABC Carpet &amp; Home’s long-standing presence in the neighborhood, 37 Union Square West was a natural fit for the company’s offices,” Lee &amp; Associates NYC’s Todd Korren, who represented the landlord and the tenant alongside Woody King, said in a statement. “The space offers exceptional views of Union Square, excellent value and the convenience of being just blocks from its flagship store.” The David Brause-led firm acquired the 19,434-square-foot property near the northeast corner of Union Square from Martin Feinberg for $16.5 million in 2024, according to social media platform Traded. The building appears to be a hub for health and wellness services such as Hype Gym, J2FIT Strength &amp; Conditioning and Center Aesthetic &amp; Dermatology. Mark Hallum can be reached at mhallum@commercialobserver.com.",
+      "source": "Comm. Observer",
+      "cat": "Commercial",
+      "date": "2026-12-17T15:23:14+00:00",
+      "bullets": [
+        "ABC Carpet & Home leased 4,625 SF office (entire 5th floor) at 37 Union Square West for 5 years at $48/SF",
+        "Tenant's flagship storefront is 2 blocks away at 888 Broadway; office supports retail operations and corporate",
+        "Landlord David Brause acquired property from Martin Feinberg for $16.5M; office lease indicates stabilized Union Square office demand"
+      ],
+      "summary": "ABC Carpet & Home, the Manhattan carpet and luxury home furnishings retailer, signed a five-year office lease for 4,625 square feet on the entire fifth floor of 37 Union Square West at $48 per square foot asking rent. The office space, which provides operational support for the company's flagship storefront two blocks away at 888 Broadway, underscores the company's long-standing presence in the Union Square neighborhood.",
+      "impact": "Minimal direct impact to multifamily development. However, the lease at $48/SF for Class A office near Union Square in 2024–2025 reflects stable (not inflated) Manhattan office rents in iconic retail neighborhoods; this is a relatively soft signal for office space. For multifamily developers considering ground-floor retail in Manhattan: retail tenants like ABC are still anchored to historic neighborhoods and paying moderate rents, suggesting limited pricing power for ground-floor retail unless mixed with high-volume, transient, or food/beverage tenants. Luxury retail + corporate office combo is niche."
+    },
+    {
+      "title": "Doral JV Eyeing Nearly 900 Apartment Units",
+      "link": "https://www.connectcre.com/stories/doral-jv-eyeing-nearly-900-apartment-units/",
+      "excerpt": "A joint venture of Greystar and Northwestern Mutual Life Insurance Co. paid $20.03 million for 7.33 acres at the Miami International Mall in Doral, FL, where it plans to build apartments, the South Florida Business Journal reported. Easton Group sold the former Sears site at 1625 N.W. 107th Ave. to the joint venture. Easton bought the parcel for $17.1 million in 2024 after Sears closed the store. The land is for the first of three phases: 292 units in buildings up to six stories. The venture has an option through March 2028 on a 5.66-acre second-phase site planned for 230 units. Plans filed in June by Easton Group and Greystar call for 896 apartments on 25.6 acres. The last 374 units could go up on an adjacent JCPenney parcel if that store, which is still open, ever closes. The post Doral JV Eyeing Nearly 900 Apartment Units appeared first on Connect CRE.",
+      "source": "Connect CRE",
+      "cat": "Commercial",
+      "date": "2026-12-17T15:21:08+00:00",
+      "bullets": [
+        "Greystar/Northwestern Mutual JV paid $20.03M for 7.33 acres at Miami International Mall in Doral; 292 units Phase 1",
+        "Site is former Sears lot; Easton Group bought it for $17.1M in 2024 post-closure; JV has option on second 5.66-acre phase (230 units)",
+        "Full build-out plan: 896 units across 25.6 acres on three phases; JCPenney parcel (374 units) contingent on store closure"
+      ],
+      "summary": "A joint venture of Greystar and Northwestern Mutual Life Insurance acquired 7.33 acres at Miami International Mall in Doral for $20.03 million, paying a $2.93 million premium over Easton Group's 2024 acquisition price of $17.1 million for the former Sears site. Phase 1 plans 292 units in buildings up to six stories. The venture holds an option through March 2028 on a 5.66-acre second phase (230 units). The full three-phase master plan envisions 896 units on 25.6 acres, with 374 potential units contingent on the JCPenney store's eventual closure.",
+      "impact": "Doral multifamily supply surge signals developer confidence in Miami-Dade job and population growth. The 896-unit pipeline is substantial for the Doral/International Mall submarket; on a typical 60–70% absorption pace, this will take 4–5 years to absorb. For competing developers in Doral and central Miami-Dade: expect rent pressure and extended lease-up timelines 2027–2030 as multiple large projects deliver. The staged, option-based structure (contingent on JCPenney closure) also shows developer sensitivity to retail anchor risk; multifamily rents and demand in suburban centers remain dependent on retail/employment draw. Insurance-backed capital (Northwestern Mutual) indicates institutional appetites remain strong for Sunbelt workforce housing."
+    },
+    {
+      "title": "ORIX Inks $83M Loan to Buy Buckhead Apartment Property",
+      "link": "https://www.connectcre.com/stories/orix-inks-83m-loan-to-buy-buckhead-apartment-property/",
+      "excerpt": "ORIX Corporation acquired multifamily properties in Atlanta and Austin for a combined total of $180 million. CBRE arranged an $83 million loan from New York Life for ORIX Corporation USA to finance the acquisition of AMLI Lenox, the Atlanta property. It was 96% occupied at the time of the financing. AMLI Residential was the seller. AMLI Lenox is a 391-unit, Class A 24-story high-rise multifamily community in Atlanta’s Buckhead neighborhood. Built in 2020, the property has been rebranded as Akari Buckhead. ORIX USA’s business plan calls for significant capital improvements to modernize the community’s amenities, elevate the resident experience, drive meaningful value creation and generate compelling value-add returns. Amenities include a rooftop pool and cabanas, as well as garden terraces and grilling stations. It also includes an exclusive penthouse clubroom, a wine-tasting room, a terrace, and a private fitness center. ORIX USA and its subsidiaries include Boston Financial, Lument, Hilco Global, and NXT Capital. The post ORIX Inks $83M Loan to Buy Buckhead Apartment Property appeared first on Connect CRE.",
+      "source": "Connect CRE",
+      "cat": "Commercial",
+      "date": "2026-12-17T14:56:08+00:00",
+      "bullets": [
+        "ORIX Corp acquired AMLI Lenox (391 units, Class A, 2020-built) in Buckhead Atlanta; New York Life financed $83M",
+        "Property was 96% occupied at financing; rebranded as Akari Buckhead; ORIX plans significant capital improvements and value-add strategy",
+        "ORIX also acquired multifamily in Austin (combined $180M); signal of institutional appetite for Class A stabilized Sunbelt assets"
+      ],
+      "summary": "ORIX Corporation, with an $83 million loan from New York Life arranged by CBRE, acquired AMLI Lenox, a 391-unit Class A 24-story high-rise in Atlanta's Buckhead neighborhood. The property, built in 2020 and 96% occupied at the time of financing, has been rebranded as Akari Buckhead. ORIX's business plan includes significant capital improvements to modernize amenities, elevate resident experience, and drive value-add returns. ORIX also acquired a multifamily property in Austin as part of a combined $180 million acquisition spree.",
+      "impact": "Institutional capital deployment in Class A stabilized Buckhead multifamily at <$212K/unit ($83M ÷ 391) signals cap-rate compression and low available stock; ORIX's value-add strategy (not distressed acquisition) confirms investor confidence in Buckhead rents and tenant demand. However, 96% occupancy and existing Class A status mean limited upside via unit-level rent growth; value creation likely comes from operational leverage and amenity premiums (rooftop pool, wine room, terrace upgrades). For Buckhead and Midtown Atlanta developers: Class A product sells readily to institutional capital; Class B/C repositioning is competitive. New York Life's $83M deployment also signals strong debt appetite for Sunbelt multifamily; construction financing and stabilized refinancing remain available."
+    },
+    {
+      "title": "Audi Spending $4B on Central Georgia Plant",
+      "link": "https://www.connectcre.com/stories/audi-spending-4b-on-central-georgia-plant/",
+      "excerpt": "Audi intends to invest around $4 billion and create approximately 4,500 jobs at a manufacturing plant at the Middle Georgia Mega Site. Construction of the plant, designed to assemble up to 200,000 vehicles annually, is scheduled to begin in 2027. Production is planned to start in the early 2030s, with a focus on Audi’s SUVs tailored to North American customers. The investment marks a long-term commitment to the United States and will establish North America as a major pillar of Audi&#8217;s global production network. It’s Audi’s first US production site. Nearly $1 billion in incentives were offered to Audi for the first phase of the project. Gernot Döllner, Chairman of the Board of Management of AUDI AG, says: “We have much greater ambitions for Audi in America. The United States is one of the world&#8217;s most important premium markets, and we have not yet realized our full potential. We are determined to change that — with premium products, a stronger brand and a competitive local production base. This is about building a stronger Audi business in America — not simply about building a factory.” The post Audi Spending $4B on Central Georgia Plant appeared first on Connect CRE.",
+      "source": "Connect CRE",
+      "cat": "Commercial",
+      "date": "2026-12-17T14:25:41+00:00",
+      "bullets": [
+        "Audi committing $4B to new manufacturing plant at Middle Georgia Mega Site; ~4,500 jobs; construction starts 2027, production 2030s",
+        "Plant designed for 200K vehicles/year (SUVs for North America); first Audi US production facility; ~$1B in state/local incentives",
+        "Major employer anchor will drive population and job in-migration to Central Georgia labor shed over 2027–2035"
+      ],
+      "summary": "Audi announced a $4 billion investment in a new manufacturing plant at the Middle Georgia Mega Site, with an expected creation of approximately 4,500 jobs. Construction is scheduled to begin in 2027, with production starting in the early 2030s, initially focusing on SUVs tailored to North American customers. The commitment includes nearly $1 billion in state and local incentives and marks Audi's first US production facility.",
+      "impact": "Transformational demand signal for multifamily in Central Georgia (Macon/Bibb County and surrounding metro): 4,500 jobs (Audi direct, plus contractors, logistics, suppliers) will drive sustained 2026–2035 population in-migration and wage growth. For multifamily developers: opportunity to acquire/entitle sites in Macon, Bibb County, surrounding suburbs, and along I-75 corridor by 2026; construction starts in 2027 and production by 2030s mean lease-up will accelerate 2029–2032. This is a classic supply-constrained demand window: land should appreciate 15–25% annually through 2027. Coordinate with local incentive agencies for potential TIF/PILOT/property tax abatement for workforce housing near the plant. Construction labor inflation will spike 2026–2028."
+    },
+    {
+      "title": "Barings Refis Sun Belt Industrial Portfolio With $224M Loan",
+      "link": "https://commercialobserver.com/2026/12/barings-sun-belt-industrial/",
+      "excerpt": "A joint venture between AEW Capital Management and Growth Capital Partners has sealed a $223.6 million loan to refinance a 10-property industrial portfolio in the Southern U.S., Commercial Observer has learned. Barings closed the first-mortgage debt for the warehouses and distribution facilities, which total 13 buildings encompassing 3.9 million square feet. The properties are in the Sun Belt markets of Nashville, Houston, Atlanta, Charlotte, San Antonio, and Jacksonville, Fla. “The portfolio&#8217;s modern, highly functional industrial assets, along with its geographic diversification across six key Sun Belt logistics markets, make this a compelling financing opportunity,” Jonathan Neff, managing director at Barings, said in a statement. The properties in the portfolio include Stockbridge in Gastonia, N.C., and Lakemont in Fort Mill, S.C., two cities just outside Charlotte; 1171 Vaughn and Port North, both in Portland, Tenn., north of Nashville; Fort Bend in Missouri City, Texas, and Westside I-10 in Brookshire, Texas, two cities outside Houston; Rittiman in San Antonio; Alta Drive in Jacksonville; and 1001 Cherry in Braselton, Ga., northeast of Atlanta. The portfolio consists of largely newer warehouses and distribution facilities with seven of the 10 properties delivered in 2023 or 2024. The assets have seen strong leasing momentum in 2026 with two full-building leases eclipsing more than 320,000 square feet at the portfolio’s Houston-area properties. “This financing positions a high-quality portfolio of modern industrial assets well for the next phase of our business plan,” John P. Dobbins, partner and chief financial officer at Growth Capital Partners, said in a statement. AEW Capital Management did not immediately return a request for comment. Andrew Coen can be reached at acoen@commercialobserver.com.",
+      "source": "Comm. Observer",
+      "cat": "Commercial",
+      "date": "2026-12-17T13:30:07+00:00",
+      "bullets": [
+        "AEW/Growth Capital Partners refinanced 10-property Sun Belt industrial portfolio ($223.6M loan from Barings) across 6 logistics markets",
+        "Portfolio: 3.9M SF, 13 buildings in Nashville, Houston, Atlanta, Charlotte, San Antonio, Jacksonville; modern, functional assets",
+        "Portfolio refi signal of strong debt availability for stabilized industrial; Sun Belt logistics demand remains institutional-grade fundable"
+      ],
+      "summary": "A joint venture between AEW Capital Management and Growth Capital Partners closed a $223.6 million refinance through Barings for a 10-property industrial portfolio totaling 3.9 million square feet across 13 buildings. Properties span six Sun Belt logistics markets: Nashville, Houston, Atlanta, Charlotte, San Antonio, and Jacksonville, Florida. Barings characterized the portfolio's modern, highly functional assets and geographic diversification across key logistics markets as 'compelling' lending fundamentals.",
+      "impact": "Limited direct multifamily impact. However, the strong refinance availability and stable underwriting for Sun Belt industrial signals institutional debt appetite and stable industrial fundamentals in core Sun Belt metros (ATL, HOU, CLT, NSH, JAX). This validates that regional logistics/e-commerce growth is durable; supporting multifamily demand (renter job stability, wage growth) in these same markets remains solid through 2025–2027. For multifamily developers in Nashville, Houston, Atlanta, Charlotte: industrial strength and logistics job growth underpin resident employment and rent growth; deploy capital accordingly in metros with logistics concentration."
+    },
     {
       "title": "Nonprofit Federal Defenders Renew Three-Floor Office Lease in Foley Square",
       "link": "https://www.connectcre.com/stories/nonprofit-federal-defenders-renew-three-floor-office-lease-in-foley-square/",
@@ -32,147 +167,12 @@
       "cat": "Commercial",
       "date": "2026-12-16T22:08:10+00:00",
       "bullets": [
-        "Federal Defenders renewed 36,447 SF lease at 52 Duane St., Downtown Manhattan, floors 8-10.",
-        "Long-term renewal signals stable demand for legal/court-adjacent office in Foley Square submarket.",
-        "Privately held building; rare asset type in City Hall market with institutional tenant lock."
+        "Federal Defenders of New York (nonprofit) renewed 36.4K SF office lease (8th, 9th, 10th floors) at 52 Duane St, Downtown Manhattan",
+        "CBRE brokered; long-term renewal for legal services tenant near Foley Square/City Hall courts district",
+        "52 Duane is rare privately held building in City Hall market (1935-built); signals stability and legal services demand Downtown"
       ],
-      "summary": "Federal Defenders of New York renewed its full 36,447-square-foot lease at 52 Duane St. in Downtown Manhattan for three full floors (8–10) in a long-term deal. The 1935-built property, privately held by the Salzhauer family, is positioned as the only independent office in the Foley Square/City Hall market. The renewal underscores sustained demand among legal and court-adjacent service tenants for proximity to lower Manhattan's courthouse cluster.",
-      "impact": "Minimal direct multifamily relevance. Signals stable institutional office demand in lower Manhattan, but does not meaningfully affect apartment supply, demand, or development economics in any residential submarket."
-    },
-    {
-      "title": "Chase Bank Snaps Up Former Rite Aid Location in Brooklyn",
-      "link": "https://www.connectcre.com/stories/chase-bank-snaps-up-former-rite-aid-location-in-brooklyn/",
-      "excerpt": "Chase Bank has purchased a 21,780-square-foot property formerly occupied by Rite Aid at 2064 Mill Ave. in Old Mill Basin, Brooklyn for $6,500,000. Katz &amp; Associates’ Michael Peguero and Sean Philipps represented the landlord, and Jack Chera of RIPCO Real Estate represented Chase Bank. “We’re excited to have completed this transaction on behalf of our landlord client,” said Peguero. “With Chase Bank already operating branches in the area, the conversation initially began as a potential lease. After further discussions, purchasing the property ultimately made the most sense.” The deal highlights strong demand among major financial institutions for well-positioned neighborhood retail assets, according to Katz &amp; Associates. It also points to continued activity in Brooklyn&#8217;s retail real estate market The post Chase Bank Snaps Up Former Rite Aid Location in Brooklyn appeared first on Connect CRE.",
-      "source": "Connect CRE",
-      "cat": "Commercial",
-      "date": "2026-12-16T21:52:24+00:00",
-      "bullets": [
-        "Chase Bank purchased 21,780 SF former Rite Aid at 2064 Mill Ave., Old Mill Basin, Brooklyn for $6.5M.",
-        "Major bank converted lease negotiation to purchase; signals confidence in neighborhood retail fundamentals.",
-        "Strong demand by financial institutions for well-positioned neighborhood retail; retail market stabilizing in Brooklyn."
-      ],
-      "summary": "Chase Bank purchased a 21,780-square-foot property formerly occupied by Rite Aid in Old Mill Basin, Brooklyn for $6.5 million. The transaction began as a potential lease but evolved into an acquisition after discussions with the landlord. The deal reflects strong ongoing demand from major financial institutions for neighborhood retail assets in Brooklyn and signals continued market activity in the borough's retail real estate sector.",
-      "impact": "Minimal direct multifamily relevance. Chase's purchase of neighborhood retail anchors reflects stabilization in Brooklyn's retail leasing and consumer confidence, which indirectly supports residential demand in adjacent submarkets like Old Mill Basin, but no direct supply or financing implications for apartment development."
-    },
-    {
-      "title": "Capital Markets Team of Maher and Pullen Rejoins Cushman & Wakefield in Boston",
-      "link": "https://www.connectcre.com/stories/capital-markets-team-of-maher-and-pullen-rejoins-cushman-wakefield-in-boston/",
-      "excerpt": "Cushman &amp; Wakefield has hired Edward “Woody” Maher Jr. and Matthew Pullen as executive vice chairs to lead the firm’s Institutional Capital Markets business across New England and serve as leaders of the firm’s Life Sciences Capital Markets business across the Americas. Partners for more than 15 years, Maher and Pullen are returning to Cushman &amp; Wakefield, having previously spent a combined 25+ years at the company. “We are thrilled to welcome Woody and Matt back to Cushman &amp; Wakefield,” said Victoria Malkin, president, Americas Markets for Cushman &amp; Wakefield. “The capital markets environment is increasingly complex; the unique insights and exceptional advice Woody and Matt bring will be an incredible resource to our clients and our Capital Markets teams.” Over the past decade alone, Maher and Pullen have advised their clients on more than 175 transactions totaling in excess of $26 billion across nearly every major asset class, with a particular focus on office and life science assets. The post Capital Markets Team of Maher and Pullen Rejoins Cushman &amp; Wakefield in Boston appeared first on Connect CRE.",
-      "source": "Connect CRE",
-      "cat": "Commercial",
-      "date": "2026-12-16T21:38:56+00:00",
-      "bullets": [
-        "Cushman & Wakefield hired Edward Maher Jr. and Matthew Pullen as EVCs for New England institutional capital markets.",
-        "Duo advised on 175+ transactions exceeding $26B; focus on office and life sciences assets.",
-        "Capital markets talent concentration signals active institutional deal flow in Northeast, particularly life sciences."
-      ],
-      "summary": "Cushman & Wakefield has hired Edward 'Woody' Maher Jr. and Matthew Pullen as executive vice chairs to lead institutional capital markets across New England and life sciences capital markets across the Americas. The partners, who previously spent 25+ years at the firm, bring over a decade of advisory experience on 175+ transactions worth $26 billion, with a focus on office and life sciences assets across nearly every major asset class.",
-      "impact": "Moderate Boston relevance: hiring of senior capital markets talent signals active institutional investor appetite for large deals in New England, particularly life sciences and office. This translates to competitive capital environment for multifamily, with institutional sponsors seeking scale deals; also suggests strong Boston/New England economy (life sciences, office absorption), which supports long-term apartment demand growth in the Boston metro."
-    },
-    {
-      "title": "Walker Webcast: Cityview’s Sean Burton on Multifamily Investment Opportunities and Working with Policymakers",
-      "link": "https://www.connectcre.com/stories/walker-webcast-cityviews-sean-burton-on-multifamily-investment-opportunities-and-working-with-policymakers/",
-      "excerpt": "Co-founder of real estate investment manager Cityview, Sean Burton has worn a number of other hats, from incoming chair of the Los Angeles Chamber of Commerce to co-founder of Genesis Builders, an initiative to help with rebuilding in Altadena following the devastating January 2025 wildfires in Southern California. All of them came into the discussion during Burton&#8217;s hour-long conversation with Walker &amp; Dunlop CEO Willy Walker on the latest Walker Webcast. Founded in 2003, Cityview has long been active in the multifamily market of its native Los Angeles. However, Walker pointed out that the company has been moving eastward in recent years, &#8220;covering all the western hotspots very well&#8221; and most recently investing in Boston. It&#8217;s a commitment the firm made as long ago as 2020, although implementing it was delayed by the pandemic. The national expansion isn&#8217;t occurring indiscriminately, though. &#8220;We definitely have concerns about the overbuilding in the Sunbelt,&#8217; Burton told Walker. &#8220;A lot of that supply is still absorbing, as you know, but there are some excellent markets east of the Mississippi.&#8221; Boston, in particular, said Burton, is a &#8220;terrific, stable&#8221; market that has &#8220;great jobs and great educational institutions and not a ton of new supply and some good barriers to entry. So we&#8217;re definitely expanding, but we&#8217;re doing it very thoughtfully and cautiously.&#8221; Asked to choose the most viable of three current investment scenarios for multifamily, Burton picked repositioning of troubled assets. &#8220;We&#8217;re a firm that&#8217;s done a lot of development,&#8221; he said. &#8220;About 40% of our projects have been development, but we haven&#8217;t put a shovel in the ground in four years. Not because we haven&#8217;t seen opportunities, but because when you can buy at a 20% or 30% or 40% discount to what it costs you to build, why would you put a shovel in the ground?&#8221;",
-      "source": "Connect CRE",
-      "cat": "Commercial",
-      "date": "2026-12-16T21:13:42+00:00",
-      "bullets": [
-        "Cityview co-founder Sean Burton confirms eastward expansion into Boston multifamily market since 2020.",
-        "Company explicitly avoiding overbuilt Sunbelt; targeting 'terrific, stable' Boston market with east-of-Mississippi focus.",
-        "Major LA-based operator de-risking Sunbelt supply glut, selecting tier-1 Northeast coastal markets for new capital."
-      ],
-      "summary": "Cityview co-founder Sean Burton discussed the firm's multifamily investment strategy during a Walker & Dunlop webcast, confirming expansion eastward into Boston after a 2020 commitment delayed by the pandemic. Burton stated the firm has concerns about Sunbelt overbuilding and absorption challenges, and is instead targeting 'terrific, stable' markets east of the Mississippi, with Boston as a particular focus. Cityview also recently took on leadership roles in Altadena, California rebuild efforts post-wildfires.",
-      "impact": "BOSTON MULTIFAMILY DEMAND SIGNAL: A major West Coast multifamily operator (Cityview, ~$10B+ AUM) explicitly de-risking Sunbelt supply and deploying capital to Boston signals institutional recognition of Sunbelt oversupply and shift of dry powder to constrained, supply-limited Northeast markets. This validates Boston as a preferred acquisition/development market for experienced sponsors and may intensify competition for land, existing assets, and financing in that metro; also confirms Sunbelt (Phoenix, Austin, Dallas, Nashville) supply saturation reducing investment returns and limiting near-term development economics in those markets."
-    },
-    {
-      "title": "Boston Children’s Pays $265M for Remaining Stake in Fenway Office and Lab Building",
-      "link": "https://www.connectcre.com/stories/boston-childrens-pays-265m-for-remaining-stake-in-fenway-office-and-lab-building/",
-      "excerpt": "Boston Children&#8217;s Hospital has completed its acquisition of 421 Park Dr., an office and lab building in Boston&#8217;s Fenway neighborhood, from Alexandria Real Estate Equities. The Boston Business Journal reported that the hospital paid $265 million for the remaining stake in the under-construction property. The hospital acquired 268,000 square feet of the property for $173 million in 2023. The latest purchase gives it the remainder of the 850,000-square-foot building, reported the Business Journal. Alexandria disclosed the pending sale in its third-quarter earnings release without identifying the buyer. “The acquisition of the remaining research space at 421 Park Drive,” Children’s said in a statement, “strengthens Boston Children’s investment in essential research facilities and reinforces its commitment to provide its researchers with state-of-the-art lab ready space for the benefit of patients well into the future.” 421 Park is part of Alexandria&#8217;s Fenway Megacampus, for which it paid $1.5 billion in 2021. The post Boston Children&#8217;s Pays $265M for Remaining Stake in Fenway Office and Lab Building appeared first on Connect CRE.",
-      "source": "Connect CRE",
-      "cat": "Commercial",
-      "date": "2026-12-16T20:58:30+00:00",
-      "bullets": [
-        "Boston Children's Hospital paid $265M for remaining stake in 421 Park Dr., Fenway; total building value $438M.",
-        "Alexandria Real Estate exiting stake; Children's acquiring 850,000 SF office/lab building for research use.",
-        "Life sciences anchor tenant consolidating control of research campus; signals institutional demand for lab/research real estate in Boston."
-      ],
-      "summary": "Boston Children's Hospital completed acquisition of the remaining stake in 421 Park Dr., a Fenway office and lab building, from Alexandria Real Estate Equities for $265 million. Combined with an earlier $173 million purchase in 2023, Children's now owns the entire 850,000-square-foot building. The property is part of Alexandria's $1.5 billion Fenway Megacampus, acquired in 2021, and represents Children's strategic investment in state-of-the-art research facilities.",
-      "impact": "BOSTON LIFE SCIENCES CONSOLIDATION: Major research institution using balance sheet to own lab/office campus outright signals strong life sciences anchor tenant economics and institutional commitment to Boston innovation corridor. This reduces multifamily competition for Fenway-adjacent land and confirms Boston life sciences ecosystem strength (which drives professional job creation and renter demand), but may limit future life sciences real estate market supply and financing dynamics if institutional holder-ships proliferate over developer/REIT ownership."
-    },
-    {
-      "title": "As Many as 7 in 10 New York Jobs Affected by AI: Report",
-      "link": "https://commercialobserver.com/2026/12/kathy-hochul-futureworks-report-ai-jobs-new-york/",
-      "excerpt": "Even though artificial intelligence has not made a significant impact on job numbers in New York, Gov. Kathy Hochul is getting prepared. Hochul released a report Wednesday showing that while employment peaked at 10 million workers statewide this year, there is a need for new pathways for entry-level work and “wage insurance” for people who lose their jobs to AI to help soften the blow from automation. A wage insurance through the New York State Department of Labor could help workers who are displaced and forced to take lower-paying jobs with a little extra cushion to cover living expenses. However, the report was vague regarding how that insurance might work. The study, compiled by the state’s FutureWorks commission, found that between 60 and 70 percent of jobs in New York can be augmented by AI, but not replaced entirely. The emerging technology is causing workers to undergo additional training, rather than triggering staffing reductions or increases. But while the state’s workforce appears healthy, getting a job continues to be a struggle for new graduates who lack work experience. “I talk to so many young people doing everything they’re supposed to. … They can’t find entry-level jobs anymore,” Hochul said in a Wednesday announcement. “If you can’t get that first job, how are you ever going to be that person who is running things or a position of power or authority?” From 2022 to 2025, job postings for entry-level positions shrank by 20 percent, the commission found. Women in office and administrative support jobs who don’t hold a degree — about 700,000 positions — are the most likely to be replaced, according to the report. Hochul’s administration is hoping to address that dynamic through retraining and other programs to help that segment of the middle class avoid unemployment. A glimmer of hope exists in the report, however, with about 10 to 15 percent of occupations creating an opportunity for more new hires thanks to AI. In New York City specifically, tech fir",
-      "source": "Comm. Observer",
-      "cat": "Commercial",
-      "date": "2026-12-16T20:21:15+00:00",
-      "bullets": [
-        "NY state report: 60-70% of jobs in New York can be augmented by AI but not entirely replaced.",
-        "Gov. Hochul proposes wage insurance for displaced workers; AI not yet significantly impacting job numbers statewide.",
-        "Employment peaked at 10M workers in 2025; policy focus on entry-level pathways and worker retraining."
-      ],
-      "summary": "Gov. Kathy Hochul released a report Wednesday indicating that while employment in New York peaked at 10 million workers statewide in 2025, between 60 and 70 percent of jobs can be augmented by AI but not entirely replaced. The state's FutureWorks commission found that emerging technology is triggering additional worker training rather than layoffs or hiring surges. Hochul is proposing wage insurance and new entry-level job pathways to soften workforce disruption from automation.",
-      "impact": "MODERATE NEW YORK DEMAND UNCERTAINTY: If 60–70% of NY jobs face AI augmentation, long-term wage growth and hiring may face headwinds, potentially softening apartment demand growth and rent growth elasticity in NYC. However, timing is uncertain (policy is nascent, job losses not yet visible), and the state's focus on wage insurance and retraining suggests policy intent to buffer demand. Developers should monitor labor market data closely in NYC; near-term demand likely remains solid, but long-term underwriting for NYC multifamily should assume moderated wage/employment growth post-2026."
-    },
-    {
-      "title": "Gap-Anchored Retail Condominium Sells to Aurora Capital for $27M",
-      "link": "https://commercialobserver.com/2026/12/170-broadway-sale-aurora-capital/",
-      "excerpt": "A foreclosed-upon retail condo in Lower Manhattan has found a new owner. The Gap-anchored, three-level retail space at 170 Broadway was purchased by an entity of Aurora Capital Associates for $26.5 million, according to city records filed Wednesday. The property, which spans 16,135 square feet at the corner of Broadway and Maiden Lane, was previously owned by Crown Acquisitions and PPF Retail, a Morgan Stanley real estate adviser fund. The pair paid $70.1 million for the building in 2014 and took out a $70 million loan in 2015. The firms were hit with a foreclosure filing in May 2025 from their lender, PNC Bank, after failing to pay off the debt. A court-ordered foreclosure and sale of 170 Broadway was handed down in March 2026. The property incurred a roughly $60 million loss in appraisal value between 2014 and 2025, according to The Real Deal, citing Morningstar Credit. The retail condo sits at the base of a building that includes a 242-room Residence Inn by Marriott extended-stay hotel, which is not part of the sale. Aurora Capital partnered with A&amp;H Acquisitions on the deal, and Aurora Capital CEO Robert Cayre signed for the purchase. The property’s receiver, Chris Neilson of Trigild, signed on its behalf. A CBRE team led by Dan Kaplan secured the deal for the receiver. Gap has leased its space at 170 Broadway since March 2014, where it currently operates a Gap Factory store. The clothing retailer&#8217;s active lease extends through 2030. Gap halted its rent payments at the property during the COVID-19 pandemic and sued its landlords to prevent lease termination. It is unclear whether a new lease with Gap is being negotiated with new ownership. A spokesperson for Aurora Capital declined to comment on the transaction. Emily Davis can be reached at edavis@commercialobserver.com.",
-      "source": "Comm. Observer",
-      "cat": "Commercial",
-      "date": "2026-12-16T19:25:03+00:00",
-      "bullets": [
-        "Aurora Capital purchased Gap-anchored retail condo at 170 Broadway, Lower Manhattan, for $26.5M via foreclosure.",
-        "Previous owners (Crown Acquisitions/PPF Retail) paid $70.1M in 2014; property lost ~$60M in appraisal value by 2025.",
-        "Distressed sale signals retail real estate stress in Lower Manhattan; anchor-tenant retail facing valuation pressure."
-      ],
-      "summary": "Aurora Capital Associates purchased a foreclosed Gap-anchored retail condominium at 170 Broadway in Lower Manhattan for $26.5 million. The 16,135-square-foot property at Broadway and Maiden Lane was previously owned by Crown Acquisitions and PPF Retail, which paid $70.1 million in 2014 and took out a $70 million loan in 2015. The firms faced foreclosure in May 2025 after defaulting, resulting in a roughly $60 million appraisal loss between 2014 and 2025.",
-      "impact": "LOWER MANHATTAN REAL ESTATE DISTRESS SIGNAL: Severe retail valuation decline ($60M loss on $70M purchase) underscores retail real estate stress in lower Manhattan and legacy anchor-tenant weakness (Gap store still occupied but asset underwater). This signals limited multifamily development upside in immediate Downtown retail submarkets; however, distressed sales may free up capital and create mixed-use conversion opportunities for developers. Monitor for Ground Floor retail conversion to residential in lower Manhattan as economic diversification play."
-    },
-    {
-      "title": "FedEx Buys Its Distribution Center at 660 12th Avenue for $317M",
-      "link": "https://commercialobserver.com/2026/12/fedex-buys-distribution-center-660-12th-avenue/",
-      "excerpt": "Fedex has acquired its own distribution center in Manhattan’s Hell’s Kitchen neighborhood for $317.1 million, according to city records made public Wednesday. The global shipping and logistics company, using the entity Federal Express Corporation, bought Unit 1 at 660 12th Avenue from TF Cornerstone, records show. The facility spans roughly 210,653 square feet, according to PropertyShark. “FedEx purchased this property that was formerly leased, and operations there will continue unchanged,” a FedEx spokesperson said in a statement to Commercial Observer. The seven-story building between West 48th and West 49th streets along the Hudson River is also home to events space provider the Glasshouse, which agreed to a 75,000-square-foot lease at the property in April 2018, as well as Hell’s Kitchen Pickleball and Hell’s Kitchen Golf Club. William Connor, managing director of real estate at FedEx, signed for the buyer, while Jeremy Shell, a principal at TF Cornerstone, signed for the seller, according to records. It’s unclear who brokered the deal. The $317.1 million price tag makes the trade one of the most expensive New York City investment sales this year. FedEx’s use of 660 12th Avenue as a distribution center dates back to 2001, when the building was completed as a two-story shipping facility for the company. TF Cornerstone redeveloped the 300,000-square-foot property around 2019, and expanded it to seven floors. &#8220;Having built the custom-configured facility for FedEx more than 25 years ago, TF Cornerstone is proud to have partnered with FedEx on this property,&#8221; a spokesperson for TF Cornerstone said in a statement to CO. &#8220;While our business model is generally to hold assets indefinitely, we are also committed to working with the needs of our tenant-customers, which in this case meant allowing FedEx to acquire full ownership of this unique and strategic logistics asset to serve the needs of New Yorkers.&#8221; Isabelle Durso can be reached at idurso@co",
-      "source": "Comm. Observer",
-      "cat": "Commercial",
-      "date": "2026-12-16T19:19:39+00:00",
-      "bullets": [
-        "FedEx purchased its distribution center at 660 12th Ave., Hell's Kitchen, Manhattan, for $317.1M from TF Cornerstone.",
-        "210,653 SF, seven-story facility; operations continue unchanged under corporate ownership.",
-        "Major logistics operator buying out of lease; signals long-term commitment to Manhattan industrial/logistics real estate."
-      ],
-      "summary": "FedEx acquired its own distribution center at 660 12th Avenue in Hell's Kitchen, Manhattan, for $317.1 million from TF Cornerstone. The seven-story, 210,653-square-foot facility between West 48th and 49th streets along the Hudson River also houses the Glasshouse events space and pickleball/golf clubs. The facility spans Unit 1 at the property; operations will continue unchanged under FedEx corporate ownership.",
-      "impact": "HELL'S KITCHEN INDUSTRIAL LAND CONSTRAINT: FedEx's $317M purchase to convert lease to ownership signals corporate confidence in Manhattan logistics/industrial fundamentals and long-term operational need. This removes a 210K+ SF industrial asset from development market permanently and suggests tight Manhattan industrial supply. Limits ground-floor multifamily conversion upside in Hell's Kitchen submarket near Hudson; near-term multifamily development limited in this corridor due to competing logistics/industrial demand and existing anchor tenant."
-    },
-    {
-      "title": "Wisconsin Investor Buys Broward County Rental for $107M",
-      "link": "https://commercialobserver.com/2026/12/priderock-capital-partners-mlg-capital-pembroke-pines-landings-apartments/",
-      "excerpt": "Priderock Capital Partners sold a multifamily complex in suburban Broward County, Fla., for $107 million — more than doubling the previous sale price from just over a decade ago, property records show. MLG Capital purchased the 400,766-square-foot asset called Pembroke Pines Landings Apartments, which features 300 units and was built in 1996. The 16-acre gated community at 10101 Southwest 14th Street sits near the intersection of Pembroke Road and South Palm Avenue, about 20 miles north of Downtown Miami. The sale equates to just over $356,600 per apartment. The Brookfield, Wis.-based buyer assumed a commercial mortgage-backed securities loan, which has $54.5 million in outstanding debt and is backed by Freddie Mac. The Palm Beach Gardens, Fla.-based seller purchased the garden-style property for $52.7 million in 2015. The growth in the property’s value likely reflects the rise of South Florida’s population and its emergence as an economically diversified region since the COVID-19 pandemic. Across South Florida, monthly, effective rents grew to $2,643, up 2.2 percent year-over-year as occupancy hit 95.4 percent during the third quarter of 2026, according to data from Berkadia. A representative for MLG Capital did not immediately respond to a request for comment, while Priderock Capital Partners could not be reached for comment. Julia Echikson can be reached at jechikson@commercialobserver.com.",
-      "source": "Comm. Observer",
-      "cat": "Commercial",
-      "date": "2026-12-16T18:10:46+00:00",
-      "bullets": [
-        "MLG Capital (Brookfield, WI) purchased Pembroke Pines Landings Apartments, Broward County, FL, for $107M (300 units, 1996-built).",
-        "Sale price doubled 2015 purchase ($52.7M); per-unit price $356,600; assumed $54.5M CMBS loan.",
-        "Buyer assumed Freddie Mac-backed CMBS; South Florida effective rents $2,643/month, 95.4% occupancy, +2.2% YoY rent growth."
-      ],
-      "summary": "MLG Capital, a Wisconsin-based investor, purchased Pembroke Pines Landings Apartments, a 300-unit garden-style community in suburban Broward County, Florida, for $107 million. The 400,766-square-foot asset, built in 1996, was purchased by the previous owner (Priderock Capital Partners) for $52.7 million in 2015. MLG assumed a Freddie Mac-backed CMBS loan with $54.5 million outstanding. South Florida multifamily rents averaged $2,643/month with 95.4% occupancy and 2.2% year-over-year growth.",
-      "impact": "SOUTH FLORIDA DEMAND RESILIENCE & OUT-OF-STATE CAPITAL INFLUX: Wisconsin operator buying Broward County asset at 2x 2015 price signals strong out-of-state institutional appetite for South Florida demographics/job growth. High occupancy (95.4%), positive rent growth (+2.2% YoY), and CMBS assumability indicate stable market fundamentals and capital availability. Developer signal: South Florida multifamily remains attractive to institutional buyers; refinance window open for stabilized assets; near-term development opportunity exists if land/entitlements can be secured at reasonable cost in Broward submarkets."
-    },
-    {
-      "title": "Lightstone Capital Refis North Carolina Apartments With $24M Loan",
-      "link": "https://commercialobserver.com/2026/12/lightstone-capital-cary-north-carolina-apartments/",
-      "excerpt": "Beacon Real Estate Group has landed a $24 million loan to refinance a multifamily community in North Carolina&#8217;s Raleigh-Durham market, Commercial Observer has learned. Lightstone Capital originated the first mortgage loan for Beacon’s Cary Pines Apartments and Townhomes property in Cary, N.C. Miami-based Beacon acquired the 1977-built complex in March 2021 for an undisclosed purchase price and then invested more than $3.2 million in renovations. &#8220;As borrowers navigate a more selective financing environment, we see opportunities to provide capital to experienced sponsors who have demonstrated an ability to execute on a business plan to strengthen an asset&#8217;s performance,&#8221; Eugene Rozovsky, a senior managing director at Lightstone Capital, said in a statement. &#8220;Beacon&#8217;s significant investment in Cary Pines has helped position the property as a well-performing community in a strong employment market, and we are pleased to support the next phase of the property&#8217;s business plan.&#8221; Jordan Heller, director of Southeast originations at Lightstone Capital, said in a statement that Cary “is one of the strongest multifamily markets in the Southeast” and that Lightstone “saw an opportunity to support an experienced owner in a market with solid fundamentals.” Located at 1331 Wicklow Court, 11 miles south of Raleigh-Durham International Airport, the garden-style apartment community features 217 units across 13 buildings. The property consists of 88 one-bedroom apartments, 96 to bedroom units along with 33 townhomes. Its amenities include a swimming pool, grilling station, fitness center and lounge with coffee bar. “Cary Pines is a well-located community with strong long-term potential,” Carlos E. Imery, managing partner at Beacon Real Estate Group, said in a statement. Newmark’s Patrick Szyperski negotiated the debt out of the brokerage&#8217;s Charlotte office. Andrew Coen can be reached at acoen@commercialobserver.com.",
-      "source": "Comm. Observer",
-      "cat": "Commercial",
-      "date": "2026-12-16T17:09:53+00:00",
-      "bullets": [
-        "Lightstone Capital originated $24M refi for Beacon Real Estate's Cary Pines Apartments & Townhomes, Cary, NC.",
-        "Asset acquired March 2021; $3.2M+ renovations invested; Raleigh-Durham strong employment market supports performance.",
-        "Lender actively deploying capital to experienced sponsors in selective financing environment; Cary market validates debt availability."
-      ],
-      "summary": "Lightstone Capital originated a $24 million first mortgage loan to refinance Beacon Real Estate Group's Cary Pines Apartments and Townhomes in Cary, North Carolina. Beacon acquired the 1977-built complex in March 2021 and invested over $3.2 million in renovations. Lightstone noted strong sponsor execution and asset performance in a strong Raleigh-Durham employment market, citing the opportunity to support experienced sponsors in a selective financing environment.",
-      "impact": "RALEIGH-DURHAM REFINANCE AVAILABILITY: Lightstone's active capital deployment signals lender willingness to finance stabilized, well-managed multifamily in strong Sunbelt employment markets (Raleigh-Durham). This confirms access to debt for value-add/stabilized assets in Raleigh-Durham, supporting refinance-and-hold strategies; however, $24M loan size (likely ~65–70% LTV) reflects disciplined underwriting. Developers should view Raleigh-Durham as a stable, fundable market with active lender competition; near-term development feasibility depends on construction costs and rent-up absorption, both strong in this high-growth corridor."
+      "summary": "Federal Defenders of New York, a nonprofit organization, renewed its 36,447-square-foot office lease at 52 Duane Street in Downtown Manhattan, covering the entire eighth, ninth, and tenth floors. CBRE's Brad Gerla and Jonathan Cope represented the ownership (Michael Salzhauer of 52 Duane Associates), while Cushman & Wakefield's Ed Wartels represented the tenant. The long-term renewal reflects the property's reputation for value and convenience among legal and court-adjacent service providers.",
+      "impact": "Minimal direct multifamily relevance. However, nonprofit tenant renewals in Downtown Manhattan office at the lease level (no publicized rate) suggest modest, non-inflationary office rents and stable institutional demand near courts/government. For multifamily developers: Downtown Manhattan legal/nonprofit tenants are price-sensitive, suggesting nearby apartment demand is composed of cost-conscious professionals (legal aids, paralegals, junior lawyers), not high-income earners. Ground-floor retail and office-to-residential conversion opportunities may target younger legal professionals; rents may be more constrained than luxury Upper Manhattan submarkets."
     }
   ]
 }
