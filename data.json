@@ -1,73 +1,133 @@
 {
-  "fetchedAt": "2026-12-22T23:37:57.578925+00:00",
+  "fetchedAt": "2026-12-23T18:26:43.007943+00:00",
   "rates": [
     {
       "label": "SOFR",
       "value": "4.17%",
-      "pct": -0.01,
+      "pct": 0.0,
       "isBps": true
     },
     {
       "label": "10Y Treasury",
-      "value": "5.01%",
-      "pct": 0.02
+      "value": "5.03%",
+      "pct": 0.44
     },
     {
       "label": "30Y Treasury",
-      "value": "5.41%",
-      "pct": 0.2
+      "value": "5.43%",
+      "pct": 0.59
     },
     {
       "label": "REIT Index (VNQ)",
-      "value": "96.06",
-      "pct": 0.65
+      "value": "96.79",
+      "pct": 1.41
     }
   ],
   "stories": [
     {
-      "title": "National Equity Fund Provides $115.7M Loan for Queens Affordable Portfolio",
-      "link": "https://www.connectcre.com/stories/national-equity-fund-provides-115-7m-loan-for-queens-affordable-portfolio/",
-      "excerpt": "National Equity Fund, a leading nonprofit, multifamily, affordable real estate investment manager, has provided a $115,700,000 loan for the acquisition and rehabilitation of a 910-unit multifamily portfolio in Queens. The financing comes in partnership with Iris Holdings Group, a national affordable housing developer and operator spearheading the development. The Forest Preservation Portfolio is comprised of eight elevator buildings in the borough&#8217;s Forest Hills, Elmhurst and Woodside neighborhoods. The 832,505-square-foot portfolio features a mix of studio, one-bedroom, two-bedroom and three-bedroom units. Iris Holdings Group partnered with the New York City Department of Housing Preservation (HPD) and Development and the New York State Division of Housing and Community Renewal to preserve and renovate the portfolio for varying levels of affordability for the next 40 years. In addition to major system upgrades, the sponsor will implement several energy efficiency upgrades, renovate apartments and participate in HPD’s Aging In Place upgrades program. The post National Equity Fund Provides $115.7M Loan for Queens Affordable Portfolio appeared first on Connect CRE.",
-      "source": "Connect CRE",
+      "title": "Housing Nonprofit Sells Bronx Residential Portfolio for $45M",
+      "link": "https://commercialobserver.com/2026/12/settlement-housing-fund-bronx-portfolio/",
+      "excerpt": "Two housing development fund corporations have traded a Bronx residential portfolio, according to property records. The Settlement Housing Fund acquired 1206-1212 Westchester Avenue, 1410 Grand Concourse, 1454 Grand Concourse and 1575 Townsend Avenue from Neighborhood Restore Housing Development Fund Corporation for a total of $44.7 million, according to a Tuesday deed filing in property records. The buildings are mainly located in the Mt. Eden neighborhood of the Bronx. Neighborhood Restore CEO Salvatore D’Avola signed the deed transfer on behalf of the seller, while Settlement Housing Fund Chief Financial Officer Johanna Kletter was the authorized signatory for the buyer. It’s unclear whether any brokers worked on the deal. The Settlement Housing Fund and Neighborhood Restore did not immediately respond to requests for comment. While it’s unclear how many units exist at 1206-1212 Westchester Avenue, the other three addresses have a total of 150 units, according to listings on StreetEasy. Founded in 1969, the Settlement Housing Fund owns nine buildings in the Bronx alone and several others in Manhattan and Brooklyn. Neighborhood Restore does not appear to carry properties in its portfolio long-term and describes its function as a nonprofit that transitions abandoned or financially burdened buildings to third-party ownership after restoration. Mark Hallum can be reached at mhallum@commercialobserver.com.",
+      "source": "Comm. Observer",
       "cat": "Commercial",
-      "date": "2026-12-22T22:41:26+00:00",
+      "date": "2026-12-23T18:00:43+00:00",
       "bullets": [
-        "National Equity Fund $115.7M loan for 910-unit affordable portfolio, Queens (Forest Hills, Elmhurst, Woodside).",
-        "Eight elevator buildings, 832k sq ft, mixed studio-to-3BR units, 40-year affordability covenants.",
-        "HPD/NYS DHCR partnership includes energy upgrades, apartment renovations, Aging in Place program participation."
+        "Settlement Housing Fund acquired 4-building Bronx portfolio from Neighborhood Restore for $44.7M",
+        "Mt. Eden neighborhood properties; exact unit count unclear from filing",
+        "Nonprofit-to-nonprofit transfer signals continued affordable housing consolidation in Bronx"
       ],
-      "summary": "National Equity Fund closed $115.7M financing for Iris Holdings Group to acquire and rehabilitate the Forest Preservation Portfolio, a 910-unit multifamily portfolio across eight elevator buildings in Queens' Forest Hills, Elmhurst, and Woodside neighborhoods. The 832,505-square-foot portfolio will undergo major system and energy efficiency upgrades, apartment renovations, and aging-in-place modifications. The 40-year affordability covenant, underwritten with HPD and NYS DHCR support, locks in mixed-income housing supply in a transit-accessible outer-borough market.",
-      "impact": "Queens affordable preservation signals sustained capital availability for workforce housing in outer boroughs despite market headwinds. This large-scale portfolio financing demonstrates that lenders remain confident in long-term affordability demand and tax-credit stacking in Queens submarkets, suggesting competitive acquisition environment for new multifamily development targeting similar AMI bands."
+      "summary": "Settlement Housing Fund purchased a portfolio of four residential buildings in the Bronx's Mt. Eden neighborhood from Neighborhood Restore Housing Development Fund Corporation for $44.7 million. The properties include 1206-1212 Westchester Avenue, 1410 Grand Concourse, 1454 Grand Concourse, and 1575 Townsend Avenue. This represents a nonprofit-to-nonprofit transfer of affordable housing assets, though unit counts and pricing per unit remain undisclosed.",
+      "impact": "Limited relevance to market-rate multifamily development. Nonprofit affordable housing consolidation in the Bronx does not directly signal demand, supply, or capital conditions affecting commercial development. However, it suggests continued nonprofit capital deployment in outer-borough infill, which may compete for Bronx land and reduce opportunity cost for market-rate developers eyeing the same neighborhoods."
     },
     {
-      "title": "Monge Capital Closes on Tax Credit Bridge Financing for Paper Mill Playhouse Renovation",
-      "link": "https://www.connectcre.com/stories/monge-capital-closes-on-tax-credit-bridge-financing-for-paper-mill-playhouse-renovation/",
-      "excerpt": "Monge Capital Advisors has closed on $13.6 million in CAFE tax credit bridge financing for Paper Mill Playhouse’s Front-of-House Modernization Project in Millburn, NJ. The financing, provided by M&amp;T Bank, will help advance Paper Mill’s approximately $30-million renovation project, supported by a $24.8-million tax credit award through the New Jersey Economic Development Authority Cultural Arts Facilities Expansion (CAFE) Program. In a LinkedIn posting, Monge Capital said, &#8220;We’re grateful for the opportunity to work alongside Paper Mill Playhouse, M&amp;T Bank, and our strategic partners at Enhanced Capital, who will purchase the CAFE tax credits, to structure and close this financing. The project will significantly enhance accessibility, modernize facilities, and improve the experience for the thousands of patrons and students who visit Paper Mill Playhouse each year.&#8221; Designed in collaboration with KSS Architects, the project focuses on the front of house, lobby, restaurant and outdoor spaces, with no auditorium renovations planned. The post Monge Capital Closes on Tax Credit Bridge Financing for Paper Mill Playhouse Renovation appeared first on Connect CRE.",
+      "title": "U.S. Multifamily is Set for Continuing Recovery in 2027",
+      "link": "https://www.connectcre.com/stories/u-s-multifamily-is-set-for-continuing-recovery-in-2027/",
+      "excerpt": "The U.S. multifamily sector is poised for continued recovery in 2027 after making meaningful progress toward rebalancing in 2026, according to CoStar Group&#8217;s Apartments.com. With vacancy declining to 7.9% and annual asking rent growth reaching 1.4% as of mid-December, trends have begun to shift following several years of elevated deliveries and subdued rent growth. Deliveries are projected to fall to approximately 431,000 units by the end of 2026 and to 312,000 units in 2027. Meanwhile, construction starts have declined sharply, reducing the number of projects expected to enter the market over the next several years, according to Apartments.com. “The year ahead is expected to bring continued progress toward a more balanced multifamily market,” said Grant Montgomery, national director of multifamily analytics at CoStar Group. “As new supply slows and demand absorbs incoming inventory, vacancy rates should gradually decline while rent growth will strengthen. However, the pace of recovery will remain dependent on economic conditions and local supply dynamics, making 2027 another important year in the sector&#8217;s transition toward more typical operating conditions.” The post U.S. Multifamily is Set for Continuing Recovery in 2027 appeared first on Connect CRE.",
       "source": "Connect CRE",
       "cat": "Commercial",
-      "date": "2026-12-22T22:28:26+00:00",
+      "date": "2026-12-23T17:43:47+00:00",
       "bullets": [
-        "Monge Capital $13.6M CAFE tax-credit bridge financing for Paper Mill Playhouse, Millburn NJ.",
-        "$30M total renovation project backed by $24.8M state tax credits; M&T Bank lender.",
-        "Front-of-house modernization only; cultural arts facility, non-multifamily use."
+        "U.S. vacancy declining to 7.9% by mid-Dec 2026; asking rent growth 1.4% annually",
+        "Deliveries projected fall to 431K units (2026) and 312K units (2027); starts declining sharply",
+        "Recovery pace depends on economic conditions and local supply dynamics through 2027"
       ],
-      "summary": "Monge Capital closed $13.6M in CAFE (Cultural Arts Facilities Expansion) tax-credit bridge financing for Paper Mill Playhouse's $30M renovation project in Millburn, New Jersey. M&T Bank provided the bridge, with Enhanced Capital acquiring the $24.8M tax credit award from New Jersey's EDA. The project modernizes lobby, restaurant, and outdoor spaces with no auditorium changes.",
-      "impact": "Minimal relevance to multifamily development; this is cultural/nonprofit capital structuring. However, it signals strong tax-credit liquidity in New Jersey and M&T's appetite for creative financing, which could support multifamily affordable projects in the state if capital deployment accelerates."
+      "summary": "CoStar's Apartments.com reports the U.S. multifamily sector is rebalancing after years of oversupply. Vacancy has declined to 7.9% and annual asking rent growth reached 1.4% as of mid-December 2026. Delivery volume is expected to drop to 431,000 units in 2026 and 312,000 in 2027, while construction starts have declined sharply, reducing future pipeline pressure. Grant Montgomery of CoStar forecasts continued gradual vacancy decline and rent growth strengthening in 2027, contingent on economic stability and local conditions.",
+      "impact": "National supply moderation creates a narrowing window to underwrite new starts profitably before cap rate compression and rent growth slow in saturated markets. Developers should prioritize acquisition and entitlement in high-barrier-to-entry metros now, before 2027 deliveries dry up and demand absorption improves rent growth visibility. Markets with strong job growth (e.g., Austin, Phoenix, Southeast) are likely to see tighter supply and pricing power sooner than mature coastal metros."
     },
     {
-      "title": "MassDevelopment Issues Tax-Exempt Bond for Worcester Senior Housing",
-      "link": "https://www.connectcre.com/stories/massdevelopment-issues-tax-exempt-bond-for-worcester-senior-housing/",
-      "excerpt": "MassDevelopment issued an $18.6-million tax-exempt bond on behalf of Colony on Grove Apple, LLC, an affiliate of Colony Retirement Homes Inc., to finance the redevelopment of an affordable senior housing community at 485 Grove St. in Worcester. M&amp;T Bank purchased the tax-exempt bond, which helped the organization achieve a lower cost of capital. Massachusetts Housing Partnership will assume the bond and provide long-term fixed-rate financing for the project upon construction completion. In addition to the tax-exempt bond, MassDevelopment assisted the Massachusetts Executive Office of Housing and Livable Communities with the approval of federal low-income housing tax credits that will provide approximately $19 million in equity for the project. The organization will use bond proceeds for the first phase of a planned multiphase redevelopment of Colony Retirement Homes. Six obsolete buildings, comprising 61 units, will be replaced with two new buildings totaling 93 apartments. Both buildings will be constructed to Passive House standards. Construction began in July 2026 and is expected to be completed in December 2027. The post MassDevelopment Issues Tax-Exempt Bond for Worcester Senior Housing appeared first on Connect CRE.",
+      "title": "Goldman Sachs Provides $27M Construction Loan for Brooklyn Affordable Housing Project",
+      "link": "https://commercialobserver.com/2026/12/goldman-sachs-construction-financing-affordable-housing-bushwick/",
+      "excerpt": "Goldman Sachs Urban Investment Group has provided a $26.9 million construction loan as part of the financing for a new mixed-use project at 1278 Willoughby Avenue in Bushwick, Brooklyn, Commercial Observer has learned. Type A Projects, a women-owned affordable housing development firm, and Settlement Housing Fund, a nonprofit affordable housing developer, have partnered to build an all-electric, 12-story development on the former industrial site. The project will feature a total of 122 affordable housing units, 15 percent of which will be reserved for formerly homeless New Yorkers, according to the developers. Construction is expected to begin in the next few weeks and will be completed by the end of 2028. Once the project is finished, Settlement Housing Fund will assume full ownership of the property. The New York City Department of Housing Preservation and Development (HPD) also provided $41.4 million in low-interest loan financing through its new construction financing program. The remainder of the financing will ultimately come from a $31.9 million equity investment from Goldman Sachs through financing from New York City’s low-income housing tax credit and the New York State Brownfield Cleanup Program. “Residential growth in Bushwick has exploded over the past 10 years, but housing that’s affordable for the people who have called this neighborhood home for decades has become scarce,” Annie Tirschwell, principal and co-founder of Type A Projects, said in a statement. “We are proud not only to fulfill the commitments made to the community during the rezoning, but to deliver more housing at deeper levels of affordability.” Additional funding for the project includes discretionary capital funding of $1 million provided by Brooklyn Borough President Antonio Reynoso, as well as $500,000 from New York City Council Member Jennifer Gutiérrez. Designed by Marvel Architects, 1278 Willoughby Avenue will feature apartments ranging from studios to three bedrooms. Some 70 perc",
+      "source": "Comm. Observer",
+      "cat": "Commercial",
+      "date": "2026-12-23T17:38:59+00:00",
+      "bullets": [
+        "Goldman Sachs UIG provides $26.9M construction loan for 122-unit mixed-use Bushwick project",
+        "Type A Projects and Settlement Housing Fund developing all-electric 12-story building at 1278 Willoughby Ave",
+        "HPD provides additional $41.4M; completion by end 2028; 15% units reserved for formerly homeless"
+      ],
+      "summary": "Goldman Sachs Urban Investment Group has underwritten a $26.9 million construction loan for a 122-unit affordable mixed-use development at 1278 Willoughby Avenue in Bushwick, Brooklyn, developed by women-owned Type A Projects and Settlement Housing Fund. The all-electric, 12-story project on a former industrial site will include 15 percent permanent supportive housing (PSH) units. The New York City Department of Housing Preservation and Development (HPD) contributed $41.4 million in additional financing. Construction begins immediately with completion targeted for end of 2028.",
+      "impact": "Goldman's construction capital deployment and HPD subsidy concentration on PSH and all-electric in Bushwick signal strong institutional appetite for affordable infill development in rapidly gentrifying East Brooklyn. This reduces land availability and construction capacity for market-rate developers in the submarket; expect tighter general contractor capacity and elevated hard costs through 2028. Market-rate developers should lock in GC agreements now for Williamsburg/Bushwick/Greenpoint projects to avoid displacement."
+    },
+    {
+      "title": "Nonprofit ECMC Group Renews 104K-SF Office Lease in Minneapolis",
+      "link": "https://www.connectcre.com/stories/nonprofit-ecmc-group-renews-104k-sf-office-lease-in-minneapolis/",
+      "excerpt": "ECMC Group, a Minneapolis-based nonprofit focused on helping learners throughout their post-secondary education journey, has renewed its 104,000-square-foot lease at 111 Washington Square in Minneapolis. The long-term commitment comes as property owner Pioneer Acquisitions prepares to reposition the Washington Square campus, representing an investment of more than $8 million. Tom Tracy, Katie Tufford and Harrison Rust of Cushman &amp; Wakefield represented Pioneer Acquisitions in the transaction. Tad Jellison, Blake Hastings and John Lorence of CBRE represented ECMC Group. Architects for the project are David Serrano of Drift Prairie and Roehr Schmitt. The renovation will deliver an all-new lobby, and the entire fourth floor will be fully transformed into a dedicated amenity floor featuring conference rooms, a training room and an elevated dining experience. The program also includes fully furnished, move-in-ready spec suites ranging from 3,000 to 9,000 square feet across both 100 and 111 Washington. Pioneer Acquisitions acquired both 111 Washington and neighboring 100 Washington in late 2025, bringing more than 900,000 square feet of office space under its ownership. The post Nonprofit ECMC Group Renews 104K-SF Office Lease in Minneapolis appeared first on Connect CRE.",
       "source": "Connect CRE",
       "cat": "Commercial",
-      "date": "2026-12-22T21:59:17+00:00",
+      "date": "2026-12-23T17:16:23+00:00",
       "bullets": [
-        "MassDevelopment $18.6M tax-exempt bond for Colony on Grove Apple senior housing, Worcester MA.",
-        "61 obsolete units replaced with 93 apartments; $19M LIHTC equity; Passive House standards.",
-        "Construction began July 2026, completion December 2027; long-term fixed-rate hold post-completion."
+        "ECMC Group renews 104K-SF office lease at 111 Washington Square, Minneapolis",
+        "Pioneer Acquisitions invested $8M+ repositioning campus with new amenity floor, lobby, spec suites",
+        "Pioneer owns 900K+ SF across two downtown Washington Square properties as of late 2025"
       ],
-      "summary": "MassDevelopment issued $18.6M in tax-exempt bonds (purchased by M&T Bank) and secured ~$19M in federal LIHTC for Colony Retirement Homes' multiphase Worcester redevelopment. Six obsolete buildings (61 units) will be replaced with two new Passive House-compliant buildings totaling 93 apartments. Massachusetts Housing Partnership will assume permanent financing upon construction completion in December 2027.",
-      "impact": "Worcester senior housing redevelopment demonstrates strong public-capital appetite for senior/active-adult multifamily on underutilized sites in secondary Massachusetts markets. The 52% unit expansion via redevelopment, combined with Passive House cost premiums and tax-credit layering, signals that Worcester's demographic profile and local policy support both justify density and sustainability investment—a template for other secondary-market infill opportunities in New England."
+      "summary": "ECMC Group, a Minneapolis-based nonprofit education services provider, renewed its 104,000-square-foot office lease at 111 Washington Square in downtown Minneapolis. Property owner Pioneer Acquisitions is investing over $8 million in repositioning the campus, including a redesigned lobby, dedicated fourth-floor amenity space with conference rooms and dining, and move-in-ready spec suites. Pioneer Acquisitions acquired both 111 Washington and neighboring 100 Washington in late 2025, consolidating over 900,000 square feet of office assets.",
+      "impact": "Limited direct relevance to multifamily development. This is an office repositioning story. However, it signals Pioneer Acquisitions' confidence in downtown Minneapolis office stabilization and willingness to invest capital; this may compete with multifamily for land and financing in the core. No clear demand or supply signal for residential in Minneapolis from this transaction."
+    },
+    {
+      "title": "Samsung to Invest $330M in Austin Chip Campus, Triggers State Grant",
+      "link": "https://www.connectcre.com/stories/samsung-to-invest-330m-in-austin-chip-campus-triggers-state-grant/",
+      "excerpt": "Samsung Electronics will invest $330 million to expand chip production at its North Austin campus, backed by a $3.3 million grant from the Texas Semiconductor Innovation Fund. The money will go mostly toward equipment as Samsung upgrades processes and infrastructure. The site&#8217;s chips are used in mobile devices, autonomous vehicles, robotics and edge processing. The project is part of a wider $75 billion investment that brings Samsung&#8217;s total in Austin and Taylor to $133 billion, the Austin Business Journal reported. The two campuses employ more than 4,900 people. Samsung opened the roughly 600-acre North Austin facility in 1996 and bought 258 adjacent acres in 2020. In Taylor, its 1,200-acre campus has one fab in the production phase and a second under construction. Samsung announced plans this month for three more. The state fund previously awarded Taylor $250 million. The post Samsung to Invest $330M in Austin Chip Campus, Triggers State Grant appeared first on Connect CRE.",
+      "source": "Connect CRE",
+      "cat": "Commercial",
+      "date": "2026-12-23T17:06:48+00:00",
+      "bullets": [
+        "Samsung invests $330M in North Austin chip campus upgrades, funded by $3.3M state grant",
+        "Samsung's total Austin-Taylor investment now $133B; employs 4,900+ across two campuses",
+        "Expansion part of $75B broader Samsung investment; Taylor fab ramp and three additional fabs planned"
+      ],
+      "summary": "Samsung Electronics is investing $330 million to upgrade chip production capacity at its North Austin campus, with backing from a $3.3 million grant from the Texas Semiconductor Innovation Fund. This is part of Samsung's broader $75 billion commitment in Texas, bringing total Austin-Taylor investment to $133 billion. The company employs over 4,900 people across the Austin North facility (600+ acres, expanded 2020) and Taylor campus (1,200 acres with one fab in production, one under construction, and three more announced).",
+      "impact": "Major employer capital commitment and headcount stability in Austin signals sustained in-migration and job creation through 2028–2030, underpinning multifamily demand. Samsung's scale ($133B cumulative) and geographic spread across North Austin and Taylor suggest strong housing demand in both submarkets. Developers should prioritize land acquisition and entitlements along I-35 corridor and northeast Austin to capture high-wage semiconductor workforce housing demand before 2028 deliveries peak and rents moderate. Taylor's secondary market status makes it attractive for missing-middle and workforce housing near new fabs."
+    },
+    {
+      "title": "Huntsville, TX, Eyeing $285M Water Park Development",
+      "link": "https://www.connectcre.com/stories/huntsville-tx-eyeing-285m-water-park-development/",
+      "excerpt": "Huntsville, TX is moving ahead with talks on a proposed $285-million entertainment, sports and hospitality district. Among the landowners is Sam Houston State University. Project Luong will design the project and is angling to become the master developer. Tentatively called Destination Huntsville, the 78-acre project would sit between Interstate 45 and State Highway 75, beside the Texas Prison Museum. Plans could include indoor and outdoor water parks, a 250-room hotel, an 85,000-square-foot sports and convention center, a family entertainment center, 24,000 square feet of retail and dining, and athletic fields. A feasibility study projects about 574,000 annual visits, $47.6 million in yearly operating revenue and 732 jobs at stabilization. The only water park in the region is the Great Wolf Lodge down in Webster, which has reported excellent results, according to the Houston Business Journal. The post Huntsville, TX, Eyeing $285M Water Park Development appeared first on Connect CRE.",
+      "source": "Connect CRE",
+      "cat": "Commercial",
+      "date": "2026-12-23T16:54:56+00:00",
+      "bullets": [
+        "Huntsville, TX planning 78-acre $285M entertainment-hospitality district 'Destination Huntsville'",
+        "Project includes water park, 250-room hotel, 85K-SF convention center, retail, athletic fields",
+        "Feasibility study projects 574K annual visits, $47.6M operating revenue, 732 jobs at stabilization"
+      ],
+      "summary": "Huntsville, Texas is advancing a proposed $285 million entertainment, sports, and hospitality district called Destination Huntsville on a 78-acre site between Interstate 45 and State Highway 75. Project Luong is designing and seeking to master develop the project, which would include indoor/outdoor water parks, a 250-room hotel, 85,000-square-foot sports and convention center, family entertainment center, 24,000 square feet of retail/dining, and athletic fields. A feasibility study projects 574,000 annual visits, $47.6 million in yearly operating revenue, and 732 jobs, with Sam Houston State University among the landowners.",
+      "impact": "Minimal direct relevance to multifamily development as proposed. However, an entertainment anchor of this scale (574K annual visits) will generate secondary demand for hospitality, service-industry workforce housing, and transient population. If Destination Huntsville attracts regional tourism and convention traffic, nearby multifamily in Huntsville and Bryan-College Station could benefit from ancillary demand. The 732 permanent jobs (albeit lower-wage) represent modest residential demand pull; developers should monitor project feasibility financing and groundbreaking timeline before committing land to this submarket."
+    },
+    {
+      "title": "Newmark Arranges Sale of North Michigan Avenue Retail Property",
+      "link": "https://www.connectcre.com/stories/newmark-arranges-sale-of-north-michigan-avenue-retail-property/",
+      "excerpt": "Newmark has arranged the sale of the approximately 52,283-square-foot retail component at 625 North Michigan, a mixed-use property along Chicago’s Magnificent Mile. The property sold for a price in the mid-$30 million range to a private investor. Newmark Senior Managing Director Keely Polczynski represented the undisclosed seller in the transaction.“625 North Michigan presented a rare opportunity to acquire a substantial retail presence along one of the country’s most recognized shopping corridors, which continues to see renewed retailer interest and investment,” said Polczynski. “The property’s prominent corner location, established retail tenancy and long-standing history as a destination for both Chicago residents and visitors offered an attractive combination of in-place income and future potential.”At the base of the 27-story mixed-use building, the retail component features established tenants, including Charles Tyrwhitt, Garage and Garrett Popcorn. Located at the intersection of Michigan Avenue and Ontario Street, 625 North Michigan Avenue is surrounded by a dense mix of residential and office users. The post Newmark Arranges Sale of North Michigan Avenue Retail Property appeared first on Connect CRE.",
+      "source": "Connect CRE",
+      "cat": "Commercial",
+      "date": "2026-12-23T16:18:08+00:00",
+      "bullets": [
+        "Newmark arranges sale of 52,283-SF retail component at 625 North Michigan for mid-$30M",
+        "Mixed-use property on Chicago's Magnificent Mile; private investor buyer",
+        "No new supply or demand signal; retail asset sales reflect existing market liquidity"
+      ],
+      "summary": "Newmark has arranged the sale of approximately 52,283 square feet of retail space at 625 North Michigan, a mixed-use property in Chicago's Magnificent Mile, for a price in the mid-$30 million range to a private investor. Senior Managing Director Keely Polczynski represented the undisclosed seller, emphasizing the property's prominent location, established retail tenancy, and long-standing destination status.",
+      "impact": "No material relevance to multifamily development. This is a retail asset sale in an established mixed-use property. The mid-$30M price for 52K SF (~$575/SF) reflects mature Magnificent Mile retail valuation but does not signal residential demand, supply, or financing conditions affecting multifamily development."
     },
     {
       "title": "L.A. Industrial Sales Nearly Double in 2026 to $4.5B as National Construction Surges",
@@ -77,42 +137,12 @@
       "cat": "Commercial",
       "date": "2026-12-22T21:45:18+00:00",
       "bullets": [
-        "LA County industrial sales $4.53B through Nov 2026, up 99% YoY; 4th-largest U.S. market.",
-        "Southern California 3-market total (LA, Inland Empire, Orange County) $9.5B; national industrial $96B through Nov.",
-        "National pace tracks 2nd-largest decade total; construction activity accelerating amid vacancies and economic uncertainty."
+        "L.A. County industrial sales $4.53B through Nov 2026, up 99% YoY; 4th-most active U.S. market",
+        "Inland Empire $3.4B, Orange County $1.57B; SoCal total $9.5B; national avg $140/SF",
+        "National industrial sales on pace for 2nd-largest decade total ($96B through Nov); construction accelerating"
       ],
-      "summary": "Los Angeles County industrial investment sales nearly doubled to $4.53B through November 2026 (up 99% YoY), making it the fourth-most active industrial market nationally. The broader Southern California region (LA, Inland Empire, Orange County) generated $9.5B in transactions. Nationally, industrial sales reached $96B through November at $140/sf average, putting 2026 on pace for the second-highest annual total of the decade, behind only 2021's pandemic peak.",
-      "impact": "Surging industrial investment in LA/Southern California reflects strong logistics demand and capital chase for yield in e-commerce and last-mile fulfillment—not direct multifamily demand, BUT signals underlying job and population stability in those regions, which supports multifamily absorption in adjacent submarkets. Rising construction costs tied to industrial supply competition and labor demand may also pressure multifamily development budgets in CA, particularly in Inland Empire and Orange County where multifamily and industrial compete for land and labor."
-    },
-    {
-      "title": "Gencom Refinances Thompson Central Park Hotel for $275M",
-      "link": "https://www.connectcre.com/stories/gencom-refinances-thompson-central-park-hotel-for-275m/",
-      "excerpt": "Gencom, a Miami-based investment firm, has secured $275 million in refinancing proceeds from Banco Inbursa for the 42-story Thompson Central Park New York, a 587-key hotel along Manhattan’s Billionaires’ Row. The refinancing follows Gencom’s acquisition of the trophy asset in September 2024. “Thompson Central Park is an irreplaceable luxury asset in one of the world&#8217;s most sought-after hospitality markets,” said Alessandro Colantonio, CIO at Gencom. “We appreciate Banco Inbursa&#8217;s continued confidence in Gencom and our vision for the property as we remain focused on driving long-term value and strengthening our presence in New York City.” Located just south of Central Park, the former Le Parker Meridien Hotel underwent a comprehensive renovation and rebranding and reopened under Hyatt Hotels Corporation’s Thompson brand in 2021. The Thompson Central Park was the first of three Gencom acquisitions in Manhattan to date, followed by the acquisition of the InterContinental New York Times Square in December 2025 and The Ritz-Carlton New York, Central Park in February 2026. The post Gencom Refinances Thompson Central Park Hotel for $275M appeared first on Connect CRE.",
-      "source": "Connect CRE",
-      "cat": "Commercial",
-      "date": "2026-12-22T21:45:17+00:00",
-      "bullets": [
-        "Gencom refinanced Thompson Central Park Hotel (587 keys), Manhattan, $275M via Banco Inbursa.",
-        "Acquisition Sept 2024; luxury asset on 'Billionaires' Row' south of Central Park; Thompson/Hyatt brand.",
-        "Gencom's 3rd Manhattan trophy hotel; also acquired InterContinental Times Square (Dec 2025) and Ritz-Carlton Central Park (Feb 2026)."
-      ],
-      "summary": "Miami-based Gencom secured $275M in refinancing from Banco Inbursa for the 42-story, 587-room Thompson Central Park Hotel in Manhattan, acquired in September 2024. The luxury property, formerly Le Parker Meridien, underwent comprehensive renovation and rebranded under Hyatt's Thompson brand in 2021. Gencom has now acquired three major Manhattan hotels in rapid succession (Thompson, InterContinental Times Square, Ritz-Carlton Central Park), signaling aggressive trophy-asset consolidation.",
-      "impact": "No direct multifamily impact. However, Gencom's trophy hotel buying spree and Banco Inbursa's willingness to refinance at scale indicates strong institutional capital availability for hospitality, which may draw development talent and capital away from multifamily in Manhattan. Rising luxury hotel investment alongside continued multifamily supply could soften near-term Manhattan rent growth if hospitality workers relocate."
-    },
-    {
-      "title": "Berkeley Garbe Plans Mixed-Use Development on Long-Vacant Brighton Site",
-      "link": "https://www.connectcre.com/stories/berkeley-garbe-plans-mixed-use-development-on-long-vacant-brighton-site/",
-      "excerpt": "Harvard University has sold a long-vacant site in Brighton, MA to Berkeley Garbe, a Boston real estate firm planning a mixed-use development including 257 residential units and two big commercial buildings. The Boston Business Journal reported that the $10.6-million sale of 176 Lincoln St. could bring active use back to a highly visible site along the Massachusetts Turnpike that’s been unused for decades. Cabot, Cabot &amp; Forbes⁠ originally developed the site for internet company Globix Corp.⁠ But the tenant filed for bankruptcy in 2002 and never occupied the site. Harvard owned the industrial building, known as Boston Tech Center, since 2006. It chose Berkeley Garbe as developer in 2019. Berkeley Garbe, formerly Berkeley Investments, has permitting approval for two office and lab buildings totaling 551,500 square feet, a residential building with 252 units and 18,000 square feet of retail space among the three buildings, reported the Business Journal. The post Berkeley Garbe Plans Mixed-Use Development on Long-Vacant Brighton Site appeared first on Connect CRE.",
-      "source": "Connect CRE",
-      "cat": "Commercial",
-      "date": "2026-12-22T21:28:14+00:00",
-      "bullets": [
-        "Berkeley Garbe acquired long-vacant 176 Lincoln St, Brighton MA from Harvard for $10.6M.",
-        "Mixed-use plan: 257 residential units, 551.5k sq ft office/lab, 18k sq ft retail; permitting approved.",
-        "Site unused since 2002 (tenant Globix bankruptcy); Harvard held since 2006; Berkeley Garbe chosen as developer 2019."
-      ],
-      "summary": "Harvard University sold the long-vacant 176 Lincoln Street site in Brighton, Massachusetts, to Boston-based Berkeley Garbe for $10.6M. Berkeley Garbe has permitting approval for a mixed-use development comprising 257 residential units, two office/lab buildings (551,500 sq ft), and 18,000 sq ft of retail across three buildings. The 2-acre site, visible from the Massachusetts Turnpike, has sat unused since internet tenant Globix filed for bankruptcy in 2002.",
-      "impact": "Brighton multifamily with integrated office/lab reflects market demand for mixed-use on transit-accessible sites near Boston. The 257-unit residential component on a Turnpike-visible site signals Harvard's shift from long-term hold to development—suggesting underutilized institutional land in Boston's outer rings could unlock supply. If this project absorbs local multifamily demand, competing projects may face tighter rent growth; conversely, if office/lab tenants (biotech, software) drive in-migration, residential demand could strengthen. Watch for similar Harvard/institutional land development in Boston submarkets."
+      "summary": "Industrial investment sales in Los Angeles County surged 99 percent year-over-year through November 2026, reaching $4.53 billion and ranking fourth nationally. The Inland Empire recorded $3.4 billion and Orange County $1.57 billion, bringing Southern California's combined industrial investment to approximately $9.5 billion. Nationally, industrial sales totaled $96 billion through November at an average of $140 per square foot, up 6 percent from 2025, putting 2026 on pace for the second-largest annual total of the decade.",
+      "impact": "Industrial boom in SoCal signals strong e-commerce, logistics, and manufacturing demand, but does NOT directly translate to multifamily demand. However, 99% YoY sales growth in L.A. County industrial suggests active capital redeployment and investor risk appetite; some dry powder may flow into mixed-use and industrial-to-residential conversion opportunities. Industrial land scarcity in L.A. County could raise land costs for multifamily developers competing for infill in logistics-heavy submarkets (Vernon, Commerce, Downtown LA). Watch for conversion plays (e.g., adaptive reuse of obsolete industrial to apartments in DTLA, Boyle Heights)."
     },
     {
       "title": "Inspire Brands’ Dunkin’ and Baskin-Robbins at Two Ends of NYC Chain Retail in 2026",
@@ -122,57 +152,27 @@
       "cat": "Commercial",
       "date": "2026-12-22T20:49:57+00:00",
       "bullets": [
-        "Dunkin' fastest-growing chain in NYC; Baskin-Robbins (Inspire Brands) lost 19 storefronts in 2026.",
-        "Overall: 500+ national chains tracked; ~18 retailers announced 98 store closures; 4th consecutive year of net decline.",
-        "Baskin-Robbins and T-Mobile each lost 19; Starbucks lost 8; Verizon Wireless and Popeyes lost 7 each."
+        "Dunkin' fastest-growing chain in NYC (2026); Baskin-Robbins lost 19 stores; T-Mobile also -19",
+        "Four consecutive years of overall chain retail decline; about 98 store closures announced by 18 retailers",
+        "Starbucks -8, Verizon/Popeyes -7 each; 123 of 500+ chains saw net gains"
       ],
-      "summary": "A Center for an Urban Future report found that Dunkin' was New York City's fastest-growing chain in 2026, while Baskin-Robbins (Inspire Brands) experienced the largest storefront loss with 19 closures. T-Mobile also lost 19 locations, followed by Starbucks (8), Verizon Wireless (7), and Popeyes (7). About 18 large retailers announced 98 store closures in total. This marks the fourth consecutive year of net decline in major chain presence across the five boroughs.",
-      "impact": "Retail churn signals weakening foot traffic and tenant economics in many NYC submarkets, especially outer-borough locations where chain density is high. This suggests multifamily developers should model lower ground-floor retail absorption rates and potentially design for conversion to residential or community use. However, Dunkin's growth and coffee/QSR resilience indicate that highly trafficked multifamily bases can still support quick-service retail—implying strong multifamily fundamentals in select high-density corridors (Manhattan, Downtown Brooklyn, Long Island City)."
+      "summary": "An analysis by the Center for an Urban Future found that in 2026, Dunkin' was the fastest-growing chain in New York City's five boroughs while Baskin-Robbins lost the most storefronts (19 stores), tied with T-Mobile. This marks the fourth consecutive year of overall decline in major chain retail presence across more than 500 national chains tracked. Approximately 18 large retailers announced plans to close a combined 98 locations; other notable closures include Starbucks (-8), Verizon Wireless (-7), and Popeyes (-7). Of the 500+ chains tracked, 123 retailers did post net gains.",
+      "impact": "NYC chain retail contraction reflects persistent landlord-tenant economics pressure and consumer behavior shifts (delivery, digital), not multifamily demand weakness. However, ground-floor retail vacancy and landlord concessions in multifamily mixed-use buildings (especially older rent-stabilized blocks in Manhattan and outer boroughs) may pressure development yields on street retail components. Developers should assume lower ground-floor rents and higher vacancy reserves for NYC multifamily projects through 2027. Conversely, rapid Dunkin' expansion signals QSR operator confidence; consider ground-floor Dunkin' as anchor for stabilization in Bronx, Queens, and Brooklyn multifamily."
     },
     {
       "title": "Women-Owned Developer Files Plans to Build 218 Apartments in East Harlem",
       "link": "https://commercialobserver.com/2026/12/bronx-pro-group-st-francis-affordable-housing-2162-third-avenue/",
-      "excerpt": "Bronx Pro Group, a women-owned development and property management firm, has big plans for a new affordable housing development in Manhattan’s East Harlem. Justin Stein, senior vice president at Bronx Pro Group, filed plans Monday with the New York City Department of Buildings (DOB) to build a 14-story, 218-unit residential building at 2162 Third Avenue, records show. Of the total 218 affordable units, 131 would be permanent supportive housing apartments. The property is currently a four-story commercial building overlooking the Harlem River. Bronx Pro Group submitted an application with the DOB in November to demolish the existing structure. If approved, the proposed project at 2162 Third Avenue would also include community facilities and “accessory spaces,” according to the Monday filing. The building would comprise 45,566 square feet of residential space and 54,692 square feet of community facility space. Spokespeople for Bronx Pro Group and ESKW/Architects — the listed architect on the project — did not immediately respond to requests for comment. Housing development firm Devine &amp; Co. is also providing advisory services for the project. St. Francis Friends of the Poor, a Manhattan-based nonprofit that provides permanent supportive housing for formerly homeless adults living with mental illness, bought 2162 Third Avenue for $15 million in December 2025, property records show. The nonprofit currently owns three other properties across Manhattan totaling 255 residential units, according to data from PincusCo. “More than 45 years after pioneering the permanent supportive housing model in New York City, St. Francis Friends of the Poor is excited to expand its mission through the development of our fourth residence in East Harlem,” Christina Byrne, executive director at St. Francis, said in a statement to Commercial Observer. “We look forward to becoming part of the East Harlem community and creating homes where New Yorkers can live with dignity, stability and a s",
+      "excerpt": "Bronx Pro Group, a women-owned development and property management firm, has big plans for a new affordable housing development in Manhattan’s East Harlem. Justin Stein, senior vice president at Bronx Pro Group, filed plans Monday with the New York City Department of Buildings (DOB) to build a 14-story, 218-unit residential building at 2162 Third Avenue, records show. Of the total 218 affordable units, 131 would be permanent supportive housing apartments. The property is currently a four-story commercial building overlooking the Harlem River. Bronx Pro Group submitted an application with the DOB in November to demolish the existing structure. If approved, the proposed project at 2162 Third Avenue would also include community facilities and “accessory spaces,” according to the Monday filing. The building would comprise 45,566 square feet of residential space and 54,692 square feet of community facility space. A spokesperson for ESKW/Architects — the listed architect on the project — did not immediately respond to a request for comment. Housing development firm Devine &amp; Co. is also providing advisory services for the project. St. Francis Friends of the Poor, a Manhattan-based nonprofit that provides permanent supportive housing for formerly homeless adults living with mental illness, bought 2162 Third Avenue for $15 million in December 2025, property records show. The nonprofit currently owns three other properties across Manhattan totaling 255 residential units, according to data from PincusCo. “More than 45 years after pioneering the permanent supportive housing model in New York City, St. Francis Friends of the Poor is excited to expand its mission through the development of our fourth residence in East Harlem,” Christina Byrne, executive director at St. Francis, said in a statement to Commercial Observer. “We look forward to becoming part of the East Harlem community and creating homes where New Yorkers can live with dignity, stability and a sense of belonging",
       "source": "Comm. Observer",
       "cat": "Commercial",
       "date": "2026-12-22T20:31:27+00:00",
       "bullets": [
-        "Bronx Pro Group (women-owned) filed plans for 218-unit residential, East Harlem (2162 Third Avenue).",
-        "14-story building; 131 units permanent supportive housing; existing 4-story commercial to be demolished.",
-        "45.6k sq ft residential, 54.7k sq ft community facility space; DOB application filed November 2025 for demolition."
+        "Bronx Pro Group (women-owned) files plans for 218-unit, 14-story building in East Harlem at 2162 Third Ave",
+        "131 of 218 units permanent supportive housing (PSH); replaces 4-story commercial structure",
+        "100K+ SF combined residential and community facility; DOB demolition approval pending"
       ],
-      "summary": "Bronx Pro Group, a women-owned developer and property management firm, filed plans with NYC DOB on Monday to construct a 14-story, 218-unit residential building at 2162 Third Avenue in East Harlem. Of the 218 units, 131 will be permanent supportive housing apartments. The project will demolish the existing four-story commercial building and include 45,566 sq ft of residential space and 54,692 sq ft of community facility space.",
-      "impact": "East Harlem PSH development signals continued public/philanthropic capital deployment for supportive housing, likely backed by LIHTC and/or public land/financing. The 60% PSH mix indicates rising acceptance of higher-need tenancy in Manhattan multifamily—a demand driver for developers with nonprofit/tax-exempt funding, but a potential concern for market-rate projects nearby if service populations concentrate. Harlem River waterfront sites with community facility integration may see accelerated development; watch for similar PSH-anchored projects in Manhattan's northern neighborhoods as gentrification and affordability pressure grow."
-    },
-    {
-      "title": "Corebridge Financial Loans $96M For Construction of Aventura Rental",
-      "link": "https://commercialobserver.com/2026/12/veneto-aventura-corebridge-financial/",
-      "excerpt": "Corebridge Financial supplied a $96 million construction loan for a multifamily development in Aventura, Fla., property records show. The project, called Veneto Aventura, is set to feature 208 apartments and 25,000 square feet of ground-floor retail space. The 17-story development at 2270 and 2850 Northeast 187th Street will rise east of Biscayne Boulevard, about a mile south of the 2.8 million-square-foot Aventura Mall. A Sunny Isles Beach-based entity led by Jacobo Azout is listed as the sponsor. Earlier this month, Miami Off Center Associates, an entity tied to Boca Raton-based Lojeta Group, sold the nearly 2-acre site for an undisclosed amount. (Azout could not be reached for comment.) The seller had been embroiled in a lawsuit with its neighbor G-Holdings, which had sued last year to block the erection on the same site of a 17-story multifamily development called Cassa Residences. G-Holdings wanted to reverse the zoning for Cassa Residences, claiming it would hurt its own condo-hotel project, The Real Deal reported. Nonetheless, construction for a similar development to Cassa Residences got underway this week, with ANF Davis serving as a contractor. The existing, 31,386-square-foot retail building that was constructed in 1981 will be demolished. Aventura is seeing an influx of multifamily construction even as rent growth has slowed in South Florida since the height of the pandemic. Last month, RXR, a major New York-based investor, provided a $140 million construction loan for a 363-unit development. Julia Echikson can be reached at jechikson@commercialobserver.com.",
-      "source": "Comm. Observer",
-      "cat": "Commercial",
-      "date": "2026-12-22T19:00:39+00:00",
-      "bullets": [
-        "Corebridge Financial $96M construction loan for 208-unit Veneto Aventura, Aventura FL.",
-        "17-story mixed-use: 25k sq ft retail; located 1 mile south of 2.8M sq ft Aventura Mall.",
-        "Sponsor Jacobo Azout entity; site acquired from Lojeta Group; prior legal dispute over competing Cassa Residences project."
-      ],
-      "summary": "Corebridge Financial provided a $96M construction loan for Veneto Aventura, a 208-unit, 17-story multifamily development in Aventura, Florida. The project includes 25,000 sq ft of ground-floor retail and is located approximately one mile south of the Aventura Mall. A Sunny Isles Beach-based entity led by Jacobo Azout is the sponsor. The 2-acre site was recently acquired from Lojeta Group.",
-      "impact": "Aventura multifamily construction financing signals strong lender confidence in Miami-Dade suburban absorption, particularly in master-planned retail/mixed-use corridors. The $96M commitment on a 208-unit project (~$460k/unit) reflects current South Florida construction costs. Proximity to Aventura Mall suggests strong retail co-tenancy demand; retail spaces may absorb faster than residential if Aventura's retail base continues to consolidate. Watch for similar mall-adjacent multifamily plays as retail-anchored suburban nodes adapt to mixed-use development—a Miami-Dade trend that could attract institutional capital to secondary submarkets."
-    },
-    {
-      "title": "Lego Resale Store to Open at 81 Washington Street in Dumbo",
-      "link": "https://commercialobserver.com/2026/12/lego-simon-says-lease-81-washington-street-dumbo/",
-      "excerpt": "Simon Says it’s time to build some Legos. Two Trees Management has signed Simon Says, an independent Lego resale store and community play space, to a 1,830-square-foot, seven-year lease at the base of 81 Washington Street in Brooklyn’s Dumbo neighborhood, the property owner announced this week. The asking rent was not disclosed, but asking rent for retail space in Dumbo ranges between $65 and $175 per square foot, according to the Real Estate Board of New York’s latest Brooklyn retail report. “We wanted to bring Simon Says to a community that embraces creativity and connection, where we could offer something more than a traditional retail experience,” Matt Matros, founder of Simon Says, said in a statement. “Part treasure hunt, part neighborhood gathering place, Simon Says will welcome kids, families and Lego fans of all ages to build, play and connect.” Two Trees was represented in-house by Alyssa Zahler, Elizabeth Bueno, Jarad Winter and Nicole Serras. Momentum Realty Group’s Chandler Slate and Victor Terzi represented Simon Says, which is named after Matros’s son. “Independent businesses are integral to Dumbo’s retail landscape, and we’re proud to have so many business owners like Matt who are also part of the neighborhood as residents,&#8221; Serras said in a statement. &#8220;Simon Says is a fresh, family-friendly concept that we think will resonate with the community, and we look forward to seeing the experience come to life at 81 Washington Street.” Terzi and Slate did not immediately respond to CO’s request for comment. Standing five stories and located near Brooklyn Bridge Park, 81 Washington Street is a former warehouse that has been transformed largely into 49 loft-style residences. Amanda Schiavo can be reached at aschiavo@commercialobserver.com.",
-      "source": "Comm. Observer",
-      "cat": "Commercial",
-      "date": "2026-12-22T17:46:07+00:00",
-      "bullets": [
-        "Two Trees Management leased 1,830 sq ft Dumbo retail to Simon Says (Lego resale store), 7-year term.",
-        "81 Washington Street, Brooklyn; asking rent $65–$175/sq ft range per REBNY; no specific rent disclosed.",
-        "Simon Says is indie play-and-resale concept; described as 'treasure hunt, neighborhood gathering place' for families and collectors."
-      ],
-      "summary": "Two Trees Management signed Simon Says, an independent Lego resale store and community play space, to a 1,830-square-foot, seven-year lease at the base of 81 Washington Street in Dumbo, Brooklyn. Asking rent was not disclosed, but Dumbo retail space ranges from $65 to $175 per sq ft according to REBNY's latest Brooklyn retail report. Simon Says positions itself as part retail, part neighborhood gathering place for Lego fans of all ages.",
-      "impact": "Minimal relevance to multifamily development. However, Simon Says' concept (collectibles + community play) in Dumbo signals that ground-floor retail is shifting toward experiential and community-anchored tenants (vs. fast-casual chains). For multifamily developers, this suggests Dumbo and similar high-rent-growth neighborhoods may support higher-end retail/community mixes, justifying retail square footage in new residential builds and potentially supporting stronger foot-traffic economics than traditional retail-only models."
+      "summary": "Bronx Pro Group, a women-owned development and property management firm, has filed plans with NYC Department of Buildings to build a 14-story, 218-unit residential building at 2162 Third Avenue in East Harlem, Manhattan. Of the 218 affordable units, 131 will be permanent supportive housing apartments. The project includes 45,566 square feet of residential space and 54,692 square feet of community facility space, replacing a four-story commercial building. A demolition application was submitted in November.",
+      "impact": "PSH and affordable housing pipeline in East Harlem (Manhattan Community Board 11) suggests strong public sector deployment of capital in this submarket, likely driven by HPD affordable housing mandates or Section 108 financing. This concentrates development activity and GC capacity in East Harlem through 2028–2029, potentially raising construction costs and labor availability for market-rate projects nearby. Market-rate developers should assume tighter labor supply and elevated hard costs in Upper Manhattan (East Harlem, Washington Heights) through 2029. However, HPD-backed projects may stabilize neighborhood infrastructure and amenities, potentially supporting long-term market-rate demand. Limited immediate supply-demand signal for market-rate multifamily in this submarket."
     }
   ]
 }
