@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T19:25:19.021331+00:00",
+  "fetchedAt": "2026-12-30T01:00:51.369206+00:00",
   "rates": [
     {
       "label": "SOFR",
@@ -10,20 +10,80 @@
     {
       "label": "10Y Treasury",
       "value": "5.06%",
-      "pct": 0.52
+      "pct": 0.56
     },
     {
       "label": "30Y Treasury",
       "value": "5.46%",
-      "pct": 0.37
+      "pct": 0.4
     },
     {
       "label": "REIT Index (VNQ)",
-      "value": "97.30",
-      "pct": -0.8
+      "value": "97.44",
+      "pct": 0.04
     }
   ],
   "stories": [
+    {
+      "title": "Bank OZK Provides $93M Loan for Boca Raton Rental",
+      "link": "https://commercialobserver.com/2026/12/beztak-wexford-bocora-bank-ozk/",
+      "excerpt": "Bank OZK supplied $93 million in construction financing for a multifamily development in Boca Raton, Fla., as the regional bank reduces its exposure to massive loans for glitzy condo projects. Farmington Hills, Mich.-based Beztak and West Palm Beach-based Wexford are developing the 298-unit Bocora project, according to property records. The eight-story building will rise at 6419 Congress Avenue within the Amtec Business Park, near the intersection with Clint Moore Road, about a mile west of Interstate 95. The development will include a seven-story parking garage and four affordable units. The joint venture had initially pitched a 277-unit complex before getting approvals last year for the expansion, which will replace a surface parking lot. Construction is expected to be completed in 2029. The joint venture purchased the 4-acre site for $12.7 million in 2021, according to property records. The construction loan marks the latest midsize financing from Bank OZK, one of the region’s most prominent lenders, known for providing hefty construction loans for luxury condominium projects. But as interest rates climbed, the bank capped the size of loans it originated nationwide at $500 million in 2024. In South Florida, it has shifted its focus toward multifamily financing. Last month, it supplied a $86 million loan for Falcone Group’s 311-unit project in Oakland Park. Representatives for the sponsors did not immediately respond to requests for comment. Julia Echikson can be reached at jechikson@commercialobserver.com.",
+      "source": "Comm. Observer",
+      "cat": "Commercial",
+      "date": "2026-12-29T22:05:04+00:00",
+      "bullets": [
+        "Bank OZK provides $93M construction loan for 298-unit Bocora in Boca Raton, Fla.",
+        "Beztak/Wexford JV expanding approved project from 277 to 298 units; completion 2029.",
+        "Bank OZK shifting away from large condo financing toward mid-sized rental construction."
+      ],
+      "summary": "Bank OZK supplied $93 million in construction financing for Bocora, a 298-unit multifamily development in Boca Raton developed by Beztak and Wexford. The eight-story project near I-95 and Clint Moore Road will include four affordable units and a seven-story parking garage, replacing surface parking on a 4-acre site purchased for $12.7 million in 2021. Construction is slated for completion in 2029. The loan reflects Bank OZK's strategic pivot away from oversized condo financing toward mid-sized rental projects.",
+      "impact": "South Florida multifamily remains attractive to regional lenders despite broader condo market stress, signaling sustained rental demand and development appetite in the Boca Raton/West Palm Beach corridor. Bank OZK's shift toward rental construction financing increases capital availability for multifamily development in the region, though the 2029 completion timeline suggests slower near-term absorption and pricing pressure as supply lands."
+    },
+    {
+      "title": "MetLife Sells Downtown D.C. Office Building to Capstone for $136M",
+      "link": "https://commercialobserver.com/2026/12/metlife-dc-office-capstone/",
+      "excerpt": "MetLife Investment Management has sold a 375,000-square-foot office building in Downtown Washington, D.C., to New York-based Capstone Equities for $135.5 million, or $365 per square foot. The 1989-built property at 1350 I Street NW overlooks Franklin Square Park, near the McPherson Square Metro station. The Business Journals first reported the sale, citing records filed with the D.C. Recorder of Deeds. Capstone financed the acquisition with a $96 million loan from S.USA Life Insurance, a subsidiary of Prosperity Life Group. The office building was 81 percent leased at the time of sale, with a weighted average remaining lease term of 8.3 years and more than $96 million in contractual cash flow, according to Cushman &amp; Wakefield, which listed the property earlier this year. Tenants include the International Research and Exchange Board and law firm Hollingsworth. MetLife, which previously held the property&#8217;s debt, acquired the building for $120.5 million at a foreclosure auction in 2021 after it struggled during the pandemic. Capstone previously owned another D.C. office property at 820 First Street NE, which it acquired with Harbor Group International for $107 million in 2012 and sold for $140.5 million in 2016. Gregory Cornfield can be reached at gcornfield@commercialobserver.com.",
+      "source": "Comm. Observer",
+      "cat": "Commercial",
+      "date": "2026-12-29T20:45:52+00:00",
+      "bullets": [
+        "MetLife sells 375k-sf Downtown D.C. office tower at $365/sf ($135.5M) to Capstone Equities.",
+        "Property 81% leased with 8.3-year WALT; Capstone financed with $96M loan from S.USA Life.",
+        "MetLife acquired at 2021 foreclosure for $120.5M; asset held through pandemic office weakness."
+      ],
+      "summary": "MetLife Investment Management sold 1350 I Street NW, a 375,000-square-foot office building in Downtown Washington, D.C., to Capstone Equities for $135.5 million ($365/sf). The 1989-built property near McPherson Square Metro was 81% leased with $96 million in contractual cash flow and an 8.3-year weighted-average lease term. Capstone financed the acquisition with a $96 million loan from S.USA Life Insurance. MetLife had acquired the building at a 2021 foreclosure auction for $120.5 million following pandemic distress.",
+      "impact": "Office distress in core D.C. remains unresolved; the spread between MetLife's 2021 foreclosure entry ($120.5M) and exit ($135.5M) over four years reflects minimal recovery despite stabilization efforts, signaling subdued office fundamentals in the market. For multifamily developers, this underscores persistently weak office-to-residential conversion economics in Downtown D.C., while indicating institutional capital appetite for stabilized rental housing as a defensive play relative to office."
+    },
+    {
+      "title": "Mosaic Industrial Buys Orange County Business Park From Koll for $55M",
+      "link": "https://commercialobserver.com/2026/12/mosaic-industrial-california-koll/",
+      "excerpt": "Mosaic Industrial has acquired a 154,744-square-foot industrial, flex and office property in Irvine, Calif., from the Koll Company for $54.5 million, or $352 per square foot. The 10-building property is part of Airport Business Center, a larger industrial and commercial campus along Sky Park Circle near Orange County Airport (formerly John Wayne Airport) in Orange County. Newmark announced the deal and represented Mosaic in the transaction, which is the first time the property has been sold since Koll developed the Airport Business Center between 1968 and 1978. The full 75-acre campus includes 1.2 million square feet across 68 buildings, with about 700 industrial, flex, office and service retail units, according to Commercial Property Executive. It’s located between Main Street and MacArthur Boulevard. “This acquisition represents the type of generational asset that seldom trades in Orange County,&#8221; Newmark’s Brandon White said in a statement. “The combination of scale, location and infill positioning made this a compelling opportunity for Mosaic to establish a significant foothold within one of Southern California&#8217;s most sought-after markets.” Orange County&#8217;s office market has recorded five consecutive quarters of positive net absorption, according to Newmark, while limited new development and declining inventory have supported market conditions. Newmark&#8217;s Paul Jones, Kevin Shannon and White represented Mosaic in the transaction. Gregory Cornfield can be reached at gcornfield@commercialobserver.com.",
+      "source": "Comm. Observer",
+      "cat": "Commercial",
+      "date": "2026-12-29T20:00:12+00:00",
+      "bullets": [
+        "Mosaic Industrial acquires 154.7k-sf Airport Business Center property in Irvine, Calif. for $55M.",
+        "Koll Company sale of industrial/flex/office campus near Orange County Airport; first sale since 1968–1978 development.",
+        "Orange County industrial demand remains strong; $352/sf valuation reflects stable logistics fundamentals."
+      ],
+      "summary": "Mosaic Industrial acquired a 154,744-square-foot industrial, flex, and office property at Airport Business Center in Irvine, California, from the Koll Company for $54.5 million ($352/sf). The 10-building property is part of a larger 75-acre, 1.2-million-square-foot campus near Orange County Airport with roughly 700 tenants across industrial, flex, office, and service retail units. The transaction marks the first sale of the property since Koll developed the Airport Business Center between 1968 and 1978.",
+      "impact": "Limited relevance to multifamily development. However, sustained institutional demand for Orange County industrial real estate signals robust logistics, light manufacturing, and flex-work activity in the region, which can support multifamily demand from warehouse and distribution workers. Investors' willingness to pay $352/sf for stabilized industrial suggests strong local employment fundamentals that underpin residential demand in nearby submarkets."
+    },
+    {
+      "title": "Zom Affiliate Lands $84M for Second Miami-Dade Rental Near Ludlam Trail",
+      "link": "https://commercialobserver.com/2026/12/zom-living-miline-ii-ludlam-trail-miami/",
+      "excerpt": "A joint venture led by Greg West’s Zom Living nabbed $84 million to build another multifamily development near the Ludlam Trail in Miami-Dade County, after a separate affiliate tied to the Orlando-based developer filed for bankruptcy following a $309 million judgment. Santander Bank provided the financing for the 346-unit MiLine II complex at 7040 and 7050 Southwest 44th Street, about a mile east of the Palmetto Expressway and Tropical Park in the Glenvar Heights area. The development will include a six-story building with 314 apartments as well as 32 townhomes in a three-story building, according to a memorandum filing to Miami-Dade County, which estimated the total investment at $113.5 million. Amenities will include a gym, a pool, a coworking lounge and direct access to the trail, which has yet to open. The project will replace two-story industrial buildings on a 2.8-acre site. The sponsorship assembled the parcel in 2019, paying $11.7 million in total. Besides Orlando-based Zom Living, partners include Coral Gables-based developer Mattoni Group, New York-based Scout Capital and Boston-based AEW Capital Management. The Spanish bank added $77.8 million to a loan issued in 2023 with $6.2 million in outstanding debt, public mortgage documents show. The partnership completed the first phase in 2022: a 338-unit building at 6970 Southwest 40th Street, including 32 townhouses. The financing comes about two months after separate affiliates tied to Zom filed for Chapter 11 bankruptcy following a $308.6 million court judgment in Arizona, The Real Deal reported. The dispute stems from an alleged contractual breach of a non-circumvention clause, though the affiliate does not own Zom Living’s properties. Representatives for Zom Living and Mattoni Group did not immediately respond to requests for comment. Julia Echikson can be reached at jechikson@commercialobserver.com.",
+      "source": "Comm. Observer",
+      "cat": "Commercial",
+      "date": "2026-12-29T19:40:29+00:00",
+      "bullets": [
+        "Zom Living affiliate secures $84M from Santander Bank for 346-unit MiLine II in Miami-Dade.",
+        "Project replaces industrial buildings near Ludlam Trail; total investment $113.5M; opening tied to trail completion.",
+        "Zom Living JV filing for bankruptcy on separate $309M judgment; active development despite legal headwinds."
+      ],
+      "summary": "A joint venture led by Greg West's Zom Living secured $84 million in construction financing from Santander Bank for MiLine II, a 346-unit multifamily development at 7040–7050 Southwest 44th Street in Miami-Dade's Glenvar Heights area. The project comprises a six-story, 314-apartment building plus 32 townhomes in a three-story structure, with total investment estimated at $113.5 million. The site, assembled for $11.7 million in 2019, will replace industrial buildings and include direct trail access. Notably, a separate Zom Living affiliate filed for bankruptcy following a $309 million judgment, yet the developer continues active construction financing.",
+      "impact": "Miami-Dade multifamily pipeline remains robust despite Zom Living's headline bankruptcy; lender confidence (Santander) in the MiLine II sponsor and location signals strong local rental demand near future Ludlam Trail amenity activation. Project completion timing will depend on trail opening, creating potential lease-up compression if trail delays occur. For competitors, Zom's distress elsewhere may free capital or competitive positioning in the Miami submarket, though lender underwriting scrutiny of the sponsor may tighten on future deals."
+    },
     {
       "title": "Adam Gallistel Out as CBRE Investment Management Co-CEO After 21 Months",
       "link": "https://commercialobserver.com/2026/12/adam-gallistel-cbre-investment-management-departure/",
@@ -32,72 +92,12 @@
       "cat": "Commercial",
       "date": "2026-12-29T19:13:22+00:00",
       "bullets": [
-        "Adam Gallistel exits CBRE IM co-CEO role after 21 months; leadership churn continues.",
-        "Three internal promotions follow: Gandhi, McNamara elevated within private real estate division.",
-        "Signals potential strategic repositioning at major capital allocator managing large multifamily portfolios."
+        "Adam Gallistel exits CBRE Investment Management as co-CEO after 21 months; Andy Glanzman remains sole leader.",
+        "Concurrent promotions: Achal Gandhi to CIO of private real estate; Bernie McNamara to president.",
+        "Pattern of leadership churn at CBRE IM over past four years signals internal strategy/cultural shifts."
       ],
-      "summary": "CBRE Investment Management's co-CEO Adam Gallistel is departing at year-end after less than two years, with co-CEO Andy Glanzman remaining. The exit follows rapid promotions of Achal Gandhi and Bernie McNamara in December. CRE Analyst has flagged repeated leadership turnover at CBRE IM over the past four years.",
-      "impact": "Leadership instability at a mega-capital allocator managing substantial multifamily development and acquisition capital can signal internal strategic shifts, operational uncertainty, or changes in investment appetite. Developers and sponsors should monitor CBRE IM's deal pipeline and ticket size closely; turnover at this scale sometimes precedes portfolio rebalancing or reduced deployment, affecting availability of construction and acquisition financing across markets."
-    },
-    {
-      "title": "Creative Firm Rethink Takes 12K SF at GFP’s 80 Eighth Avenue",
-      "link": "https://commercialobserver.com/2026/12/rethink-lease-gfp-80-eighth-avenue/",
-      "excerpt": "Canada-based independent creative agency Rethink has signed a 10-year, 11,800-square-foot lease at GFP Real Estate’s Chelsea office building at 80 Eighth Avenue, Commercial Observer has learned. The asking rent for the lease — which was signed in late November — was not disclosed, but the average asking rent for office space in Midtown South was $79.57 per square foot during the third quarter of 2026, according to Colliers data. Rethink, which did not immediately respond to Commercial Observer’s request for comment, is a full-service creative agency providing advertising, brand strategy, design, digital, production and public relations services for a variety of major brands such as PepsiCo, Ikea and Pinterest. The firm’s New York City team was previously operating out of a coworking space in Brooklyn, though it’s unclear what that office’s exact address was. Rethink has additional offices in Vancouver, Montreal and Toronto. GFP Real Estate was represented in-house in the deal by Matthew Mandell. “Rethink’s decision to establish its offices at 80 Eighth Avenue reflects the building’s continued appeal to creative companies seeking a distinctive, well-connected Manhattan location,” Mandell said in a statement. “We’re pleased to welcome Rethink to the building and are working closely with their team to create a workplace that supports their collaborative culture and business needs.” The tenant was represented by Jason Schwartzenberg and Oliver Petrovic from Avison Young. “Rethink’s move from a coworking space in Brooklyn to its own office in Manhattan is the kind of growth story we&#8217;re seeing more often today,” Schwartzenberg told CO. “As companies expand and establish a stronger presence in New York, many are looking for space that gives them room to grow and an address that puts them closer to clients and talent.” Built in 1929 and known as the Bankers Trust Company Building, 80 Eighth Avenue is a 20-story office property. Tenants include logistics firm Janel, AI",
-      "source": "Comm. Observer",
-      "cat": "Commercial",
-      "date": "2026-12-29T17:39:58+00:00",
-      "bullets": [
-        "Rethink Canada relocates 11,800 SF office from Brooklyn coworking to Chelsea, 10-year lease.",
-        "Midtown South asking rent $79.57/SF Q3 2026; creative firm abandons flexibility for permanence.",
-        "Signal of office stabilization and tenant confidence in Manhattan post-coworking."
-      ],
-      "summary": "Canada-based creative agency Rethink signed a 10-year, 11,800-square-foot lease at GFP Real Estate's 80 Eighth Avenue in Chelsea, moving from a Brooklyn coworking space. The lease was signed in late November; Midtown South average asking rent stood at $79.57/SF in Q3 2026.",
-      "impact": "Limited relevance to multifamily development. While office stabilization may modestly support CBD workforce density and daytime population, creative-sector office leasing in Midtown South does not directly signal residential demand drivers or development economics in adjacent or related multifamily submarkets."
-    },
-    {
-      "title": "Madison Realty Capital Leads $139M Construction Loan for Miami Student Housing Project",
-      "link": "https://commercialobserver.com/2026/12/madison-realty-capital-university-of-miami-student-housing/",
-      "excerpt": "Alta Development has scored $139.2 million of construction financing to build a student housing property serving Florida’s University of Miami, Commercial Observer can first report. Madison Realty Capital supplied a $120 million senior construction loan, while Cottonwood Group provided $19.25 million of mezzanine debt for the development of the 673-bed Somi Walk project about a half mile from Miami’s campus. “The University of Miami’s sustained enrollment growth and consistently high occupancy rates across nearby student housing properties reflect favorable supply-and-demand fundamentals that support the development of additional high-quality housing near campus,” Josh Zegen, co-founder and managing principal at Madison Realty Capital, said in a statement. “We are pleased to support the development of a differentiated student housing offering in a market we know well.” Located at 7090 SW 59th Place in South Miami, the 16-story, 173-unit student housing development will be adjacent to a Metrorail Station one stop from the university’s campus in Coral Gables. It will comprise 228,733 net residential square feet across with one- to five-bedroom apartment floorplans. Resident amenities at Somi Walk will include two swimming pools, an outdoor lounge, grilling areas, a fitness center, a yoga studio and private study pods. The project, which will have 194 parking spaces, is slated to open for the 2028-2029 academic year.. &#8220;Somi Walk exemplifies the type of opportunity we seek, combining compelling real estate fundamentals with a thoughtfully structured capitalization and an experienced development team,” Mark Green, chief investment officer at Cottonwood Group, said in a statement. Alta Development did not immediately return a request for comment. Andrew Coen can be reached at acoen@commercialobserver.com.",
-      "source": "Comm. Observer",
-      "cat": "Commercial",
-      "date": "2026-12-29T17:21:34+00:00",
-      "bullets": [
-        "Madison Realty Capital leads $139.2M construction financing for 673-bed student housing near UM.",
-        "Alta Development building Somi Walk: 16-story, 173-unit property in South Miami, Metrorail-adjacent.",
-        "University of Miami enrollment growth and high occupancy rates justify new supply pipeline."
-      ],
-      "summary": "Alta Development secured $139.2 million in construction financing—$120 million senior from Madison Realty Capital and $19.25 million mezzanine from Cottonwood Group—for the 673-bed Somi Walk student housing project near University of Miami in South Miami. The 16-story, 173-unit development will sit adjacent to a Metrorail station, with lenders citing UM's sustained enrollment growth and strong occupancy rates in nearby student housing.",
-      "impact": "Demonstrates capital availability and lender confidence in Miami student housing fundamentals tied to UM enrollment tailwinds. South Miami/Coral Gables area should see sustained student housing demand; however, developers entering this submarket now face a tightening supply-demand window as new beds come online—timing and product differentiation will be critical to absorption and rent trajectory."
-    },
-    {
-      "title": "Joyland Management Buys Religious Building at 228 West 29th Street for $23M",
-      "link": "https://commercialobserver.com/2026/12/joyland-management-buys-228-west-29th-street/",
-      "excerpt": "Joyland Management, in partnership with Galaxy Developers, has purchased a one-story religious property in Manhattan’s Chelsea neighborhood for $23 million, property records made public Monday show. The building at 228 West 29th Street was sold by Subud New York, an international spiritual association that started in Indonesia in the 1920s. The deal closed Dec. 21, records show. &#8220;Subud owned a one-story building in Chelsea that needed millions of dollars of structural work just to stay open,” Savills’ Geoffrey Newman, who represented Subud in the sale and acquisition of its new home, told Commercial Observer. “We did a comprehensive architectural, engineering and redevelopment analysis with the congregation, and it showed the money was better spent on its mission than on the upkeep of a building that no longer served the organization.” The organization timed the sale for after the 2025 approval of the Midtown South rezoning, Newman said, which allows for the construction of a residential tower of up to 395 feet. It is unclear if Joyland intends to build a residential building on the site. However, New York YIMBY reported in October that renderings for a 99-unit residential project on the site were revealed by BEAM Architects. Joyland and Galaxy did not immediately respond to CO’s requests for comment. It is unclear who brokered the deal for the buyers. The signatory for Subud New York was John Tjia, the organization’s chairman. The signatory for Joyland Management and Galaxy Developers was lawyer Joseph Pomerantz. &#8220;The sale was only half the job. We also represented Subud in buying its new home, the former church at 422 West 44th Street, which is in contract and paid for out of the sale,” Newman added. “The money left over goes into an endowment that ensures the organization&#8217;s existence in perpetuity.” The religious organization is in contract to buy its new home on West 44th Street for $8.2 million, according to a source familiar with the deal, wh",
-      "source": "Comm. Observer",
-      "cat": "Commercial",
-      "date": "2026-12-29T16:31:01+00:00",
-      "bullets": [
-        "Joyland Management + Galaxy Developers acquire religious property, Chelsea, $23M, Dec 21 closing.",
-        "Midtown South rezoning (2025) permits 395-foot residential towers; timing intentional.",
-        "One-story asset repositioned for high-density conversion; structural costs make existing use uneconomical."
-      ],
-      "summary": "Joyland Management and Galaxy Developers purchased a one-story religious building at 228 West 29th Street in Chelsea for $23 million on December 21, closing after the Midtown South rezoning approval in 2025. The seller, Subud New York, divested because millions in structural repairs would not serve the organization's mission. The rezoning permits residential towers up to 395 feet on the site.",
-      "impact": "2025 Midtown South rezoning is opening Chelsea/West 29th Street corridor for mid- to high-rise residential development. This acquisition signals developer confidence in upzoning catalyzing land values and development feasibility; expect similar small-footprint, low-density property assemblies and conversions to multifamily in the rezoned zone. Build costs and entitlement timelines remain key risk factors, but density approval removes the largest regulatory bottleneck."
-    },
-    {
-      "title": "Benefit Street Partners Closes $47M Acquisition Loan for S.C. Apartments Purchase",
-      "link": "https://commercialobserver.com/2026/12/benefit-street-partners-south-carolina-apartments-2/",
-      "excerpt": "Conserve Holdings has secured $47.25 million of acquisition financing to purchase a newly built South Carolina multifamily community, Commercial Observer has learned. Benefit Street Partners supplied the loan to facilitate the real estate investment firm’s $67 million acquisition of the Northbrook Apartments property in Taylors, S.C., from Rob Johnson’s Vi Construction Services. The 376-unit complex in upstate South Carolina debuted in 2025 after breaking ground in 2022. The transaction, which closed just before Christmas Eve, marked Conserve Holdings’ 10th acquisition of a multifamily asset in the northern South Carolina region in the last six years. “We have been buying in the Upstate since 2020, and we have watched this market absorb a lot of new supply,” David Walkin, principal of Conserve Holdings, said in a statement. “[Northbrook] is about 90 percent leased and we bought it well at a good basis. From here, it is about letting the market play out as concessions burn off and rent growth kicks in.” Walkin added that the property has strong market fundamentals with only 821 market-rate apartments across the Greenville-Spartanburg region, and none scheduled for delivery before the second quarter of 2027. Located at 15005 Joy Drive nine miles east of Furman University, Northbrook features two- and three-bedroom apartments. Community amenities include a swimming pool, fitness center, clubhouse and pickleball court. Benefit Street Partners did not immediately return a request for comment. Andrew Coen can be reached at acoen@commercialobserver.com.",
-      "source": "Comm. Observer",
-      "cat": "Commercial",
-      "date": "2026-12-29T16:06:26+00:00",
-      "bullets": [
-        "Conserve Holdings acquires Northbrook Apartments (376 units, Taylors, S.C.) for $67M via $47.25M loan.",
-        "Benefit Street Partners provides acquisition financing; property 90% leased post-2025 delivery.",
-        "Upstate South Carolina sees 10 acquisitions by Conserve in 6 years; absorption ongoing."
-      ],
-      "summary": "Conserve Holdings closed a $67 million acquisition of Northbrook Apartments in Taylors, South Carolina (upstate near Greenville), a 376-unit community completed in 2025. Benefit Street Partners supplied $47.25 million in acquisition financing. The property is approximately 90% leased; Conserve has completed 10 multifamily acquisitions in the region over six years and expects concessions to burn off as rent growth accelerates.",
-      "impact": "Upstate South Carolina (Greenville/Taylors metro) is in peak absorption phase for recent supply deliveries; acquisition capital remains available, but entry basis and leasing fundamentals hinge on concession normalization. Developers should monitor Greenville-area new supply pipeline closely—if absorption slows materially or concessions persist, rent growth assumptions for new development will compress, raising financing risk and reducing feasibility windows for marginal projects."
+      "summary": "Adam Gallistel is departing CBRE Investment Management at year-end 2024 after less than two years as co-CEO and chief investment officer, leaving Andy Glanzman as sole leader. Concurrent promotions include Achal Gandhi's elevation to chief investment officer of private real estate and Bernie McNamara's move to president. The exit follows a pattern of leadership turnover at CBRE IM over the past four years and comes months after Gallistel's April 2025 appointment to the co-CEO role alongside Glanzman.",
+      "impact": "Minimal direct impact on multifamily development. However, repeated c-suite departures at a tier-one institutional capital allocator may signal internal misalignment on asset allocation strategy, appetite for multifamily risk, or operational challenges navigating market volatility. Developers relying on CBRE IM for equity or debt financing should monitor for shifts in deployment pace or underwriting criteria as leadership stabilizes under Glanzman's sole control."
     }
   ]
 }
