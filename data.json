@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T01:02:15.300233+00:00",
+  "fetchedAt": "2027-01-01T19:15:37.167987+00:00",
   "rates": [
     {
       "label": "SOFR",
@@ -20,10 +20,25 @@
     {
       "label": "REIT Index (VNQ)",
       "value": "94.81",
-      "pct": -1.38
+      "pct": -1.34
     }
   ],
   "stories": [
+    {
+      "title": "Midtown Manhattan’s Office Availability Falls to Pre-Pandemic Levels",
+      "link": "https://commercialobserver.com/2027/01/manhattan-q4-2026-office-market-report/",
+      "excerpt": "The fourth quarter of 2026 saw yet another period of strong performance for the Manhattan office market, this time bringing leasing velocity for the full year closer to numbers recorded in 2000, Commercial Observer has learned. Up to 11 million square feet was leased in the fourth quarter of 2026, according to Colliers data. In each of the last four consecutive quarters, demand for office space has surpassed 10 million square feet, bringing the annual total to over 44 million square feet, the data shows. While last year’s office activity does not surpass the record set in 2000 of 50 million square feet leased, 2026’s total does come close, according to Franklin Wallach, executive managing director of research and business development for the brokerage. “It wasn&#8217;t just in one area of the market,” Wallach told CO. “Downtown for the quarter, there was about 2.8 million square feet of activity, which was downtown&#8217;s most active quarter since the fourth quarter of 2019. Midtown reached a critical milestone this quarter of its availability falling below the pre-pandemic level. That was the first major Manhattan market to do it. Midtown South availability continues to be reduced.” Tenants leased 20 million square feet in Midtown in the fourth quarter, its highest total since 2018, while Midtown South saw 18 million square feet taken up and downtown hit 6.3 million square feet. But Lower Manhattan stood out to Wallach. Electronic and quantitative trading firm Hudson River Trading expanded from 340,000 square feet at Silverstein Properties’ 3 World Trade Center to 551,207 square feet in November, which was just one of the deals defining the trajectory for the Lower Manhattan office market in the fourth quarter. Also in November was a 220,000-square-foot deal for investment bank and wealth management firm Oppenheimer &amp; Company at RXR’s 32 Old Slip, as well as artificial intelligence firm OpenAI taking 190,100 square feet at Rudin’s 32 Avenue of the Americas in ",
+      "source": "Comm. Observer",
+      "cat": "Commercial",
+      "date": "2027-01-01T14:00:55+00:00",
+      "bullets": [
+        "Manhattan office leasing hit 44M SF in 2026, near 2000 record of 50M SF",
+        "Midtown availability fell below pre-pandemic levels in Q4 2026 for first time",
+        "Downtown posted 2.8M SF Q4 activity, strongest quarter since Q4 2019"
+      ],
+      "summary": "Manhattan's office market posted 44 million square feet of leasing activity in 2026, approaching the 50-million-SF record set in 2000. Midtown achieved a critical milestone with availability falling below pre-pandemic levels, while downtown posted its strongest quarter since Q4 2019 with 2.8 million SF of activity. Four consecutive quarters of 10M+ SF leasing signals sustained tenant demand.",
+      "impact": "Office recovery in Manhattan signals potential for conversion opportunities and reduced new multifamily competition for construction labor and capital. However, stronger office fundamentals suggest employers may retain Manhattan presence longer, moderating the high-income migration to secondary markets that benefited multifamily development in Sun Belt metros during the pandemic. Monitor whether this office rebound reduces talent flight from NYC and caps rent growth in secondary multifamily markets."
+    },
     {
       "title": "Westfield Buys Remaining Stake in L.A.’s Westfield Topanga Mall for $392M",
       "link": "https://commercialobserver.com/2026/12/westfield-stake-in-la-westfield-topanga/",
@@ -32,12 +47,12 @@
       "cat": "Commercial",
       "date": "2026-12-31T19:05:14+00:00",
       "bullets": [
-        "Westfield Group acquires remaining 45% stake in L.A.'s Topanga Mall for $392M",
-        "1.6M sq ft center valued at $871M; tenant sales up 7.6% YoY through Nov 2026",
-        "Deal funded via 3.84M new shares (2.7% dilution); reduces LTV by 40 bps"
+        "Westfield acquired 45% stake in Westfield Topanga (1.6M SF) for $392M, full value $871M",
+        "San Fernando Valley mall attracted 14M annual visitors; tenant sales up 7.6% YoY through Nov",
+        "Westfield financing deal with 3.84M new shares; LTV reduced 40 bps; plans dining/retail/entertainment expansion"
       ],
-      "summary": "Westfield Group completed acquisition of its JV partner's remaining 45 percent stake in Westfield Topanga (1.6M sq ft, San Fernando Valley) for $392 million, valuing the property at $871 million total. The shopping center attracts 14 million annual visitors and posted 7.6 percent tenant sales growth through November 2026 versus the prior year. Westfield funded the deal by issuing 3.84 million new shares (2.7 percent of outstanding) and improved its loan-to-value ratio by 40 basis points. The company plans continued tenant upgrades and expansion of dining, retail, and entertainment offerings.",
-      "impact": "Full ownership of a high-traffic San Fernando Valley retail hub signals confidence in suburban L.A. property fundamentals and gives Westfield operational control to execute mixed-use intensification. However, this retail-focused capital play has minimal direct bearing on multifamily development strategies or apartment demand in Los Angeles."
+      "summary": "Westfield Group completed a $392-million acquisition of its partner's 45% stake in Westfield Topanga, a 1.6-million-SF shopping center in LA's San Fernando Valley, valuing the property at $871 million. The mall attracts 14 million visitors annually and saw tenant sales grow 7.6% year-over-year through November 2025. Westfield plans further upgrades to tenant mix and experiential amenities.",
+      "impact": "Limited relevance to multifamily development. However, strong retail fundamentals and Westfield's capital deployment to enhance experiential retail in San Fernando Valley suggest sustained affluent household density in that submarket, supporting continued multifamily demand in nearby trophy submarkets. Retail recovery also reduces distressed real estate inventory that might otherwise compete for development capital."
     },
     {
       "title": "Gindi Capital Partnership Picks Up Knickerbocker Hotel Retail for $109M",
@@ -47,12 +62,12 @@
       "cat": "Commercial",
       "date": "2026-12-31T18:29:01+00:00",
       "bullets": [
-        "Gindi Capital buys Times Square retail condo (Knickerbocker Hotel base) for $109M",
-        "Two spaces at 1466 Broadway; Invesco paid $196M in 2012, signaling 44% loss",
-        "Fifth Third refinanced asset at $115M in late 2019; deal reflects retail distress"
+        "Gindi Capital purchased Times Square retail condo (1466 Broadway) for $109M, down from $196M in 2012",
+        "Invesco held asset 14 years; refinanced $115M in 2019; current sale 44% below original purchase price",
+        "Crown Acquisitions and Highgate Holdings partnered with Gindi on acquisition"
       ],
-      "summary": "Gindi Capital Partnership acquired a Times Square retail condominium at the base of the Knickerbocker Hotel (1466 Broadway/6 Times Square) for $108.7 million. The two-space property was sold by Gateway Times Square Retail, an Invesco affiliate managed by Clarion Partners. Invesco had purchased the asset for $195.8 million in late 2012 and refinanced it for $115 million in late 2019, meaning this sale reflects a 44 percent loss versus the 2012 purchase price and a significant markdown from the 2019 refi valuation.",
-      "impact": "Persistent retail property distress in Manhattan's most prominent commercial corridor—reflected in dramatic mark-downs over 14 years—underscores structural headwinds in office-anchored retail. For multifamily developers, this signals continued softness in ground-floor retail leasing fundamentals citywide, which may affect mixed-use project feasibility and rents in Manhattan submarkets."
+      "summary": "Gindi Capital acquired a Times Square retail condominium at 1466 Broadway (also known as 6 Times Square) for $108.7 million, a 44% decline from Invesco's $195.8-million purchase in late 2012. The asset had carried a $115-million refinancing from 2019, signaling extended hold through distress. The buyer partnered with Crown Acquisitions' Isaac Chera and Brittany Bragg.",
+      "impact": "Times Square retail distress and extended hold periods by institutional owner suggest office conversion risk remains elevated in Manhattan's retail corridor, potentially affecting multifamily development feasibility in mixed-use projects. However, opportunistic buyers entering retail at steep discounts indicate capital availability for value-add and conversion plays; monitor whether this signals broader NYC asset-class rotation favoring residential conversion."
     },
     {
       "title": "OA-Led Team Acquires 18-Story Atlanta Office Tower",
@@ -62,12 +77,12 @@
       "cat": "Commercial",
       "date": "2026-12-31T18:28:47+00:00",
       "bullets": [
-        "OA Development & Buligo Capital acquire 413K sq ft Atlanta office tower for $91M ($220/sf)",
-        "18-story 2002 Perimeter Summit in Brookhaven; 83% occupied, AIG anchors with 180K sf through 2042",
-        "BOK Financial provided $65.1M acquisition financing; most OA has paid for office"
+        "OA Development and Buligo Capital acquired 2002 Perimeter Summit (413K SF) in Brookhaven, GA for $91M",
+        "18-story tower 83% occupied; $220/SF price; AIG anchors 180K SF through 2042; 13-year weighted average lease",
+        "BOK Financial provided $65.1M acquisition financing; seller Spear Street bought in 2023 for ~$250M (3-building portfolio)"
       ],
-      "summary": "OA Development and Buligo Capital Partners acquired 2002 Perimeter Summit, a 413,020-square-foot office tower in Brookhaven, Georgia, for $90.9 million ($220 per square foot) in December. The 18-story building is 83 percent occupied with a 13-year weighted average lease term; AIG anchors with approximately 180,000 square feet leased through 2042. BOK Financial supplied $65.1 million in acquisition financing. The purchase represents the highest price OA has paid for an office property.",
-      "impact": "Atlanta office market remains disciplined and attractive for value-oriented institutional buyers at $220/sf (well below prior peaks), yet this acquisition's emphasis on long-term credit tenants (AIG through 2042) reflects institutional risk aversion to office and has limited relevance to multifamily development unless the deal signals broader Metro Atlanta stability or debt-market loosening that extends to apartment financing."
+      "summary": "OA Development and Buligo Capital Partners purchased 2002 Perimeter Summit, a 413,020-SF office tower in Brookhaven, GA (Atlanta submarket), for $90.9 million ($220/SF). The 83%-occupied building is anchored by AIG (180K SF through 2042) and Aprio, with strong tenant stability evidenced by a 13-year weighted average lease term. BOK Financial provided $65.1 million in acquisition financing.",
+      "impact": "Atlanta office acquisition at moderate basis ($220/SF) with strong anchor tenants signals institutional confidence in Perimeter submarket stability, likely reducing conversion pressure in that corridor. However, this capital allocation to trophy office assets with long-term anchors may crowd out multifamily development financing in secondary Atlanta submarkets; monitor cap rate spreads between office and multifamily to assess relative capital flows into residential."
     },
     {
       "title": "Institutional Office Investors Are Waiting for This Before They Return in Force",
@@ -77,12 +92,12 @@
       "cat": "Commercial",
       "date": "2026-12-31T18:24:10+00:00",
       "bullets": [
-        "Institutional investors represent only 30% of U.S. office investment volume in 2026 vs. 41% in 2019",
-        "Single prominent NYC operator pitched $400/sf office to ~200 institutions; zero interest; HNW family funded instead",
-        "Boston institutional participation fell to 19.1% (lowest); broader market shows uneven institutional capital return"
+        "Institutional investors represent 30% of office transaction volume in 2026, down from 41% in 2019",
+        "Prominent NY operator offered $400/SF office property; attracted zero institutional equity; HNW family funded instead",
+        "Boston institutional office investment at only 19.1%; major markets show vastly different institutional return rates"
       ],
-      "summary": "Institutional and REIT capital participation in U.S. office transactions has recovered only modestly, accounting for 30 percent of 2026 volume versus 41 percent in 2019, according to Avison Young. A prominent New York operator's experience underscores the gap: despite acquiring a significant office property at just $400 per square foot—well below prior market peaks—the operator could not attract equity from approximately 200 institutional investors and ultimately secured capital from a high-net-worth New York family. Boston has seen particularly weak institutional interest at 19.1 percent participation, suggesting highly uneven capital return across major markets.",
-      "impact": "Persistent institutional reluctance on office (30% participation vs. 41% pre-pandemic) may free up debt and equity capital for alternative asset classes, including multifamily, where institutional appetite remains stronger. Developers should monitor cross-market arbitrage as institutions rotate away from office; however, regional variation (Boston weakness vs. other markets) requires localized capital strategy."
+      "summary": "Despite acquiring an office property at $400 per square foot—well below historical peaks—a prominent New York operator failed to attract institutional equity from approximately 200 institutional investors, requiring a high-net-worth family to fund the deal. While Avison Young data shows institutions and REITs represent 30% of total office transaction volume in 2026, this marks a meaningful decline from 2019's 41%. Institutional participation varies sharply by market, with Boston at just 19.1%.",
+      "impact": "Office market's capital scarcity signals that institutional dry powder for all CRE remains selective and increasingly risk-averse; this favors already-stabilized multifamily over speculative office conversion or new supply. However, institutional capital retreat from trophy office markets may free financing for high-yield multifamily development in primary metros. Watch for cap rate expansion in multifamily relative to office as institutions reallocate; this widens spreads and improves development IRRs."
     },
     {
       "title": "The Silverman Group Pays $334M for Atlanta-Metro Warehouse Portfolio",
@@ -92,12 +107,12 @@
       "cat": "Commercial",
       "date": "2026-12-31T18:11:10+00:00",
       "bullets": [
-        "Silverman Group acquires Gwinnett 316 (Link Logistics portfolio) in Atlanta for $334M",
-        "15-building, 2.2M sq ft industrial portfolio; 87% occupied in I-85 Northeast submarket near Hwys 316, 85, 285",
-        "Acquisition doubles Silverman's Georgia industrial holdings; limited new supply cited as value driver"
+        "Silverman Group acquired Gwinnett 316 (15-building, 2.2M SF) portfolio in Atlanta for $334M from Link Logistics",
+        "Portfolio 87% occupied; located 1 mile from GA Hwy 316, I-85/I-285 access; limited new supply submarket",
+        "Silverman doubling Georgia industrial holdings; Eastdil Secured arranged financing"
       ],
-      "summary": "The Silverman Group purchased Gwinnett 316, a 15-building industrial portfolio comprising 2.2 million square feet from Link Logistics, for $334 million. The portfolio is 87 percent occupied and located approximately one mile from Georgia Highway 316 in Atlanta's I-85 Northeast industrial submarket with direct access to Interstates 85 and 285. Silverman more than doubled its Georgia industrial holdings with the acquisition and plans to consolidate operations and leasing strategy across the portfolio, citing the submarket's deep tenant base and limited new supply as value drivers. Eastdil Secured arranged financing.",
-      "impact": "Industrial portfolio acquisition in Atlanta's Northeast I-85 corridor at attractive basis reflects ongoing demand for functional warehouse space with limited new supply. For multifamily developers, this signals robust logistics/e-commerce tenant activity and job growth in Northeast Atlanta (I-85 corridor), which should support residential demand in nearby submarkets such as Brookhaven and Gwinnett; consider residential site acquisition in adjacent corridors."
+      "summary": "The Silverman Group purchased Gwinnett 316, a 15-building, 2.2-million-SF industrial portfolio in Greater Atlanta's I-85 Northeast submarket, from Link Logistics for $334 million. The portfolio is 87% occupied and sits strategically near Georgia Highway 316 with direct I-85/I-285 access. Silverman plans to consolidate operations, add value through leasing and management, citing limited new supply and deep tenant base.",
+      "impact": "Strong industrial fundamentals and limited new supply in Atlanta's I-85 Northeast corridor reduce competitive land availability and construction labor for adjacent multifamily development. However, institutional industrial capital deployment and Silverman's value-add strategy signal robust Atlanta logistics demand, likely sustaining job growth and worker in-migration that supports multifamily rental demand. This supports long-term residential demand but may pressure near-term labor and land costs."
     },
     {
       "title": "Nomura Refis Ocean Drive Hotel in Miami Beach With $53M",
@@ -107,12 +122,12 @@
       "cat": "Commercial",
       "date": "2026-12-31T18:05:13+00:00",
       "bullets": [
-        "Nomura Securities provides $52.5M refi for Balfour Hotel on Miami Beach Ocean Drive",
-        "81-room Art Deco property; Catalyst Capital acquired 2022 for $39M; loan marks Nomura's return to U.S. CRE after 27-year absence",
-        "Property footprint 38,773 sq ft (two buildings); larger 1940 structure + 2018 addition; SOFifth neighborhood location"
+        "Nomura Securities refinanced Balfour Hotel (38.8K SF, 81 rooms) in South-of-Fifth Miami Beach for $52.5M",
+        "Catalyst Capital Group owner; purchased 2022 for $39M with $20M loan; new refinance at higher leverage",
+        "Nomura's return to US CMBS after 27-year hiatus; follows $205M JP Morgan refinance of East Miami hotel in July"
       ],
-      "summary": "Nomura Securities provided a $52.5 million refinance loan for the Balfour Hotel, an 81-room boutique Art Deco property on Ocean Drive in Miami Beach's South-of-Fifth neighborhood. Catalyst Capital Group, a Canadian private equity firm, purchased the property in 2022 for $39 million with $20 million debt. The 38,773-square-foot property comprises two buildings: a 28,714-square-foot structure built in 1940 and a neighboring three-story addition constructed in 2018. The refinance marks Nomura's significant re-entry into U.S. commercial real estate and CMBS lending after a 27-year absence.",
-      "impact": "Japanese institutional capital (Nomura) returning to U.S. CRE lending after a quarter-century suggests improved confidence in market fundamentals and available debt capital. For Miami multifamily developers, Nomura's hospitality refi signals willingness to lend on South Florida hospitality assets and potential loosening of debt availability; however, hotel focus does not directly affect apartment financing, unless broader capital inflow improves overall Miami debt markets."
+      "summary": "Nomura Securities provided a $52.5-million refinancing loan for the Balfour Hotel, a 38,773-SF Art Deco boutique property in Miami Beach's South-of-Fifth neighborhood owned by Catalyst Capital Group. Catalyst had purchased the 81-room asset in 2022 for $39 million with $20 million in financing. The Nomura refinance marks the Japanese bank's return to U.S. commercial real estate lending after a 27-year absence.",
+      "impact": "Hospitality refinancing surge in Miami (Nomura's $52.5M, JP Morgan's $205M in July) and institutional lender return signals belief in South Florida tourism recovery and pricing stabilization. For multifamily, this indicates capital availability in South Florida CRE more broadly and validates continued investor confidence in Miami as destination market, supporting multifamily rent growth and development feasibility in competitive and luxury segments. Monitor hospitality cap rates as benchmark for residential spreads."
     },
     {
       "title": "Greystar and Whitman Peterson Break Ground on 227-Unit North Las Vegas Development",
@@ -122,12 +137,12 @@
       "cat": "Commercial",
       "date": "2026-12-31T17:30:13+00:00",
       "bullets": [
-        "Greystar & Whitman Peterson break ground on Marlowe (227 units, North Las Vegas)",
-        "5.8-acre project; 200,500 sq ft net residential; 138 one-bed, 82 two-bed, 7 three-bed; completion Sept 2028",
-        "Adjacent Craig Ranch Regional Park; rezoned Feb 2026, approved March 2026; 381 parking spaces"
+        "Greystar and Whitman Peterson broke ground on Marlowe North Las Vegas (227 units) on 5.8 acres",
+        "Two 4-story buildings, 200.5K SF; 138 one-bed, 82 two-bed, 7 three-bed units; completion Sept 2028, leasing Q1 2028",
+        "Adjacent Craig Ranch Regional Park near Craig Road; rezoning approved Feb 2026, development plan March 2026"
       ],
-      "summary": "Greystar and Whitman Peterson broke ground on Marlowe North Las Vegas, a 227-unit multifamily development on approximately 5.8 acres along North Commerce Street near Craig Road. The project comprises two four-story buildings with 200,500 square feet of net residential space and includes 138 one-bedroom, 82 two-bedroom, and seven three-bedroom units. Construction is expected to complete in September 2028 with leasing commencing in Q1 2028. The site is adjacent to Craig Ranch Regional Park. Community amenities include a pool, fitness center, courtyard, barbecue area, and a public-facing 400-square-foot coffee shop.",
-      "impact": "Active ground-breaking by major institutional sponsors (Greystar, Whitman Peterson) signals sustained multifamily development appetite in North Las Vegas, particularly near emerging suburban anchors like Craig Ranch. Completion timing (Sept 2028) aligns with anticipated Las Vegas market absorption; monitor competing deliveries and leasing velocity in North submarket to assess rental upside and cap-rate compression post-delivery."
+      "summary": "Greystar and Whitman Peterson broke ground on Marlowe North Las Vegas, a 227-unit multifamily development on 5.8 acres in North Las Vegas adjacent to Craig Ranch Regional Park. The project comprises two four-story buildings with 200,500 SF of residential space, including 138 one-bedroom, 82 two-bedroom, and seven three-bedroom units, plus 381 parking spaces and amenities including pool, fitness center, and public coffee shop. Completion is targeted for September 2028 with leasing commencing Q1 2028.",
+      "impact": "New North Las Vegas supply signals Greystar's bullish outlook on metro growth beyond the Strip; Craig Ranch area is expanding residential base. However, 227-unit deliveries in Q1 2028 will pressure rent growth in North Las Vegas submarket and fragment demand across new and existing stock. For Trammell Crow, this represents direct pipeline competition in a secondary Vegas submarket; monitor absorption and rent trends post-2028 to assess whether market can absorb this density or if concessions force cap rate compression."
     },
     {
       "title": "Medtech Manufacturer Relocates Headquarters to Bedford from Lexington",
@@ -137,12 +152,12 @@
       "cat": "Commercial",
       "date": "2026-12-31T16:06:34+00:00",
       "bullets": [
-        "CSA Medical relocates HQ from Lexington, MA to Cummings Properties' Bedford Woods campus",
-        "Medtech firm leases 7,167 sq ft custom office/R&D space; 11th tenant at Bedford since Cummings' Jan 2026 acquisition",
-        "Cummings paid $5.6M for vacant campus at public auction (2012 price: $93M+); high-tech/life sciences demand in Route 128 corridor"
+        "CSA Medical relocating headquarters from Lexington, MA to Bedford Woods (Cummings Properties) for 7.2K SF",
+        "Cummings acquired vacant Bedford campus at Jan 2026 auction for $5.6M (vs. $93M+ in 2012 sale)",
+        "CSA Medical 11th tenant at Bedford Woods; medtech manufacturer employs staff in R&D and manufacturing"
       ],
-      "summary": "Medical technology manufacturer CSA Medical relocated its headquarters from Lexington, Massachusetts to Cummings Properties' Bedford Woods campus, occupying 7,167 square feet of custom-built office and R&D space. CSA Medical is the 11th firm to lease at Bedford Woods since Cummings acquired the vacant campus at public auction in January 2026 for $5.6 million—a steep discount from its $93 million-plus sale price in 2012. CSA Medical develops spray cryotherapy devices for chronic respiratory conditions. Cummings' in-house teams are completing specialized buildout to support manufacturing and research requirements.",
-      "impact": "Life-sciences and medtech clustering in Route 128 Boston submarket (Lexington-Bedford corridor) signals sustained job growth and employer expansion in high-wage sectors, driving apartment demand in inner-ring Boston suburbs. Multifamily developers should prioritize renter-friendly sites near life-sciences/biotech campuses in Lexington, Waltham, and Cambridge for mixed-income residential projects; Bedford's rapid tenant ramp at distressed office space may indicate growing suburban office/life-sciences demand post-pandemic."
+      "summary": "Medical technology manufacturer CSA Medical is relocating its headquarters from Lexington, MA to Cummings Properties' Bedford Woods campus, occupying 7,167 SF of custom-built office and R&D space. CSA Medical, founded in 2006 to develop spray cryotherapy devices, is the 11th tenant to lease at Bedford Woods since Cummings acquired the vacant campus at public auction in January 2026 for $5.6 million—a steep discount from its $93-million-plus sale price in 2012.",
+      "impact": "Corporate relocation from Lexington to Bedford represents minor local workforce redistribution but signals office recovery in suburban Boston tech/medtech hubs. Cummings' aggressive campus acquisition at distressed pricing and rapid re-leasing (11 tenants in <1 year) suggests Boston office fundamentals stabilizing faster than national averages. For multifamily, this supports continued suburban Boston residential demand near employment clusters; monitor whether Bedford office rebound reduces pressure on Boston CBD multifamily to absorb displaced workers and caps rents in CBD-adjacent submarkets."
     },
     {
       "title": "NorthBridge Divests Fall River Industrial Portfolio",
@@ -152,27 +167,12 @@
       "cat": "Commercial",
       "date": "2026-12-31T16:03:10+00:00",
       "bullets": [
-        "NorthBridge Partners sells Fall River (MA) industrial portfolio for $9.5M",
-        "Two buildings, 51,618 sq ft, 100% leased, built 2008; 24-ft clear heights, docks; buyer Paul Joncas",
-        "Route 24 to I-93/495; direct Boston access; strong small-building demand under 50K sf noted"
+        "NorthBridge Partners divested two Fall River, MA warehouse buildings (51.6K SF) for $9.5M to Paul Joncas",
+        "Built 2008; 100% leased, long-term tenants; 24-ft clear heights, 3 dock-high doors, 2 drive-in doors each",
+        "Direct Boston access via Rt. 24 to I-93; west access to Providence/I-95 via I-195; JLL arranged deal"
       ],
-      "summary": "JLL Capital Markets arranged the $9.5 million sale of a two-building, 51,618-square-foot industrial portfolio at 589 and 599 Commerce Drive in Fall River, Massachusetts, on behalf of seller NorthBridge Partners. Both 2008-built warehouse facilities are 100 percent leased to long-term tenants and feature 24-foot clear heights, three dock-high doors, and two drive-in doors. The property offers direct access to Boston via Route 24 north to I-93 and I-495, with westbound routes to Providence and the I-95 corridor. Buyer Paul Joncas acquired the asset; JLL noted sustained high demand for well-built functional buildings under 50,000 square feet.",
-      "impact": "Fall River industrial portfolio sale at low absolute value ($9.5M for 51.6K sf = ~$184/sf) reflects modest asset-level pricing but underscores strong tenant demand for sub-50K-sf warehouse space with direct Boston/Providence access. For multifamily developers, Fall River's strategic position between Boston and Providence, coupled with industrial-job clustering, may signal secondary-market residential demand if employment in logistics/light manufacturing sustains; however, this is a small portfolio and unlikely to signal material demographic or demand shifts."
-    },
-    {
-      "title": "Haven’t Made Resolutions for `27? Let Us Suggest a Few.",
-      "link": "https://commercialobserver.com/2026/12/commercial-real-estate-resolutions-2027/",
-      "excerpt": "The dawn of a new year always brings opportunity for renewal or betterment in the form of resolutions. I don’t mean the resolutions worked out by special servicers after cash flow on your CMBS doesn’t meet underwriting. I mean those annual promises issued every January in which we vow to change our ways and become better people. Face it, there’s room for improvement in the world of commercial real estate. As the copy editor at Commercial Observer, it’s my job to repair mistakes in the language used by folks in our industry, so believe me when I say my days are full. But for those brokers, developers and marketing folks who can’t admit to personal flaws or imagine a more perfect path in 2027, let me suggest some areas where improvements might be made. I give you: Suggested New Year’s resolutions for folks in real estate. I will not abuse the term “flagship.” The word “flagship” began as a naval term referring to the vessel (usually a big, impressive one) that carries a fleet’s commander. The term has transferred to real estate to mean a showcase retail location, often a brand’s largest and most impressive store. But if you don’t have a fleet, you don’t have a flagship. A 1,500-square-foot shop that marks a brand’s New York debut doesn’t qualify. That’s not a flagship, it’s just your one and only store. I will refrain from calling every site “well-located.” This pat real estate phrase falls in among backhanded compliments like “great personality” and “He doesn’t sweat much for a fat guy.” In reference to a site, it’s often a subtle way to imply the buildings next door are nicer, or a Starbucks and Chipotle are only a block away. We all know location is key, so provide some evidence. Show, don’t tell. I will stop calling basic stuff an “amenity.” Merriam-Webster defines “amenity” as something that “provides comfort, convenience or enjoyment.” A sauna or steam room? Yes. Rooftop lounge? Check. A cool ride like the Porsche Taycan available to tenants at Marx Realty’s 10 ",
-      "source": "Comm. Observer",
-      "cat": "Commercial",
-      "date": "2026-12-31T13:00:45+00:00",
-      "bullets": [
-        "Editorial commentary on real-estate industry language/terminology misuse (flagging 'flagship' overuse)",
-        "No transaction, financing, or market data; opinion/lifestyle content",
-        "No direct relevance to multifamily supply, demand, capital, or cost fundamentals"
-      ],
-      "summary": "An editorial piece from Commercial Observer's copy editor offering humorous New Year's resolutions for commercial real estate professionals, focusing on misuse of industry terminology—specifically the overuse of the word 'flagship' to describe retail locations that lack meaningful differentiation or scale.",
-      "impact": "No material impact on multifamily development markets, capital, supply, demand, or costs. This is industry commentary without transaction or market data relevance."
+      "summary": "JLL Capital Markets arranged the $9.5-million sale of two industrial buildings (589 and 599 Commerce Drive) totaling 51,618 SF in Fall River, MA from seller NorthBridge Partners to buyer Paul Joncas. Both 2008-built warehouses are 100% leased to long-term tenants and feature 24-foot clear heights, dock-high doors, and direct highway access to Boston (Route 24 to I-93) and Providence/I-95 (via I-195).",
+      "impact": "Limited multifamily relevance. Small-market warehouse fundamentals remain robust (100% occupancy, long-term tenants, strong logistics access), validating secondary industrial submarkets. However, Fall River is not a multifamily growth market; this transaction signals industrial capital continues to flow to functional, sub-50K-SF assets in logistics corridors with regional access, which may compete for development capital but does not materially affect multifamily demand drivers."
     }
   ]
 }
